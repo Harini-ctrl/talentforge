@@ -53,7 +53,7 @@ Qdrant Cloud, Neon, Langfuse Cloud.
 ## Tasks
 1. [x] Scaffolding with uv, config, `/health`, lint and type checks.
 2. [x] Domain models, Postgres persistence, jobs and candidates API, Alembic (live on Neon).
-3. [ ] Resume ingestion: PDF extraction, section-aware chunking with parent-child links, stable IDs, PII masker.
+3. [x] Resume ingestion: PDF extraction, section-aware chunking with parent-child links, stable IDs, PII masker.
 4. [ ] FastEmbed embeddings and Qdrant indexing, idempotent upsert.
 5. [ ] Retrieval v1: dense + server-side access filter, returns citations.
 6. [ ] OpenRouter model layer: tiers, timeouts, retries, fallback, token and cost capture.
@@ -71,10 +71,12 @@ Qdrant Cloud, Neon, Langfuse Cloud.
 18. [ ] React frontend: pipeline board, two approval queues, cost view.
 19. [ ] Deploy, README, architecture diagram, seed data (include an injection resume), demo script.
 
-## Current state (end of Task 2)
+## Current state (end of Task 3)
 - API: `GET /health`; `POST/GET /jobs`; `GET /jobs/{id}`; `POST/GET /jobs/{id}/candidates`.
 - Tables `jobs` and `candidates` exist in Neon. Migration `0f8859f47c58`.
-- 13 tests pass, using in-memory SQLite. ruff and mypy are clean.
+- Ingestion library in `talentforge/ingestion/` (`pdf.py`, `pii.py`, `chunking.py`). Not yet wired to an endpoint or Qdrant.
+- 22 tests pass, using in-memory SQLite. ruff (src, tests) and mypy are clean.
+- If `uv run pytest` or `mypy` fails with a trampoline error, use `uv run python -m pytest` or `python -m mypy`.
 - `CandidateRead` never returns `resume_text`.
 
 ## Working notes
