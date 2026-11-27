@@ -38,6 +38,16 @@ class Settings(BaseSettings):
     github_token: SecretStr | None = None
 
 
+    @property
+    def sqlalchemy_url(self) -> str:
+        """Database URL with the psycopg v3 driver, whatever prefix the provider hands out."""
+        url = self.database_url
+        for prefix in ("postgresql://", "postgres://"):
+            if url.startswith(prefix):
+                return "postgresql+psycopg://" + url[len(prefix) :]
+        return url
+
+
 @lru_cache
 def get_settings() -> Settings:
     return Settings()
