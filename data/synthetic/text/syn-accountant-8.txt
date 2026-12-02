@@ -1,0 +1,29 @@
+Tejas Khan
+tejas.khan@example.com | +1 (415) 555-0182 | Ahmedabad, India
+ACCOUNTANT
+
+SUMMARY
+Detail-oriented and analytical Accountant with 6 years of experience in financial record-keeping, reconciliation, and audit support. Proven ability to manage accounts payable, ensure accuracy in financial statements, and leverage Tally and SQL for data analysis and reporting. Seeking to transition into a role where strong accounting and data skills can be utilized in a new capacity.
+
+SKILLS
+accounts payable, audit, reconciliation, Tally, TDS, SQL
+
+EXPERIENCE
+Tamarind Health
+Accountant | Jan 2020 - Present
+- Managed end-to-end accounts payable process, ensuring timely and accurate processing of invoices and payments for a large volume of vendors.
+- Performed monthly bank reconciliations, identifying and resolving discrepancies to maintain ledger integrity.
+- Assisted in internal and external audits by preparing required documentation and providing supporting evidence for financial transactions.
+- Utilized Tally ERP extensively for daily accounting operations, financial reporting, and TDS compliance.
+- Extracted and analyzed financial data using SQL queries to support management decision-making and identify cost-saving opportunities.
+
+Saffron Retail
+Junior Accountant | Jul 2018 - Dec 2019
+- Supported the accounts payable team by processing vendor invoices and preparing payment runs.
+- Assisted with the reconciliation of general ledger accounts and bank statements.
+- Gained foundational knowledge in TDS procedures and compliance requirements.
+- Used Tally to record financial transactions and generate basic financial reports.
+- Contributed to month-end closing procedures by ensuring all transactions were accurately recorded.
+
+EDUCATION
+B.Com, CA Inter, Savitribai Phule Pune University, 2019

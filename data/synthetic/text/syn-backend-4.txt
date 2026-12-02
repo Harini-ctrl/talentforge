@@ -1,0 +1,37 @@
+Lakshmi Pillai
+lakshmi.pillai@example.com | +1 (415) 555-0103 | Chennai, India
+SENIOR BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Highly accomplished Senior Backend Software Engineer with 9 years of experience designing, developing, and deploying robust, scalable, and high-performance backend systems. Proven expertise in microservices architecture, API development, and database management, with a strong track record of delivering complex projects on time. Adept at leveraging a wide range of technologies including Django, Spring Boot, Java, FastAPI, Docker, Kubernetes, PostgreSQL, and Kafka to build efficient and reliable software solutions. Passionate about optimizing system performance and ensuring data integrity.
+
+SKILLS
+Django, Docker, PostgreSQL, Spring Boot, Kafka, Java, FastAPI, Kubernetes
+
+EXPERIENCE
+Senior Backend Software Engineer
+Zephyr Mobility | Jan 2020 - Present
+- Led the design and implementation of a new microservices-based ride-hailing platform using Java and Spring Boot, significantly improving system scalability and reducing latency.
+- Developed RESTful APIs with FastAPI for mobile and web clients, enabling seamless integration and data exchange.
+- Utilized Docker and Kubernetes for containerization and orchestration, automating deployment pipelines and ensuring high availability of services.
+- Optimized PostgreSQL database performance through query tuning and schema design, resulting in a 25% reduction in response times for critical operations.
+- Integrated Kafka for asynchronous messaging and real-time data processing, enhancing the system's ability to handle high volumes of traffic and events.
+
+Software Engineer
+Nimbus Systems | Jun 2017 - Dec 2019
+- Contributed to the development of a large-scale e-commerce backend using Django and PostgreSQL, focusing on order processing and inventory management modules.
+- Implemented background task processing using Celery, improving the efficiency of asynchronous operations.
+- Collaborated with frontend teams to define API specifications and ensure smooth data flow.
+- Wrote unit and integration tests to maintain code quality and prevent regressions.
+- Gained experience in deploying applications to cloud environments.
+
+Junior Software Engineer
+Copperleaf Consulting | Aug 2015 - May 2017
+- Assisted senior engineers in developing backend services for various client projects, primarily using Java.
+- Participated in code reviews and learned best practices for software development.
+- Worked with relational databases, primarily PostgreSQL, for data storage and retrieval.
+- Supported the team in debugging and troubleshooting application issues.
+
+EDUCATION
+B.Tech in Computer Science
+Osmania University | 2017

@@ -1,0 +1,37 @@
+Riya Nair
+riya.nair@example.com | +1 (415) 555-0164 | Hyderabad, India
+LEAD DATA SCIENTIST
+
+SUMMARY
+Highly accomplished and results-oriented Lead Data Scientist with 14 years of experience driving data-driven innovation and strategic decision-making. Proven expertise in developing and deploying advanced machine learning models, conducting rigorous statistical analysis, and leading cross-functional teams. Adept at translating complex business problems into actionable data science solutions, optimizing processes, and delivering measurable impact. Passionate about leveraging cutting-edge techniques in NLP and A/B testing to enhance product performance and user experience.
+
+SKILLS
+scikit-learn, PyTorch, A/B testing, NLP, Python, statistics, SQL
+
+EXPERIENCE
+Lead Data Scientist
+Vantage Cloudworks | Jan 2019 - Present
+- Led a team of 5 data scientists to develop and implement a next-generation NLP-powered customer sentiment analysis system, improving customer feedback processing efficiency by 40% using Python and scikit-learn.
+- Designed and executed A/B tests for new feature rollouts, analyzing results with statistical rigor to inform product strategy and increase user engagement by 15%.
+- Developed and deployed deep learning models using PyTorch for predictive maintenance on cloud infrastructure, reducing downtime by 25% and operational costs.
+- Utilized advanced statistical modeling and SQL to extract, transform, and analyze large datasets, providing key insights for business stakeholders.
+- Mentored junior data scientists, fostering a culture of continuous learning and technical excellence.
+
+Senior Data Scientist
+Granite Infra | Mar 2015 - Dec 2018
+- Built and optimized machine learning models for demand forecasting in logistics, achieving a 90% accuracy rate using Python and statistical methods.
+- Implemented A/B testing frameworks to evaluate the effectiveness of marketing campaigns, leading to a 10% uplift in conversion rates.
+- Developed NLP solutions to extract key information from unstructured text data, enabling more efficient data annotation and analysis.
+- Collaborated with engineering teams to integrate data science models into production systems, ensuring scalability and reliability.
+- Performed extensive data exploration and feature engineering using SQL and Python to prepare data for modeling.
+
+Data Scientist
+Indigo Logistics | Jul 2012 - Feb 2015
+- Developed statistical models to optimize delivery routes, resulting in a 12% reduction in fuel consumption.
+- Conducted exploratory data analysis on shipping data to identify trends and anomalies using SQL and Python.
+- Assisted in the design and analysis of experiments to improve warehouse efficiency.
+- Contributed to the development of early-stage NLP tools for document processing.
+
+EDUCATION
+M.Sc in Statistics
+Amity University | 2012

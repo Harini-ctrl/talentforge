@@ -1,0 +1,27 @@
+Aryan Agarwal
+aryan.agarwal@example.com | +1 (415) 555-0131 | Gurugram, India
+ACCOUNTANT
+
+SUMMARY
+Detail-oriented and analytical accountant with 4 years of experience in financial operations, reporting, and compliance. Proven ability to manage accounts payable, perform reconciliations, and contribute to month-end close processes. Seeking to leverage a strong foundation in accounting principles and data analysis to transition into a role that utilizes SQL and financial statement preparation skills.
+
+SKILLS
+SAP FI, GST, reconciliation, accounts payable, month-end close, TDS, financial statements, SQL
+
+EXPERIENCE
+Copperleaf Consulting | Jan 2022 - Present
+- Managed end-to-end accounts payable processes, ensuring timely and accurate payment of vendor invoices, reducing late payment penalties by 15%.
+- Performed complex balance sheet reconciliations, identifying and resolving discrepancies to maintain data integrity.
+- Assisted in the preparation of monthly financial statements, ensuring adherence to accounting standards and internal policies.
+- Supported the GST compliance team by gathering and verifying financial data required for returns.
+- Utilized SAP FI module extensively for transaction processing, reporting, and ledger management.
+
+Bluepeak Software | Jul 2020 - Dec 2021
+- Processed accounts payable and receivable transactions, maintaining accurate ledgers.
+- Assisted with month-end close activities, including journal entry preparation and account analysis.
+- Conducted preliminary reconciliations of bank statements and other financial accounts.
+- Supported the team in TDS (Tax Deducted at Source) calculations and compliances.
+- Gained foundational experience in understanding financial statement components.
+
+EDUCATION
+B.Com, CA Inter, Jadavpur University, 2021

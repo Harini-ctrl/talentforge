@@ -1,0 +1,37 @@
+Farhan Pillai
+farhan.pillai@example.com | +1 (415) 555-0148 | Kochi, India
+SENIOR UX DESIGNER
+
+SUMMARY
+Results-oriented Senior UX Designer with 8 years of experience crafting intuitive and engaging user experiences for complex digital products. Proven ability to translate user needs and business requirements into elegant design solutions. Expertise in the full design lifecycle, from research and ideation to high-fidelity prototyping and implementation support. Passionate about creating accessible and user-centric interfaces that drive product success.
+
+SKILLS
+Adobe XD, Figma, user research, interaction design, design systems, wireframing, prototyping, CSS
+
+EXPERIENCE
+Senior UX Designer
+Kestrel Analytics | Jan 2020 - Present
+- Led the redesign of the core analytics dashboard, resulting in a 25% increase in user task completion rates and a 15% reduction in support inquiries through improved clarity and navigation.
+- Developed and maintained the company's design system using Figma, ensuring consistency across multiple product lines and accelerating design and development cycles by 30%.
+- Conducted extensive user research, including interviews and usability testing, to identify pain points and validate design decisions for new feature development.
+- Created detailed wireframes and interactive prototypes for a new data visualization tool, facilitating clear communication with stakeholders and engineering teams.
+- Collaborated with front-end developers to ensure accurate implementation of CSS and interaction design specifications, bridging the gap between design and code.
+
+UX Designer
+Copperleaf Consulting | Jun 2017 - Dec 2019
+- Designed user flows and interface mockups for a client-facing project management application using Adobe XD, improving user satisfaction scores by 20%.
+- Developed interactive prototypes to test key user journeys and gather early feedback, significantly reducing the need for costly late-stage design changes.
+- Contributed to the creation of style guides and component libraries, promoting design consistency for a portfolio of client projects.
+- Performed heuristic evaluations and competitive analysis to inform design strategies and identify opportunities for innovation.
+- Created low-fidelity wireframes to explore different layout options and information architectures for complex datasets.
+
+Junior UX Designer
+Bluepeak Software | Aug 2017 - May 2018
+- Assisted senior designers in user research activities, including survey creation and data synthesis.
+- Created wireframes and basic prototypes for mobile applications under the guidance of lead designers.
+- Supported the implementation of UI elements by providing design assets and specifications.
+- Gained foundational experience in interaction design principles and user-centered design methodologies.
+
+EDUCATION
+B.Des in Interaction Design
+Amity University | 2017

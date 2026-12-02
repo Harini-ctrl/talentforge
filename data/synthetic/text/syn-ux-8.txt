@@ -1,0 +1,30 @@
+Kunal Gupta
+kunal.gupta@example.com | +1 (415) 555-0197 | Bengaluru, India
+UX DESIGNER
+
+SUMMARY
+Innovative and results-oriented UX Designer with 4 years of experience creating intuitive and engaging digital experiences. Proven ability to translate user needs and business goals into effective design solutions. Adept at user research, usability testing, and iterating designs based on feedback. Passionate about building accessible and user-friendly interfaces and contributing to robust design systems. Seeking to leverage design expertise in a challenging new role.
+
+SKILLS
+Adobe XD, user research, usability testing, Figma, design systems, TypeScript
+
+EXPERIENCE
+Senior UX Designer
+Nimbus Systems | Nov 2022 - Present
+- Led the design process for a new mobile application, conducting extensive user research and interviews to identify key user pain points and opportunities, resulting in a 25% increase in user satisfaction scores.
+- Developed and maintained comprehensive design systems using Figma and Adobe XD, ensuring consistency and scalability across multiple product lines and improving development efficiency by 15%.
+- Conducted rigorous usability testing sessions with diverse user groups, analyzing feedback to iterate on wireframes and prototypes, leading to a 20% reduction in user errors.
+- Collaborated closely with product managers and engineers to define user flows and create high-fidelity mockups, ensuring alignment with technical capabilities and business objectives.
+- Explored and prototyped new features using TypeScript for interactive mockups, enabling early validation of complex functionalities before full development.
+
+UX Designer
+Monsoon Media | Aug 2020 - Oct 2022
+- Designed user interfaces for a suite of web applications, focusing on improving navigation and task completion rates, which contributed to a 10% increase in conversion rates.
+- Performed user research, including surveys and persona development, to deeply understand target audiences and their needs.
+- Created wireframes and interactive prototypes in Adobe XD to visualize user journeys and gather stakeholder feedback.
+- Participated in usability testing to identify areas for improvement in existing product features and new design concepts.
+- Contributed to the initial development of a company-wide design system, standardizing UI components and patterns.
+
+EDUCATION
+B.Des in Interaction Design
+Delhi University | 2022

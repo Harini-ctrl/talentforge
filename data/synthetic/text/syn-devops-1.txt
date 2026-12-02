@@ -1,0 +1,22 @@
+Kunal Kulkarni
+kunal.kulkarni@example.com | +1 (415) 555-0120 | Chennai, India
+JUNIOR DEVOPS ENGINEER
+
+SUMMARY
+Motivated Junior DevOps Engineer with 2 years of experience in building and maintaining scalable, reliable, and automated systems. Proven ability to implement CI/CD pipelines, manage cloud infrastructure on AWS, and monitor system performance using Prometheus and Kubernetes. Eager to contribute to efficient software development lifecycles and leverage technical skills to solve complex problems.
+
+SKILLS
+CI/CD, Linux, AWS, Prometheus, Kubernetes, Spring Boot
+
+EXPERIENCE
+Saffron Retail
+Junior DevOps Engineer | Jan 2023 - Present
+
+- Developed and maintained CI/CD pipelines using Jenkins, automating build, test, and deployment processes for Spring Boot applications, reducing deployment time by 30%.
+- Managed and provisioned AWS infrastructure, including EC2 instances, S3 buckets, and RDS databases, ensuring high availability and cost optimization.
+- Implemented and configured Prometheus for system monitoring, setting up alerts for key performance indicators and troubleshooting issues proactively.
+- Deployed and managed containerized applications on Kubernetes clusters, orchestrating microservices and ensuring seamless scalability and resilience.
+- Collaborated with development teams to streamline application deployments and resolve infrastructure-related challenges, improving overall system stability.
+
+EDUCATION
+B.E. in Electronics | VIT Vellore | 2023

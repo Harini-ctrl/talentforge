@@ -1,0 +1,22 @@
+Aryan Iyer
+aryan.iyer@example.com | +1 (415) 555-0165 | Ahmedabad, India
+JUNIOR DATA ANALYST
+
+SUMMARY
+Highly motivated Junior Data Analyst with one year of experience in data manipulation, visualization, and analysis. Proven ability to translate complex datasets into actionable insights through the creation of insightful dashboards and reports. Eager to leverage analytical skills and a strong understanding of deep learning concepts to contribute to data-driven decision-making.
+
+SKILLS
+dashboards, Power BI, Tableau, Python, data cleaning, stakeholder communication, deep learning
+
+EXPERIENCE
+Junior Data Analyst
+Copperleaf Consulting | Aug 2023 - Present
+- Developed and maintained interactive dashboards in Power BI and Tableau to track key performance indicators for client projects, improving data accessibility for stakeholders.
+- Performed comprehensive data cleaning and preprocessing using Python scripts to ensure data accuracy and integrity for downstream analysis.
+- Collaborated with senior analysts and stakeholders to understand data requirements and effectively communicate analytical findings and recommendations.
+- Assisted in the exploration of deep learning models for predictive analytics, contributing to preliminary research and data preparation.
+- Supported the creation of ad-hoc reports to address specific business questions, enabling timely and informed decisions.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+Amity University | 2025

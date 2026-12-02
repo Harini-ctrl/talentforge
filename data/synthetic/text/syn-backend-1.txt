@@ -1,0 +1,22 @@
+Vikram Sharma
+vikram.sharma@example.com | +1 (415) 555-0100 | Bengaluru, India
+JUNIOR BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Enthusiastic and detail-oriented Junior Backend Software Engineer with 2 years of experience in developing and testing robust microservices. Proven ability to contribute to the full software development lifecycle, from design to deployment, with a strong focus on backend technologies such as Java, Spring Boot, and FastAPI. Eager to leverage expertise in PostgreSQL and Kubernetes to build scalable and efficient systems. Seeking to contribute to a forward-thinking organization.
+
+SKILLS
+microservices, Java, Spring Boot, FastAPI, PostgreSQL, Kubernetes
+
+EXPERIENCE
+Copperleaf Consulting
+Junior Backend Software Engineer | Jan 2023 - Present
+- Developed and maintained RESTful APIs using Java and Spring Boot for core platform services, significantly improving data retrieval efficiency by 15%.
+- Implemented new microservices using FastAPI to handle specific business logic, enhancing system modularity and reducing inter-service dependencies.
+- Designed and optimized PostgreSQL database schemas to support new feature requirements, ensuring data integrity and performance for high-traffic applications.
+- Collaborated with the DevOps team to containerize applications using Docker and deploy them on Kubernetes clusters, leading to a 20% reduction in deployment times.
+- Wrote comprehensive unit and integration tests to ensure the reliability and stability of backend services, achieving over 90% code coverage for critical modules.
+- Participated in code reviews, providing constructive feedback to peers and ensuring adherence to coding standards and best practices.
+
+EDUCATION
+B.Tech in Computer Science | Amity University | 2024

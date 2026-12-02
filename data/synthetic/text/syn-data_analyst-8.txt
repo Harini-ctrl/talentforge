@@ -1,0 +1,28 @@
+Tejas Verma
+tejas.verma@example.com | +1 (415) 555-0167 | Chennai, India
+DATA ANALYST
+
+SUMMARY
+Highly analytical and results-oriented Data Analyst with 6 years of experience transforming complex datasets into actionable insights. Proven ability to leverage advanced reporting tools and machine learning techniques to drive business decisions and enhance operational efficiency. Adept at stakeholder communication and delivering compelling dashboard visualizations to diverse audiences.
+
+SKILLS
+reporting, Power BI, stakeholder communication, dashboards, Excel, SQL, data cleaning, machine learning
+
+EXPERIENCE
+Senior Data Analyst
+Nimbus Systems | Mar 2021 - Present
+- Developed and maintained interactive dashboards in Power BI, visualizing key performance indicators for sales and marketing teams, leading to a 15% increase in campaign ROI through data-driven optimization.
+- Performed extensive data cleaning and preprocessing on large datasets using SQL and Excel, ensuring accuracy and reliability for downstream analysis and reporting.
+- Applied machine learning models to predict customer churn, identifying at-risk segments and enabling targeted retention strategies that reduced churn by 10%.
+- Collaborated closely with product managers and engineers to define data requirements and deliver regular reports that informed product development roadmaps.
+- Presented complex analytical findings and recommendations to senior management, facilitating informed strategic planning and resource allocation.
+
+Data Analyst
+Indigo Logistics | Jun 2019 - Feb 2021
+- Created automated reports and dashboards using Excel and SQL to track logistics operations, improving on-time delivery rates by 8% through identification of bottleneck areas.
+- Conducted data cleaning and validation for shipment data, ensuring data integrity for performance analysis and regulatory compliance.
+- Supported the operations team by providing ad-hoc data analysis and insights on delivery efficiency and cost optimization.
+- Assisted in the development of initial reporting frameworks and communication protocols for departmental data needs.
+
+EDUCATION
+B.Com with a Data Analytics certificate, Osmania University, 2019

@@ -1,0 +1,30 @@
+Riya Banerjee
+riya.banerjee@example.com | +1 (415) 555-0157 | Mumbai, India
+FRONTEND DEVELOPER
+
+SUMMARY
+Highly skilled Frontend Developer with 6 years of experience in building responsive, user-friendly web applications. Proven ability to translate complex design concepts into functional and interactive user interfaces. Expertise in modern JavaScript frameworks, testing methodologies, and ensuring a seamless user experience through thoughtful interaction design.
+
+SKILLS
+React, Jest, HTML, CSS, JavaScript, Next.js, TypeScript, interaction design
+
+EXPERIENCE
+Frontend Developer
+Harbor Insurance | Jul 2022 - Present
+- Developed and maintained key customer-facing features for the insurance portal using React and Next.js, improving user engagement by 15%.
+- Implemented comprehensive unit and integration tests using Jest, increasing code coverage by 25% and reducing production bugs.
+- Collaborated closely with UI/UX designers to translate wireframes and mockups into pixel-perfect, interactive components, ensuring adherence to brand guidelines.
+- Optimized application performance through code splitting and lazy loading techniques, resulting in a 20% faster initial page load time.
+- Mentored junior developers on best practices for frontend development, including TypeScript adoption and effective testing strategies.
+
+Frontend Developer
+Kestrel Analytics | Aug 2020 - Jun 2022
+- Built interactive data visualization dashboards using React and JavaScript, enabling clients to gain deeper insights from their analytics.
+- Developed reusable UI components with HTML, CSS, and JavaScript, which were adopted across multiple projects, accelerating development cycles.
+- Conducted thorough cross-browser and cross-device testing to ensure a consistent and high-quality user experience.
+- Contributed to the design and implementation of new features, focusing on intuitive user flows and accessibility standards.
+- Participated in agile development processes, including sprint planning, daily stand-ups, and retrospectives.
+
+EDUCATION
+B.Tech in Information Technology
+Anna University | 2020

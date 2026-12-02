@@ -1,0 +1,30 @@
+Pooja Rao
+pooja.rao@example.com | +1 (415) 555-0107 | Hyderabad, India
+FRONTEND DEVELOPER
+
+SUMMARY
+Highly motivated and results-oriented Frontend Developer with 5 years of experience in building user-centric and accessible web applications. Proven ability to translate complex requirements into intuitive interfaces, leveraging a strong understanding of modern JavaScript frameworks and state management. Passionate about creating seamless user experiences and ensuring high standards of code quality and performance. Seeking to apply frontend development expertise to challenging projects.
+
+SKILLS
+Next.js, React, accessibility, Redux, JavaScript, prototyping
+
+EXPERIENCE
+Senior Frontend Developer
+Monsoon Media | Jan 2022 - Present
+- Led the development of a new customer portal using Next.js and React, improving user engagement by 25% through enhanced features and a more intuitive design.
+- Implemented robust accessibility standards (WCAG 2.1 AA) across the platform, ensuring compliance and broadening user reach.
+- Developed and maintained complex state management solutions using Redux, optimizing data flow and application performance for a more responsive user experience.
+- Collaborated closely with UI/UX designers to create interactive prototypes, facilitating early feedback and iterative design improvements.
+- Mentored junior developers on best practices in JavaScript and React development, fostering a culture of continuous learning and high-quality code.
+
+Frontend Developer
+Kestrel Analytics | Jul 2020 - Dec 2021
+- Developed responsive user interfaces for data visualization dashboards using React and JavaScript, enabling clients to easily interpret complex datasets.
+- Contributed to the refactoring of legacy components, improving code maintainability and reducing load times by 15%.
+- Worked with the product team to translate business requirements into technical specifications and frontend solutions.
+- Participated in code reviews, providing constructive feedback to ensure adherence to coding standards and architectural guidelines.
+- Gained foundational experience in prototyping user flows and interactive elements to test usability.
+
+EDUCATION
+B.Tech in Information Technology
+Jadavpur University | 2021

@@ -1,0 +1,37 @@
+Karan Menon
+karan.menon@example.com | +1 (415) 555-0119 | Pune, India
+LEAD DATA ANALYST
+
+SUMMARY
+Highly accomplished and results-oriented Lead Data Analyst with 12 years of experience in transforming complex datasets into actionable business insights. Proven expertise in data cleaning, reporting, and the development of interactive dashboards using Tableau and Power BI. Adept at leveraging Python and NLP techniques to extract meaningful information from diverse data sources, driving strategic decision-making and improving operational efficiency. Seeking to apply advanced analytical skills to a challenging role that fosters innovation and contributes to organizational growth.
+
+SKILLS
+reporting, data cleaning, Python, Tableau, dashboards, Power BI, NLP
+
+EXPERIENCE
+Lead Data Analyst
+Peacock Payments | Jan 2020 - Present
+- Led a team of analysts in developing and maintaining critical financial reporting systems, reducing reporting time by 25%.
+- Implemented advanced data cleaning pipelines using Python, improving data accuracy by 15% for fraud detection models.
+- Designed and deployed interactive dashboards in Power BI for executive leadership, providing real-time visibility into key performance indicators.
+- Utilized NLP techniques to analyze customer feedback, identifying key sentiment trends and product improvement opportunities.
+- Collaborated with product and engineering teams to define data requirements and ensure data integrity for new feature rollouts.
+
+Data Analyst
+Monsoon Media | Jun 2016 - Dec 2019
+- Developed and automated weekly and monthly performance reports for marketing campaigns, enhancing campaign optimization efforts.
+- Performed extensive data cleaning and transformation on large datasets to prepare them for analysis and visualization.
+- Created dynamic dashboards in Tableau to track user engagement and content performance, leading to a 10% increase in user retention.
+- Conducted ad-hoc analysis to investigate dips in user activity and identify root causes.
+- Supported A/B testing initiatives by analyzing results and providing statistical insights.
+
+Junior Data Analyst
+Kestrel Analytics | Jul 2013 - May 2016
+- Assisted senior analysts in data collection, cleaning, and preparation for various client projects.
+- Generated routine reports on market trends and competitor analysis using SQL and Excel.
+- Contributed to the development of data visualization prototypes using Tableau.
+- Gained foundational experience in Python for data manipulation and basic scripting.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+VIT Vellore | 2013

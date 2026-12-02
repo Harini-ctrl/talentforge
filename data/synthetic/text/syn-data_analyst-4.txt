@@ -1,0 +1,36 @@
+Leela Joshi
+leela.joshi@example.com | +1 (415) 555-0118 | Hyderabad, India
+SENIOR DATA ANALYST
+
+SUMMARY
+Highly accomplished Senior Data Analyst with 10 years of experience leveraging data to drive informed business decisions and optimize performance. Proven ability to translate complex data into actionable insights through robust reporting, interactive dashboards, and meticulous data cleaning. Adept at stakeholder communication, collaborating effectively with cross-functional teams to understand needs and deliver impactful data solutions. Proficient in SQL and Python for data manipulation and analysis.
+
+SKILLS
+dashboards, Power BI, data cleaning, reporting, stakeholder communication, SQL, Python
+
+EXPERIENCE
+Senior Data Analyst
+Lattice Labs | Jan 2020 - Present
+- Developed and maintained interactive Power BI dashboards to visualize key performance indicators for sales and marketing teams, leading to a 15% improvement in campaign targeting efficiency.
+- Performed extensive data cleaning and validation on large datasets from multiple sources, ensuring data integrity for critical business reporting.
+- Utilized SQL and Python scripts to automate data extraction, transformation, and loading (ETL) processes, reducing manual effort by 20 hours per week.
+- Communicated complex analytical findings and insights to executive stakeholders through clear and concise reports and presentations, influencing strategic planning.
+- Collaborated with product teams to define data requirements and track user engagement metrics, contributing to product development roadmap decisions.
+
+Data Analyst
+Granite Infra | Jun 2017 - Dec 2019
+- Created and delivered regular performance reports using Power BI and SQL, providing insights into project timelines, resource allocation, and budget adherence.
+- Conducted in-depth analysis of operational data to identify trends and anomalies, recommending process improvements that resulted in a 10% reduction in project delays.
+- Cleaned and structured disparate data sources into unified datasets for analysis, improving data accessibility for the operations team.
+- Supported business units by answering ad-hoc data-related queries and generating custom reports to meet specific analytical needs.
+- Assisted in the design and implementation of new data collection methodologies to enhance data quality.
+
+Junior Data Analyst
+Copperleaf Consulting | Jul 2016 - May 2017
+- Assisted senior analysts in data cleaning and preparation for client reporting projects.
+- Generated basic reports and charts from structured data using SQL queries.
+- Contributed to the development of data dictionaries and documentation for client datasets.
+- Supported stakeholder communication by preparing data summaries for team meetings.
+
+EDUCATION
+B.Com with a Data Analytics certificate, Anna University, 2016

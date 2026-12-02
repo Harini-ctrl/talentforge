@@ -1,0 +1,30 @@
+Yash Patel
+yash.patel@example.com | +1 (415) 555-0116 | Bengaluru, India
+DATA ANALYST
+
+SUMMARY
+Results-oriented Data Analyst with 3 years of experience leveraging data to drive business insights and improve decision-making. Proven ability to clean, analyze, and visualize complex datasets using Python, SQL, and Tableau. Skilled in developing comprehensive reports and interactive dashboards that communicate key findings effectively. Seeking to apply analytical expertise to a challenging role.
+
+SKILLS
+Tableau, reporting, data cleaning, Python, dashboards, SQL, statistics
+
+EXPERIENCE
+Senior Data Analyst
+Lattice Labs | Jan 2023 - Present
+- Developed and maintained interactive dashboards in Tableau to monitor key performance indicators (KPIs) for product development, leading to a 15% faster identification of project bottlenecks.
+- Performed extensive data cleaning and preprocessing on large datasets using Python and SQL, ensuring data accuracy for critical business reports.
+- Utilized statistical methods to analyze user behavior data, providing actionable insights that informed product roadmap prioritization.
+- Created automated reporting systems that reduced manual report generation time by 40%, allowing stakeholders to access timely business intelligence.
+- Collaborated with cross-functional teams to define data requirements and deliver ad-hoc analyses supporting strategic initiatives.
+
+Data Analyst
+Saffron Retail | Jan 2022 - Dec 2022
+- Analyzed sales and customer data using SQL and Python to identify trends and patterns, contributing to a 10% increase in targeted marketing campaign effectiveness.
+- Built initial versions of sales performance dashboards in Tableau, providing clear visualizations of revenue and profit margins.
+- Conducted data cleaning operations to resolve inconsistencies and improve data quality for reporting purposes.
+- Supported the marketing team with data-driven insights for promotional activities.
+- Generated regular reports on inventory levels and sales forecasts.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+VIT Vellore | 2022

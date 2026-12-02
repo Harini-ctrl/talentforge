@@ -1,0 +1,32 @@
+Aryan Desai
+aryan.desai@example.com | +1 (415) 555-0181 | Hyderabad, India
+ACCOUNTANT
+
+SUMMARY
+Detail-oriented and results-driven Accountant with 3 years of experience in financial statement preparation, accounts payable management, and tax deduction at source (TDS) processing. Proven ability to streamline month-end close procedures and leverage data visualization tools like Power BI for insightful financial reporting. Seeking to apply a strong foundation in accounting principles and a proactive approach to problem-solving in a challenging new role.
+
+SKILLS
+financial statements, accounts payable, TDS, Tally, month-end close, Power BI
+
+EXPERIENCE
+Vantage Cloudworks
+Accountant | Jan 2022 - Present
+- Managed end-to-end accounts payable processes, ensuring timely and accurate payments to vendors, reducing late payment penalties by 15%.
+- Prepared and analyzed monthly financial statements, including P&L, balance sheets, and cash flow statements, to support management decision-making.
+- Processed and reconciled TDS entries, ensuring compliance with Indian tax regulations and accurately filing quarterly returns.
+- Utilized Tally software for day-to-day accounting operations, including journal entries, ledger maintenance, and bank reconciliations.
+- Contributed to the month-end close process by performing account reconciliations and preparing supporting documentation, improving efficiency by 10%.
+- Developed interactive dashboards in Power BI to visualize key financial metrics, enabling quicker identification of trends and potential issues.
+
+Lotus Learning
+Junior Accountant | Jan 2020 - Dec 2021
+- Assisted in the preparation of financial statements and supporting schedules for audit purposes.
+- Handled accounts payable functions, including invoice processing, vendor communication, and payment scheduling.
+- Gained proficiency in Tally for recording financial transactions and generating basic reports.
+- Supported the month-end close activities by performing data entry and verifying transaction accuracy.
+- Learned foundational principles of TDS calculation and its application in various transactions.
+
+EDUCATION
+B.Com, CA Inter
+Amity University
+2023

@@ -1,0 +1,23 @@
+Gauri Verma
+gauri.verma@example.com | +1 (415) 555-0130 | Kochi, India
+JUNIOR ACCOUNTANT
+
+SUMMARY
+Detail-oriented Junior Accountant with 2 years of experience in financial operations, including accounts payable, general ledger management, and reconciliation. Proficient in SAP FI and Tally, with a strong understanding of GST regulations and financial statement preparation. Eager to leverage accounting expertise and developing Python skills to contribute to a dynamic finance team.
+
+SKILLS
+accounts payable, GST, SAP FI, general ledger, Tally, reconciliation, financial statements, Python
+
+EXPERIENCE
+Saffron Retail
+Junior Accountant | Jan 2023 - Present
+
+- Managed the end-to-end accounts payable process, ensuring timely and accurate processing of invoices and payments, reducing late payment penalties by 15%.
+- Performed monthly bank reconciliations and general ledger reconciliations, identifying and resolving discrepancies efficiently.
+- Assisted in the preparation of monthly and quarterly financial statements, ensuring compliance with accounting standards.
+- Supported the implementation of new GST filing procedures, ensuring accurate tax calculations and timely submissions.
+- Utilized SAP FI for transaction processing, data entry, and generating financial reports.
+- Developed basic Python scripts to automate repetitive data extraction tasks, saving approximately 5 hours of manual work per week.
+
+EDUCATION
+B.Com, CA Inter, University of Mumbai, 2023

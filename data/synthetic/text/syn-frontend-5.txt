@@ -1,0 +1,37 @@
+Dev Chatterjee
+dev.chatterjee@example.com | +1 (415) 555-0109 | Kochi, India
+LEAD FRONTEND DEVELOPER
+
+SUMMARY
+A highly accomplished and results-oriented Lead Frontend Developer with 10 years of experience building robust and user-centric web applications. Proven ability to lead cross-functional teams, mentor junior developers, and deliver complex projects on time and within budget. Expertise in modern frontend technologies and a strong understanding of the full software development lifecycle. Passionate about creating intuitive user interfaces and optimizing performance.
+
+SKILLS
+Next.js, CSS, React, TypeScript, JavaScript, Jest, wireframing
+
+EXPERIENCE
+Lead Frontend Developer
+Orchid Fintech | Mar 2020 - Present
+- Led a team of 5 frontend developers in the design and implementation of a new customer-facing trading platform using Next.js and TypeScript.
+- Developed reusable React components and established comprehensive unit and integration tests with Jest, achieving 90% code coverage.
+- Collaborated closely with UX designers to translate wireframing concepts into pixel-perfect, responsive UIs with advanced CSS techniques.
+- Mentored junior developers on best practices for React, TypeScript, and modern JavaScript development, improving team productivity.
+- Contributed to architectural decisions, focusing on performance optimization and scalability of the frontend codebase.
+
+Senior Frontend Engineer
+Peacock Payments | Jun 2017 - Feb 2020
+- Spearheaded the frontend development for a major payment gateway redesign, significantly improving user conversion rates.
+- Implemented dynamic user interfaces using React and JavaScript, integrating with various backend APIs.
+- Utilized Jest for unit testing key application logic, ensuring application stability and reducing bug reports.
+- Worked with designers to create interactive wireframes and prototypes, ensuring clear communication of design intent.
+- Enhanced existing CSS to ensure cross-browser compatibility and adherence to brand guidelines.
+
+Frontend Developer
+Kestrel Analytics | Aug 2015 - May 2017
+- Developed and maintained frontend features for a business intelligence dashboard using React and JavaScript.
+- Wrote unit tests using Jest to ensure the reliability of frontend components.
+- Collaborated with product managers to understand requirements and translate them into functional user interfaces.
+- Gained experience in building responsive layouts using CSS and ensuring a seamless user experience across devices.
+
+EDUCATION
+B.Tech in Information Technology
+Amity University | 2015

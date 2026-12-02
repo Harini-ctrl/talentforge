@@ -1,0 +1,37 @@
+Kavya Khan
+kavya.khan@example.com | +1 (415) 555-0154 | Pune, India
+LEAD BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Accomplished Lead Backend Software Engineer with 14 years of experience designing, developing, and deploying scalable and resilient microservices. Proven ability to lead teams, mentor junior engineers, and deliver high-quality software solutions. Expertise in building robust APIs, optimizing data pipelines, and leveraging cloud technologies to drive business value.
+
+SKILLS
+FastAPI, Redis, microservices, Kafka, Java, Spring Boot, AWS
+
+EXPERIENCE
+Lead Backend Software Engineer
+Saffron Retail | Jan 2019 - Present
+- Led a team of 5 backend engineers in developing and maintaining the core microservices architecture for the e-commerce platform using Java and Spring Boot.
+- Designed and implemented a real-time inventory management system leveraging Kafka for asynchronous communication between services, reducing stock discrepancies by 30%.
+- Optimized database performance and caching strategies using Redis, resulting in a 25% improvement in API response times for critical product catalog services.
+- Spearheaded the migration of key services to AWS, implementing CI/CD pipelines and improving system uptime to 99.99%.
+- Developed and deployed new features for the order processing system using FastAPI, enabling faster checkout experiences for customers.
+
+Senior Backend Engineer
+Zephyr Mobility | Jun 2015 - Dec 2018
+- Developed and maintained backend services for a ride-sharing application, focusing on Java, Spring Boot, and microservices architecture.
+- Implemented a robust messaging queue system using Kafka to handle high volumes of ride requests and driver communications efficiently.
+- Designed and integrated Redis for session management and caching of frequently accessed data, improving application responsiveness.
+- Contributed to the design and development of location tracking services deployed on AWS.
+- Collaborated with frontend teams to define and implement robust APIs.
+
+Backend Software Engineer
+Bluepeak Software | Aug 2011 - May 2015
+- Developed backend components for enterprise software solutions using Java and Spring.
+- Worked with relational databases and implemented data access layers.
+- Participated in the design and implementation of RESTful APIs.
+- Gained foundational experience in cloud deployments and message queuing technologies.
+
+EDUCATION
+B.Tech in Computer Science
+Delhi University | 2011

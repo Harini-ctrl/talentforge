@@ -1,0 +1,22 @@
+Vihaan Bhat
+vihaan.bhat@example.com | +1 (415) 555-0145 | Pune, India
+JUNIOR UX DESIGNER
+
+SUMMARY
+A highly motivated and detail-oriented Junior UX Designer with 1 year of experience in creating intuitive and user-centered digital experiences. Proficient in a range of design tools and methodologies, with a strong focus on translating user needs into functional and engaging interfaces. Eager to contribute to innovative projects and further develop expertise in interaction design and usability.
+
+SKILLS
+Adobe XD, wireframing, usability testing, interaction design, Figma, design systems, Redux
+
+EXPERIENCE
+Junior UX Designer
+Lotus Learning | Jan 2024 - Present
+- Collaborated with product managers and developers to define user flows and wireframes for new educational features, ensuring alignment with user needs and business objectives.
+- Conducted usability testing sessions with target users to gather feedback on prototypes, identifying key areas for improvement in navigation and content hierarchy.
+- Created high-fidelity mockups and interactive prototypes using Figma and Adobe XD, demonstrating the intended user experience and interaction patterns.
+- Contributed to the development and maintenance of the company's design system, ensuring consistency across all product interfaces.
+- Assisted in the design and iteration of UI elements based on user feedback and usability testing results, focusing on enhancing clarity and ease of use.
+
+EDUCATION
+B.Des in Interaction Design
+Delhi University | 2024

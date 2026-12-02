@@ -1,0 +1,36 @@
+# Render blueprint: New > Blueprint > pick this repository. Fill in the secrets in the dashboard
+# (they are never stored here). The container serves the API and the UI on one URL.
+services:
+  - type: web
+    name: talentforge
+    runtime: docker
+    plan: starter            # bge-small and LangGraph need more memory than the free plan's 512 MB
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: API_TOKEN
+        generateValue: true  # Admin token for scripts; people sign in with API_USERS
+      - key: API_USERS
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true  # Signs UI sessions; changing this signs everyone out
+      - key: LANGFUSE_PUBLIC_KEY
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false
+      - key: LANGFUSE_HOST
+        value: https://cloud.langfuse.com
+      - key: QDRANT_SCOPE_FILTER
+        value: "true"
+      - key: TRUST_FORWARDED_FOR
+        value: "true"        # Render's proxy sets X-Forwarded-For
+      - key: EMAIL_MODE
+        value: dry_run

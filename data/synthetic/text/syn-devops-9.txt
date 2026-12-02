@@ -1,0 +1,38 @@
+Dev Mehta
+dev.mehta@example.com | +1 (415) 555-0173 | Ahmedabad, India
+SENIOR DEVOPS ENGINEER
+
+SUMMARY
+Highly accomplished Senior DevOps Engineer with 9 years of experience in designing, implementing, and managing scalable and reliable cloud infrastructure and CI/CD pipelines. Proven ability to optimize system performance, enhance security, and streamline development workflows. Expertise in cloud platforms, containerization, infrastructure as code, and monitoring solutions. Adept at collaborating with cross-functional teams to achieve business objectives.
+
+SKILLS
+Prometheus, Kubernetes, Terraform, AWS, Jenkins, Docker, CI/CD, Redis
+
+EXPERIENCE
+Senior DevOps Engineer
+Monsoon Media | Jan 2021 - Present
+- Led the design and implementation of a robust CI/CD pipeline using Jenkins and Docker, reducing deployment times by 40% and increasing release frequency.
+- Managed and optimized Kubernetes clusters on AWS, ensuring high availability and scalability for critical applications.
+- Developed and maintained Terraform modules for provisioning and managing AWS infrastructure, achieving 99.9% uptime and significant cost savings through resource optimization.
+- Implemented Prometheus and Grafana for comprehensive monitoring and alerting of application and infrastructure performance, enabling proactive issue resolution.
+- Integrated Redis for caching and session management, improving application response times by 25%.
+
+DevOps Engineer
+Granite Infra | Mar 2018 - Dec 2020
+- Spearheaded the migration of on-premises infrastructure to AWS, leveraging Terraform for automated provisioning and configuration management.
+- Established and maintained CI/CD workflows using Jenkins, enabling automated builds, testing, and deployments for multiple microservices.
+- Containerized applications using Docker, improving consistency across development, testing, and production environments.
+- Set up and managed Docker Swarm for orchestrating containerized applications.
+- Implemented basic monitoring solutions to track system health and performance.
+
+Junior DevOps Engineer
+Saffron Retail | Jul 2016 - Feb 2018
+- Assisted in the setup and maintenance of CI/CD pipelines for web applications.
+- Gained hands-on experience with cloud services on AWS.
+- Supported the deployment and management of Docker containers.
+- Participated in daily stand-ups and contributed to team code reviews.
+- Monitored system logs and performed basic troubleshooting.
+
+EDUCATION
+B.E. in Electronics
+Osmania University | 2016

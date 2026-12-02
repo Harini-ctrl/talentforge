@@ -1,0 +1,29 @@
+Arjun Sharma
+arjun.sharma@example.com | +1 (415) 555-0162 | Bengaluru, India
+DATA SCIENTIST
+
+SUMMARY
+Highly analytical and results-oriented Data Scientist with 5 years of experience leveraging machine learning and statistical modeling to drive business insights and product improvements. Proven ability to design and implement A/B tests, perform complex feature engineering, and translate data into actionable strategies. Seeking to apply expertise in a challenging role focused on data-driven decision-making.
+
+SKILLS
+Python, machine learning, A/B testing, feature engineering, scikit-learn, statistics, PyTorch, reporting
+
+EXPERIENCE
+Data Scientist
+Granite Infra | Jan 2022 - Present
+- Developed and deployed machine learning models for predictive maintenance, reducing equipment downtime by 15% through early anomaly detection.
+- Designed and executed A/B tests for new product features, analyzing results using statistical methods to inform go/no-go decisions and achieve a 10% uplift in user engagement.
+- Performed extensive feature engineering on large-scale sensor data, creating novel features that improved model accuracy by 8%.
+- Built automated reporting dashboards using Python and PyTorch to track key performance indicators and communicate findings to stakeholders.
+- Utilized scikit-learn for model selection, hyperparameter tuning, and performance evaluation across various predictive tasks.
+
+Data Analyst
+Nimbus Systems | Jul 2020 - Dec 2021
+- Analyzed user behavior data to identify trends and provide insights for product development, contributing to a 5% increase in customer retention.
+- Implemented statistical models to understand customer segmentation and personalize marketing campaigns.
+- Assisted in the design and analysis of early-stage A/B tests for website optimizations.
+- Generated regular reports on key business metrics using Python and statistical analysis, supporting data-driven strategy formulation.
+
+EDUCATION
+M.Sc in Statistics
+Jadavpur University | 2020

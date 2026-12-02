@@ -1,0 +1,30 @@
+Swati Agarwal
+swati.agarwal@example.com | +1 (415) 555-0102 | Kochi, India
+BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Results-oriented Backend Software Engineer with 5 years of experience designing, developing, and deploying robust and scalable applications. Proven ability to contribute to all phases of the software development lifecycle, with a strong focus on building efficient APIs and optimizing database performance. Adept at leveraging CI/CD pipelines and containerization technologies to streamline development and deployment processes. Seeking to apply expertise in backend development to challenging projects.
+
+SKILLS
+Spring Boot, PostgreSQL, Django, Docker, Python, Redis, CI/CD
+
+EXPERIENCE
+Senior Backend Engineer
+Peacock Payments | Jan 2022 - Present
+- Developed and maintained microservices using Spring Boot and Python, handling high-volume transaction processing and ensuring data integrity.
+- Designed and implemented RESTful APIs to support new payment gateway integrations, reducing integration time by 15%.
+- Optimized PostgreSQL database queries and schema design, leading to a 20% improvement in application response times for critical endpoints.
+- Implemented CI/CD pipelines using Jenkins and Docker, enabling automated testing and deployment, which decreased deployment failures by 25%.
+- Utilized Redis for caching frequently accessed data, significantly improving the performance of user authentication and session management.
+
+Backend Software Engineer
+Kestrel Analytics | Jul 2021 - Dec 2021
+- Contributed to the development of a data analytics platform using Django and Python, building backend services for data ingestion and processing.
+- Wrote unit and integration tests to ensure the quality and reliability of new features, achieving 90% test coverage.
+- Collaborated with frontend developers to define API contracts and ensure seamless data flow between services.
+- Assisted in setting up Docker environments for local development and testing, improving developer productivity.
+- Gained experience with PostgreSQL for data storage and retrieval in a data-intensive application.
+
+EDUCATION
+B.Tech in Computer Science
+Savitribai Phule Pune University | 2021

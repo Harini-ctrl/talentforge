@@ -1,0 +1,38 @@
+Pooja Kulkarni
+pooja.kulkarni@example.com | +1 (415) 555-0149 | Mumbai, India
+LEAD UX DESIGNER
+
+SUMMARY
+A highly accomplished and results-oriented Lead UX Designer with 12 years of experience driving user-centered design strategies and delivering intuitive, engaging digital products. Proven ability to lead cross-functional teams, conduct comprehensive user research, and translate complex requirements into elegant design solutions. Passionate about advocating for the user and continuously improving product usability through iterative testing and data-driven insights.
+
+SKILLS
+user research, usability testing, Adobe XD, interaction design, wireframing, design systems, CSS
+
+EXPERIENCE
+Lead UX Designer
+Indigo Logistics | Jan 2019 - Present
+- Led the UX design team in developing a new suite of logistics management tools, resulting in a 25% reduction in user error rates and a 15% increase in operational efficiency.
+- Conducted extensive user research, including interviews and surveys, to identify pain points and unmet needs within the logistics workflow.
+- Developed high-fidelity prototypes in Adobe XD and created detailed wireframes to communicate interaction design concepts to engineering and product teams.
+- Established and maintained a comprehensive design system, ensuring consistency and scalability across multiple product lines and accelerating design delivery by 30%.
+- Collaborated closely with front-end developers to ensure accurate implementation of designs, providing detailed CSS specifications where necessary.
+
+Senior UX Designer
+Kestrel Analytics | Mar 2015 - Dec 2018
+- Spearheaded the redesign of a complex data visualization platform, improving user comprehension of key metrics by 40% through enhanced interaction design and clearer information architecture.
+- Performed rigorous usability testing on new features, identifying critical usability issues and recommending design improvements that were implemented prior to launch.
+- Created detailed user flows, wireframes, and interactive prototypes to effectively communicate design intent and gather early feedback.
+- Contributed to the development of initial design system components, promoting design consistency within the product team.
+- Utilized Adobe XD for rapid prototyping and iteration on user interface designs.
+
+UX Designer
+Nimbus Systems | Jul 2013 - Feb 2015
+- Contributed to the design of a customer-facing web application, focusing on creating an intuitive and user-friendly experience.
+- Conducted user research to understand target audience needs and preferences for a new e-commerce platform.
+- Developed wireframes and mockups to visualize user interfaces and interaction flows.
+- Participated in usability testing sessions, documenting user feedback and contributing to design revisions.
+- Gained foundational experience in CSS for styling web interfaces.
+
+EDUCATION
+B.Des in Interaction Design
+Delhi University | 2013

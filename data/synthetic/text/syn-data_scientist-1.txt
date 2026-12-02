@@ -1,0 +1,22 @@
+Arjun Rao
+arjun.rao@example.com | +1 (415) 555-0110 | Ahmedabad, India
+JUNIOR DATA SCIENTIST
+
+SUMMARY
+Highly motivated Junior Data Scientist with 2 years of experience in applying machine learning and deep learning techniques to extract actionable insights from complex datasets. Proven ability to develop predictive models, perform feature engineering, and conduct A/B testing to drive data-informed decisions. Eager to contribute to innovative projects and further develop expertise in data science and artificial intelligence.
+
+SKILLS
+deep learning, machine learning, pandas, NLP, feature engineering, A/B testing, Python, dashboards
+
+EXPERIENCE
+Nimbus Systems
+Data Science Intern | Aug 2023 - Present
+- Developed and implemented machine learning models for customer churn prediction, achieving a 15% improvement in accuracy using Python and scikit-learn.
+- Utilized pandas for extensive data cleaning, manipulation, and exploratory data analysis on large customer datasets.
+- Applied NLP techniques to analyze customer feedback, identifying key sentiment drivers and emerging trends.
+- Contributed to feature engineering efforts to enhance model performance, focusing on creating robust and informative variables.
+- Assisted in the design and analysis of A/B tests for new product features, providing data-driven recommendations for optimization.
+- Built interactive dashboards using Python libraries to visualize model performance and key business metrics for stakeholders.
+
+EDUCATION
+M.Sc in Statistics, Anna University, 2023

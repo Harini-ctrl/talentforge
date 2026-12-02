@@ -1,0 +1,22 @@
+Shreya Joshi
+shreya.joshi@example.com | +1 (415) 555-0150 | Chennai, India
+JUNIOR BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Motivated Junior Backend Software Engineer with 2 years of experience in developing and deploying scalable microservices. Proven ability to contribute to all phases of the software development lifecycle, from design to production. Eager to leverage expertise in Django, Spring Boot, and Kafka to build robust and efficient backend systems.
+
+SKILLS
+Django, Spring Boot, Kafka, Docker, microservices, Redis, FastAPI, Prometheus
+
+EXPERIENCE
+Junior Backend Software Engineer
+Orchid Fintech | Jan 2024 - Present
+- Developed and maintained microservices using Spring Boot, contributing to a 15% improvement in API response times.
+- Implemented Kafka producers and consumers to facilitate asynchronous communication between services, reducing inter-service latency by 20%.
+- Utilized Docker for containerization, ensuring consistent deployment environments and simplifying the CI/CD pipeline.
+- Integrated Redis for caching frequently accessed data, leading to a 25% reduction in database load.
+- Monitored service health and performance using Prometheus, identifying and resolving critical issues proactively.
+
+EDUCATION
+B.Tech in Computer Science
+Delhi University | 2024

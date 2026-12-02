@@ -1,0 +1,22 @@
+Meera Shetty
+meera.shetty@example.com | +1 (415) 555-0115 | Chennai, India
+JUNIOR DATA ANALYST
+
+SUMMARY
+A motivated Junior Data Analyst with two years of experience in data manipulation, analysis, and reporting. Proven ability to clean and transform raw data, develop insightful dashboards, and communicate findings effectively to stakeholders. Eager to leverage Python, SQL, and feature engineering skills to drive data-informed decisions.
+
+SKILLS
+Python, dashboards, SQL, stakeholder communication, data cleaning, Excel, reporting, feature engineering
+
+EXPERIENCE
+Data Analyst
+Orchid Fintech | Jan 2023 - Present
+- Performed data cleaning and preprocessing using Python and SQL to ensure data accuracy and consistency for critical business reports.
+- Developed interactive dashboards in Excel and other tools to visualize key performance indicators, enabling stakeholders to track progress against goals.
+- Extracted and analyzed large datasets using SQL queries to identify trends, anomalies, and opportunities for business improvement.
+- Collaborated with product and engineering teams to understand data requirements and provide insights for new feature development, contributing to feature engineering efforts.
+- Generated regular reports on financial metrics and user behavior, presenting findings to management and cross-functional teams through clear stakeholder communication.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+Osmania University | 2023

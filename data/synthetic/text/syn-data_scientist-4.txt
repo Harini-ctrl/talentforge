@@ -1,0 +1,37 @@
+Nikhil Joshi
+nikhil.joshi@example.com | +1 (415) 555-0113 | Hyderabad, India
+SENIOR DATA SCIENTIST
+
+SUMMARY
+Results-oriented Senior Data Scientist with 10 years of experience leveraging advanced machine learning, statistical modeling, and data analysis techniques to drive business insights and product innovation. Proven ability to design and implement A/B tests, perform complex feature engineering, and build robust predictive models. Adept at translating complex data findings into actionable recommendations and clear dashboards for stakeholders. Seeking to apply expertise in a challenging role focused on data-driven decision-making.
+
+SKILLS
+machine learning, statistics, A/B testing, scikit-learn, feature engineering, pandas, dashboards
+
+EXPERIENCE
+Senior Data Scientist
+Zephyr Mobility | Jan 2020 - Present
+- Developed and deployed machine learning models for demand forecasting, improving prediction accuracy by 15% and optimizing resource allocation.
+- Designed and executed A/B tests for new ride-sharing features, leading to a 10% increase in user engagement through data-backed iterative improvements.
+- Performed extensive feature engineering on large-scale geospatial and temporal datasets using pandas and scikit-learn to enhance model performance.
+- Built interactive dashboards to visualize key performance indicators and model outputs, enabling real-time monitoring for product teams.
+- Collaborated with engineering and product teams to define metrics, interpret results, and implement data-driven strategies.
+
+Data Scientist
+Kestrel Analytics | Jun 2017 - Dec 2019
+- Applied statistical methods and machine learning algorithms to analyze customer behavior, identifying key segments for targeted marketing campaigns.
+- Built predictive models for customer churn, achieving a 20% reduction in attrition rates through proactive retention strategies.
+- Utilized pandas for data manipulation and cleansing of diverse data sources, ensuring data integrity for analysis.
+- Contributed to the design and analysis of A/B tests for website optimizations, resulting in a 5% uplift in conversion rates.
+- Developed reports and visualizations to communicate analytical findings to non-technical stakeholders.
+
+Junior Data Analyst
+Harbor Insurance | Jul 2016 - May 2017
+- Assisted in the statistical analysis of insurance claims data to identify trends and potential fraud indicators.
+- Performed data extraction, transformation, and loading tasks using SQL and pandas.
+- Supported the development of dashboards to track key operational metrics for underwriting and claims departments.
+- Contributed to basic feature engineering for preliminary modeling efforts.
+
+EDUCATION
+M.Sc in Statistics
+University of Mumbai | 2016

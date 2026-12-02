@@ -1,166 +1,111 @@
-"""Section-aware resume chunking with parent-child links and stable IDs.
+"""Split a resume into chunks: sections, then job entries, then a size limit.
 
-A parent is one resume section. A child chunk is a slice of a section small enough to embed.
-Retrieval searches children; the parent gives surrounding context for citations.
-IDs are derived from content, so re-ingesting the same resume yields the same IDs and
-an upsert into Qdrant overwrites instead of duplicating.
+Our code only marks the structure: a section heading becomes '## section' and the line that starts a
+job (a title line just above a date range, or the date line itself) becomes '### job'. LangChain's
+MarkdownHeaderTextSplitter cuts on those marks and records them as metadata, and its
+RecursiveCharacterTextSplitter caps each piece at 900 characters with 100 overlap. The embedded text
+starts with "title | section"; the plain chunk is kept in metadata["text"] as evidence.
 """
-import hashlib
+
+from __future__ import annotations
+
 import re
-from dataclasses import dataclass
 
-from talentforge.ingestion.pii import mask_pii
+from langchain_core.documents import Document
+from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter
 
-MAX_CHUNK_CHARS = 700
+from talentforge.ingestion.sections import section_of
 
-_SECTION_ALIASES: dict[str, tuple[str, ...]] = {
-    "summary": ("summary", "profile", "objective", "about me", "professional summary"),
-    "experience": (
-        "experience",
-        "work experience",
-        "professional experience",
-        "employment",
-        "employment history",
-        "work history",
-        "internships",
-    ),
-    "education": ("education", "academics", "academic background", "qualifications"),
-    "skills": ("skills", "technical skills", "key skills", "core competencies", "tech stack"),
-    "projects": ("projects", "personal projects", "academic projects", "key projects"),
-    "certifications": ("certifications", "certificates", "licenses", "courses"),
-    "achievements": ("achievements", "awards", "honors", "publications", "accomplishments"),
-}
-_HEADING_TO_TYPE = {alias: kind for kind, aliases in _SECTION_ALIASES.items() for alias in aliases}
+CHUNK_SIZE = 900
+CHUNK_OVERLAP = 100
+MIN_SUBSTANCE = 15  # letters and digits left once placeholders are removed
+MAX_DATE_LINE = 120
+MAX_TITLE_LINE = 70
+
+_MONTH = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?"
+_DATE = rf"(?:{_MONTH}\s+\d{{4}}|\d{{1,2}}/\d{{4}}|\d{{4}})"
+DATE_RANGE = re.compile(rf"{_DATE}\s*(?:-|to)\s*(?:{_DATE}|Current|Present|Now)", re.IGNORECASE)
+_PLACEHOLDER = re.compile(r"\[(?:EMAIL|PHONE|URL|NAME)\]")
+
+_header_splitter = MarkdownHeaderTextSplitter(
+    headers_to_split_on=[("##", "section"), ("###", "job")], strip_headers=True
+)
+_size_splitter = RecursiveCharacterTextSplitter(chunk_size=CHUNK_SIZE, chunk_overlap=CHUNK_OVERLAP)
 
 
-@dataclass(frozen=True)
-class ParentSection:
-    parent_id: str
-    candidate_id: str
-    section_type: str
-    source_version: str
-    text: str
+def is_title_line(line: str) -> bool:
+    """A short line that could be a job title: capitalised, no dates, no full stop, no bullet."""
+    s = line.strip()
+    return (
+        0 < len(s) <= MAX_TITLE_LINE
+        and s[0].isupper()
+        and not DATE_RANGE.search(s)
+        and not s.endswith((".", ",", ";", ":"))
+        and not s.startswith(("-", "*"))
+    )
 
 
-@dataclass(frozen=True)
-class ResumeChunk:
-    chunk_id: str
-    parent_id: str
-    candidate_id: str
-    section_type: str
-    source_version: str
-    ordinal: int
-    text: str
+def _is_date_line(line: str) -> bool:
+    return bool(DATE_RANGE.search(line)) and len(line) < MAX_DATE_LINE
 
 
-@dataclass(frozen=True)
-class ChunkedResume:
-    source_version: str
-    parents: list[ParentSection]
-    chunks: list[ResumeChunk]
+def to_markdown(text: str) -> str:
+    """Mark section headings as '##' and job starts as '###' for the markdown header splitter."""
+    lines = text.splitlines()
+    out: list[str] = []
+    section = "header"
+    date_line_used: set[int] = set()
+    for i, line in enumerate(lines):
+        heading = section_of(line)
+        if heading is not None:
+            section = heading
+            out.append(f"## {section}")
+            continue
+        if section == "experience":
+            following = lines[i + 1] if i + 1 < len(lines) else ""
+            if is_title_line(line) and _is_date_line(following):
+                out.append(f"### {line.strip()}")
+                date_line_used.add(i + 1)
+                continue
+            if _is_date_line(line) and i not in date_line_used:
+                out.append(f"### {line.strip()}")
+                continue
+        out.append(line)
+    return "\n".join(out)
 
 
-def _digest(*parts: str) -> str:
-    return hashlib.sha256("\x1f".join(parts).encode()).hexdigest()[:32]
+def substance(text: str) -> int:
+    """How many letters and digits a piece has once placeholders such as [NAME] are removed."""
+    return len(re.sub(r"\W+", "", _PLACEHOLDER.sub("", text)))
 
 
-def source_version_of(resume_text: str) -> str:
-    return hashlib.sha256(resume_text.encode()).hexdigest()[:12]
-
-
-def _heading_type(line: str) -> str | None:
-    key = line.strip().rstrip(":").strip().lower()
-    if not key or len(key) > 40:
-        return None
-    return _HEADING_TO_TYPE.get(key)
-
-
-def split_sections(text: str) -> list[tuple[str, str]]:
-    """Return (section_type, body) pairs. Text before the first heading is 'header'."""
-    sections: list[tuple[str, list[str]]] = [("header", [])]
-    for line in text.splitlines():
-        kind = _heading_type(line)
-        if kind is not None:
-            sections.append((kind, []))
-        else:
-            sections[-1][1].append(line)
-    result = [(kind, "\n".join(lines).strip()) for kind, lines in sections]
-    return [(kind, body) for kind, body in result if body]
-
-
-def _blocks(body: str) -> list[str]:
-    """Split a section into blank-line separated blocks."""
-    blocks: list[str] = []
-    current: list[str] = []
-    for line in body.splitlines():
-        if not line.strip():
-            if current:
-                blocks.append("\n".join(current))
-                current = []
-        else:
-            current.append(line)
-    if current:
-        blocks.append("\n".join(current))
-    return blocks
-
-
-def _split_long(block: str, limit: int) -> list[str]:
-    if len(block) <= limit:
-        return [block]
-    pieces: list[str] = []
-    current = ""
-    for unit in re.split(r"(?<=[.!?])\s+|\n", block):
-        while len(unit) > limit:  # a single unit with no break points
-            cut = unit.rfind(" ", 0, limit)
-            cut = cut if cut > 0 else limit
-            pieces.append(unit[:cut].strip())
-            unit = unit[cut:].strip()
-        if current and len(current) + len(unit) + 1 > limit:
-            pieces.append(current)
-            current = unit
-        else:
-            current = f"{current} {unit}".strip()
-    if current:
-        pieces.append(current)
-    return [p for p in pieces if p]
-
-
-def _pack(body: str, limit: int) -> list[str]:
-    """Pack consecutive blocks into chunks of at most `limit` characters."""
-    chunks: list[str] = []
-    current = ""
-    for block in (piece for b in _blocks(body) for piece in _split_long(b, limit)):
-        if current and len(current) + len(block) + 2 > limit:
-            chunks.append(current)
-            current = block
-        else:
-            current = f"{current}\n\n{block}".strip()
-    if current:
-        chunks.append(current)
-    return chunks
-
-
-def chunk_resume(
-    candidate_id: str,
-    resume_text: str,
-    *,
-    names: list[str] | None = None,
-    max_chars: int = MAX_CHUNK_CHARS,
-) -> ChunkedResume:
-    """Mask PII, split into sections, and chunk each section.
-
-    `source_version` hashes the original text, so any edit to the resume changes every ID.
-    """
-    version = source_version_of(resume_text)
-    masked = mask_pii(resume_text, names=names)
-    parents: list[ParentSection] = []
-    chunks: list[ResumeChunk] = []
-    for index, (section_type, body) in enumerate(split_sections(masked)):
-        parent_id = _digest(candidate_id, version, section_type, str(index))
-        parents.append(ParentSection(parent_id, candidate_id, section_type, version, body))
-        for ordinal, text in enumerate(_pack(body, max_chars)):
-            chunk_id = _digest(parent_id, str(ordinal), text)
+def chunk_resume(doc: Document) -> list[Document]:
+    """Chunks of one masked resume. The header block (name, contacts, title) is not indexed."""
+    candidate_id = str(doc.metadata["candidate_id"])
+    title = str(doc.metadata.get("title", ""))
+    chunks: list[Document] = []
+    for part in _header_splitter.split_text(to_markdown(doc.page_content)):
+        section = part.metadata.get("section")
+        if not section:
+            continue
+        job = str(part.metadata.get("job", ""))
+        body = f"{job}\n{part.page_content}" if job else part.page_content
+        prefix = " | ".join(x for x in (title, str(section)) if x)
+        for piece in _size_splitter.split_text(body):
+            if substance(piece) < MIN_SUBSTANCE:
+                continue
             chunks.append(
-                ResumeChunk(chunk_id, parent_id, candidate_id, section_type, version, ordinal, text)
+                Document(
+                    page_content=f"{prefix}\n{piece}",
+                    metadata={
+                        "candidate_id": candidate_id,
+                        "chunk_id": f"{candidate_id}:{len(chunks)}",
+                        "title": title,
+                        "section": str(section),
+                        "job": job,
+                        "text": piece,
+                        "source": str(doc.metadata.get("source", "")),
+                    },
+                )
             )
-    return ChunkedResume(version, parents, chunks)
+    return chunks

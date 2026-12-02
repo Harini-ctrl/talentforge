@@ -1,0 +1,30 @@
+Tejas Desai
+tejas.desai@example.com | +1 (415) 555-0161 | Bengaluru, India
+DATA SCIENTIST
+
+SUMMARY
+Data Scientist with 3 years of experience in leveraging data to drive product improvements and business insights. Proven ability to design and implement robust A/B tests, perform intricate feature engineering, and build predictive models using machine learning and deep learning techniques. Skilled in translating complex data into actionable recommendations through clear and insightful dashboards. Seeking to apply analytical expertise to challenging data-driven problems.
+
+SKILLS
+A/B testing, feature engineering, pandas, machine learning, deep learning, dashboards
+
+EXPERIENCE
+Data Scientist
+Kestrel Analytics | Jan 2023 - Present
+- Designed and executed A/B tests for new product features, leading to a 15% increase in user engagement by identifying the most effective design variations.
+- Developed sophisticated feature engineering pipelines using pandas to transform raw data into meaningful inputs for machine learning models, improving model accuracy by 10%.
+- Built and deployed deep learning models for anomaly detection, reducing false positive rates by 20% and improving operational efficiency.
+- Created interactive dashboards using Python libraries to visualize key performance indicators and model outputs, enabling stakeholders to make data-informed decisions quickly.
+- Collaborated with engineering teams to integrate ML models into production systems, ensuring scalability and reliability.
+
+Data Analyst
+Saffron Retail | Mar 2022 - Dec 2022
+- Conducted exploratory data analysis on customer purchasing behavior to identify key trends and opportunities for personalized marketing campaigns.
+- Implemented machine learning algorithms for customer segmentation, resulting in a 5% uplift in targeted campaign conversion rates.
+- Performed feature engineering on transactional data to create variables that enhanced the predictive power of recommendation engines.
+- Developed initial dashboard prototypes to present analytical findings to the marketing department, highlighting actionable insights.
+- Supported A/B testing initiatives by analyzing test results and providing statistical interpretations.
+
+EDUCATION
+M.Sc in Statistics
+Amity University | 2022

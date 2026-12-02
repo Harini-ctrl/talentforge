@@ -1,0 +1,2617 @@
+[
+ {
+  "candidate_id": "syn-backend-1",
+  "role": "backend",
+  "name": "Vikram Sharma",
+  "email": "vikram.sharma@example.com",
+  "phone": "+1 (415) 555-0100",
+  "city": "Bengaluru",
+  "title": "Junior Backend Software Engineer",
+  "years": 2,
+  "skills": [
+   "microservices",
+   "Java",
+   "Spring Boot",
+   "FastAPI",
+   "PostgreSQL"
+  ],
+  "extra_skill": "Kubernetes",
+  "employers": [
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Amity University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-backend-2",
+  "role": "backend",
+  "name": "Farhan Kapoor",
+  "email": "farhan.kapoor@example.com",
+  "phone": "+1 (415) 555-0101",
+  "city": "Hyderabad",
+  "title": "Backend Software Engineer",
+  "years": 4,
+  "skills": [
+   "FastAPI",
+   "Django",
+   "Spring Boot",
+   "PostgreSQL",
+   "Docker",
+   "Java",
+   "Kafka"
+  ],
+  "extra_skill": "CI/CD",
+  "employers": [
+   "Peacock Payments",
+   "Tamarind Health"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "VIT Vellore",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-backend-3",
+  "role": "backend",
+  "name": "Swati Agarwal",
+  "email": "swati.agarwal@example.com",
+  "phone": "+1 (415) 555-0102",
+  "city": "Kochi",
+  "title": "Backend Software Engineer",
+  "years": 5,
+  "skills": [
+   "Spring Boot",
+   "PostgreSQL",
+   "Django",
+   "Docker",
+   "Python",
+   "Redis"
+  ],
+  "extra_skill": "CI/CD",
+  "employers": [
+   "Peacock Payments",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-backend-4",
+  "role": "backend",
+  "name": "Lakshmi Pillai",
+  "email": "lakshmi.pillai@example.com",
+  "phone": "+1 (415) 555-0103",
+  "city": "Chennai",
+  "title": "Senior Backend Software Engineer",
+  "years": 9,
+  "skills": [
+   "Django",
+   "Docker",
+   "PostgreSQL",
+   "Spring Boot",
+   "Kafka",
+   "Java",
+   "FastAPI"
+  ],
+  "extra_skill": "Kubernetes",
+  "employers": [
+   "Zephyr Mobility",
+   "Nimbus Systems",
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Osmania University",
+  "grad_year": 2017
+ },
+ {
+  "candidate_id": "syn-backend-5",
+  "role": "backend",
+  "name": "Omkar Agarwal",
+  "email": "omkar.agarwal@example.com",
+  "phone": "+1 (415) 555-0104",
+  "city": "Ahmedabad",
+  "title": "Lead Backend Software Engineer",
+  "years": 10,
+  "skills": [
+   "Docker",
+   "Spring Boot",
+   "REST APIs",
+   "Django",
+   "microservices",
+   "Python",
+   "PostgreSQL"
+  ],
+  "extra_skill": "Jenkins",
+  "employers": [
+   "Orchid Fintech",
+   "Kestrel Analytics",
+   "Zephyr Mobility"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Delhi University",
+  "grad_year": 2015
+ },
+ {
+  "candidate_id": "syn-frontend-1",
+  "role": "frontend",
+  "name": "Neha Chatterjee",
+  "email": "neha.chatterjee@example.com",
+  "phone": "+1 (415) 555-0105",
+  "city": "Kochi",
+  "title": "Junior Frontend Developer",
+  "years": 2,
+  "skills": [
+   "accessibility",
+   "Redux",
+   "JavaScript",
+   "Next.js",
+   "CSS",
+   "React"
+  ],
+  "extra_skill": "Adobe XD",
+  "employers": [
+   "Tamarind Health"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Anna University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-frontend-2",
+  "role": "frontend",
+  "name": "Gauri Rao",
+  "email": "gauri.rao@example.com",
+  "phone": "+1 (415) 555-0106",
+  "city": "Bengaluru",
+  "title": "Frontend Developer",
+  "years": 3,
+  "skills": [
+   "Jest",
+   "Next.js",
+   "CSS",
+   "React",
+   "Webpack",
+   "JavaScript"
+  ],
+  "extra_skill": "design systems",
+  "employers": [
+   "Granite Infra",
+   "Saffron Retail"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Jadavpur University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-frontend-3",
+  "role": "frontend",
+  "name": "Pooja Rao",
+  "email": "pooja.rao@example.com",
+  "phone": "+1 (415) 555-0107",
+  "city": "Hyderabad",
+  "title": "Frontend Developer",
+  "years": 5,
+  "skills": [
+   "Next.js",
+   "React",
+   "accessibility",
+   "Redux",
+   "JavaScript"
+  ],
+  "extra_skill": "prototyping",
+  "employers": [
+   "Monsoon Media",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Jadavpur University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-frontend-4",
+  "role": "frontend",
+  "name": "Harsh Gupta",
+  "email": "harsh.gupta@example.com",
+  "phone": "+1 (415) 555-0108",
+  "city": "Hyderabad",
+  "title": "Senior Frontend Developer",
+  "years": 8,
+  "skills": [
+   "JavaScript",
+   "React",
+   "HTML",
+   "Redux",
+   "TypeScript",
+   "CSS"
+  ],
+  "extra_skill": "usability testing",
+  "employers": [
+   "Orchid Fintech",
+   "Vantage Cloudworks",
+   "Lotus Learning"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Anna University",
+  "grad_year": 2018
+ },
+ {
+  "candidate_id": "syn-frontend-5",
+  "role": "frontend",
+  "name": "Dev Chatterjee",
+  "email": "dev.chatterjee@example.com",
+  "phone": "+1 (415) 555-0109",
+  "city": "Kochi",
+  "title": "Lead Frontend Developer",
+  "years": 10,
+  "skills": [
+   "Next.js",
+   "CSS",
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "Jest"
+  ],
+  "extra_skill": "wireframing",
+  "employers": [
+   "Orchid Fintech",
+   "Peacock Payments",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Amity University",
+  "grad_year": 2015
+ },
+ {
+  "candidate_id": "syn-data_scientist-1",
+  "role": "data_scientist",
+  "name": "Arjun Rao",
+  "email": "arjun.rao@example.com",
+  "phone": "+1 (415) 555-0110",
+  "city": "Ahmedabad",
+  "title": "Junior Data Scientist",
+  "years": 2,
+  "skills": [
+   "deep learning",
+   "machine learning",
+   "pandas",
+   "NLP",
+   "feature engineering",
+   "A/B testing",
+   "Python"
+  ],
+  "extra_skill": "dashboards",
+  "employers": [
+   "Nimbus Systems"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Anna University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-data_scientist-2",
+  "role": "data_scientist",
+  "name": "Ananya Rao",
+  "email": "ananya.rao@example.com",
+  "phone": "+1 (415) 555-0111",
+  "city": "Pune",
+  "title": "Data Scientist",
+  "years": 4,
+  "skills": [
+   "machine learning",
+   "pandas",
+   "feature engineering",
+   "Python",
+   "A/B testing",
+   "scikit-learn"
+  ],
+  "extra_skill": "Power BI",
+  "employers": [
+   "Saffron Retail",
+   "Zephyr Mobility"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Osmania University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-data_scientist-3",
+  "role": "data_scientist",
+  "name": "Gauri Agarwal",
+  "email": "gauri.agarwal@example.com",
+  "phone": "+1 (415) 555-0112",
+  "city": "Ahmedabad",
+  "title": "Data Scientist",
+  "years": 6,
+  "skills": [
+   "NLP",
+   "pandas",
+   "A/B testing",
+   "Python",
+   "statistics",
+   "feature engineering",
+   "machine learning"
+  ],
+  "extra_skill": "data cleaning",
+  "employers": [
+   "Indigo Logistics",
+   "Monsoon Media"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Osmania University",
+  "grad_year": 2019
+ },
+ {
+  "candidate_id": "syn-data_scientist-4",
+  "role": "data_scientist",
+  "name": "Nikhil Joshi",
+  "email": "nikhil.joshi@example.com",
+  "phone": "+1 (415) 555-0113",
+  "city": "Hyderabad",
+  "title": "Senior Data Scientist",
+  "years": 10,
+  "skills": [
+   "machine learning",
+   "statistics",
+   "A/B testing",
+   "scikit-learn",
+   "feature engineering",
+   "pandas"
+  ],
+  "extra_skill": "dashboards",
+  "employers": [
+   "Zephyr Mobility",
+   "Kestrel Analytics",
+   "Harbor Insurance"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "University of Mumbai",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-data_scientist-5",
+  "role": "data_scientist",
+  "name": "Swati Nair",
+  "email": "swati.nair@example.com",
+  "phone": "+1 (415) 555-0114",
+  "city": "Pune",
+  "title": "Lead Data Scientist",
+  "years": 13,
+  "skills": [
+   "statistics",
+   "scikit-learn",
+   "Python",
+   "NLP",
+   "A/B testing"
+  ],
+  "extra_skill": "reporting",
+  "employers": [
+   "Lotus Learning",
+   "Lattice Labs",
+   "Zephyr Mobility"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2013
+ },
+ {
+  "candidate_id": "syn-data_analyst-1",
+  "role": "data_analyst",
+  "name": "Meera Shetty",
+  "email": "meera.shetty@example.com",
+  "phone": "+1 (415) 555-0115",
+  "city": "Chennai",
+  "title": "Junior Data Analyst",
+  "years": 2,
+  "skills": [
+   "Python",
+   "dashboards",
+   "SQL",
+   "stakeholder communication",
+   "data cleaning",
+   "Excel",
+   "reporting"
+  ],
+  "extra_skill": "feature engineering",
+  "employers": [
+   "Orchid Fintech"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Osmania University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-data_analyst-2",
+  "role": "data_analyst",
+  "name": "Yash Patel",
+  "email": "yash.patel@example.com",
+  "phone": "+1 (415) 555-0116",
+  "city": "Bengaluru",
+  "title": "Data Analyst",
+  "years": 3,
+  "skills": [
+   "Tableau",
+   "reporting",
+   "data cleaning",
+   "Python",
+   "dashboards",
+   "SQL"
+  ],
+  "extra_skill": "statistics",
+  "employers": [
+   "Lattice Labs",
+   "Saffron Retail"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "VIT Vellore",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-data_analyst-3",
+  "role": "data_analyst",
+  "name": "Divya Patel",
+  "email": "divya.patel@example.com",
+  "phone": "+1 (415) 555-0117",
+  "city": "Hyderabad",
+  "title": "Data Analyst",
+  "years": 5,
+  "skills": [
+   "Power BI",
+   "stakeholder communication",
+   "Python",
+   "dashboards",
+   "Tableau"
+  ],
+  "extra_skill": "scikit-learn",
+  "employers": [
+   "Nimbus Systems",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Jadavpur University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-data_analyst-4",
+  "role": "data_analyst",
+  "name": "Leela Joshi",
+  "email": "leela.joshi@example.com",
+  "phone": "+1 (415) 555-0118",
+  "city": "Hyderabad",
+  "title": "Senior Data Analyst",
+  "years": 10,
+  "skills": [
+   "dashboards",
+   "Power BI",
+   "data cleaning",
+   "reporting",
+   "stakeholder communication",
+   "SQL"
+  ],
+  "extra_skill": "Python",
+  "employers": [
+   "Lattice Labs",
+   "Granite Infra",
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Anna University",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-data_analyst-5",
+  "role": "data_analyst",
+  "name": "Karan Menon",
+  "email": "karan.menon@example.com",
+  "phone": "+1 (415) 555-0119",
+  "city": "Pune",
+  "title": "Lead Data Analyst",
+  "years": 12,
+  "skills": [
+   "reporting",
+   "data cleaning",
+   "Python",
+   "Tableau",
+   "dashboards",
+   "Power BI"
+  ],
+  "extra_skill": "NLP",
+  "employers": [
+   "Peacock Payments",
+   "Monsoon Media",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "VIT Vellore",
+  "grad_year": 2013
+ },
+ {
+  "candidate_id": "syn-devops-1",
+  "role": "devops",
+  "name": "Kunal Kulkarni",
+  "email": "kunal.kulkarni@example.com",
+  "phone": "+1 (415) 555-0120",
+  "city": "Chennai",
+  "title": "Junior DevOps Engineer",
+  "years": 2,
+  "skills": [
+   "CI/CD",
+   "Linux",
+   "AWS",
+   "Prometheus",
+   "Kubernetes"
+  ],
+  "extra_skill": "Spring Boot",
+  "employers": [
+   "Saffron Retail"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "VIT Vellore",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-devops-2",
+  "role": "devops",
+  "name": "Zoya Naidu",
+  "email": "zoya.naidu@example.com",
+  "phone": "+1 (415) 555-0121",
+  "city": "Chennai",
+  "title": "DevOps Engineer",
+  "years": 4,
+  "skills": [
+   "AWS",
+   "Prometheus",
+   "Linux",
+   "Kubernetes",
+   "Docker"
+  ],
+  "extra_skill": "REST APIs",
+  "employers": [
+   "Peacock Payments",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-devops-3",
+  "role": "devops",
+  "name": "Kunal Patel",
+  "email": "kunal.patel@example.com",
+  "phone": "+1 (415) 555-0122",
+  "city": "Kochi",
+  "title": "DevOps Engineer",
+  "years": 5,
+  "skills": [
+   "Prometheus",
+   "Kubernetes",
+   "GitHub Actions",
+   "Jenkins",
+   "CI/CD"
+  ],
+  "extra_skill": "Kafka",
+  "employers": [
+   "Lotus Learning",
+   "Saffron Retail"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "University of Mumbai",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-devops-4",
+  "role": "devops",
+  "name": "Meera Mehta",
+  "email": "meera.mehta@example.com",
+  "phone": "+1 (415) 555-0123",
+  "city": "Kochi",
+  "title": "Senior DevOps Engineer",
+  "years": 7,
+  "skills": [
+   "Terraform",
+   "Prometheus",
+   "GitHub Actions",
+   "AWS",
+   "CI/CD",
+   "Linux"
+  ],
+  "extra_skill": "Java",
+  "employers": [
+   "Granite Infra",
+   "Tamarind Health",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2018
+ },
+ {
+  "candidate_id": "syn-devops-5",
+  "role": "devops",
+  "name": "Rashmi Banerjee",
+  "email": "rashmi.banerjee@example.com",
+  "phone": "+1 (415) 555-0124",
+  "city": "Chennai",
+  "title": "Lead DevOps Engineer",
+  "years": 12,
+  "skills": [
+   "GitHub Actions",
+   "Terraform",
+   "Kubernetes",
+   "Jenkins",
+   "monitoring"
+  ],
+  "extra_skill": "Django",
+  "employers": [
+   "Peacock Payments",
+   "Lattice Labs",
+   "Zephyr Mobility"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "Delhi University",
+  "grad_year": 2014
+ },
+ {
+  "candidate_id": "syn-hr-1",
+  "role": "hr",
+  "name": "Tara Iyer",
+  "email": "tara.iyer@example.com",
+  "phone": "+1 (415) 555-0125",
+  "city": "Hyderabad",
+  "title": "Junior HR Generalist",
+  "years": 1,
+  "skills": [
+   "HRIS",
+   "employee relations",
+   "sourcing",
+   "talent acquisition",
+   "performance reviews"
+  ],
+  "extra_skill": "lead generation",
+  "employers": [
+   "Zephyr Mobility"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Amity University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-hr-2",
+  "role": "hr",
+  "name": "Aditya Das",
+  "email": "aditya.das@example.com",
+  "phone": "+1 (415) 555-0126",
+  "city": "Mumbai",
+  "title": "HR Generalist",
+  "years": 4,
+  "skills": [
+   "payroll",
+   "onboarding",
+   "employee relations",
+   "recruiting",
+   "performance reviews",
+   "HRIS",
+   "labour law compliance"
+  ],
+  "extra_skill": "quota attainment",
+  "employers": [
+   "Kestrel Analytics",
+   "Lattice Labs"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "University of Mumbai",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-hr-3",
+  "role": "hr",
+  "name": "Priya Agarwal",
+  "email": "priya.agarwal@example.com",
+  "phone": "+1 (415) 555-0127",
+  "city": "Kochi",
+  "title": "HR Generalist",
+  "years": 5,
+  "skills": [
+   "recruiting",
+   "talent acquisition",
+   "onboarding",
+   "performance reviews",
+   "labour law compliance",
+   "HRIS"
+  ],
+  "extra_skill": "key accounts",
+  "employers": [
+   "Harbor Insurance",
+   "Copperleaf Consulting"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Anna University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-hr-4",
+  "role": "hr",
+  "name": "Ananya Singh",
+  "email": "ananya.singh@example.com",
+  "phone": "+1 (415) 555-0128",
+  "city": "Hyderabad",
+  "title": "Senior HR Generalist",
+  "years": 8,
+  "skills": [
+   "labour law compliance",
+   "onboarding",
+   "recruiting",
+   "employee relations",
+   "performance reviews",
+   "talent acquisition"
+  ],
+  "extra_skill": "lead generation",
+  "employers": [
+   "Kestrel Analytics",
+   "Orchid Fintech",
+   "Peacock Payments"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Amity University",
+  "grad_year": 2017
+ },
+ {
+  "candidate_id": "syn-hr-5",
+  "role": "hr",
+  "name": "Dev Agarwal",
+  "email": "dev.agarwal@example.com",
+  "phone": "+1 (415) 555-0129",
+  "city": "Gurugram",
+  "title": "Lead HR Generalist",
+  "years": 14,
+  "skills": [
+   "onboarding",
+   "payroll",
+   "talent acquisition",
+   "performance reviews",
+   "employee relations",
+   "HRIS",
+   "sourcing"
+  ],
+  "extra_skill": "B2B sales",
+  "employers": [
+   "Bluepeak Software",
+   "Lattice Labs",
+   "Kestrel Analytics"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2011
+ },
+ {
+  "candidate_id": "syn-accountant-1",
+  "role": "accountant",
+  "name": "Gauri Verma",
+  "email": "gauri.verma@example.com",
+  "phone": "+1 (415) 555-0130",
+  "city": "Kochi",
+  "title": "Junior Accountant",
+  "years": 2,
+  "skills": [
+   "accounts payable",
+   "GST",
+   "SAP FI",
+   "general ledger",
+   "Tally",
+   "reconciliation",
+   "financial statements"
+  ],
+  "extra_skill": "Python",
+  "employers": [
+   "Saffron Retail"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "University of Mumbai",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-accountant-2",
+  "role": "accountant",
+  "name": "Aryan Agarwal",
+  "email": "aryan.agarwal@example.com",
+  "phone": "+1 (415) 555-0131",
+  "city": "Gurugram",
+  "title": "Accountant",
+  "years": 4,
+  "skills": [
+   "SAP FI",
+   "GST",
+   "reconciliation",
+   "accounts payable",
+   "month-end close",
+   "TDS",
+   "financial statements"
+  ],
+  "extra_skill": "SQL",
+  "employers": [
+   "Copperleaf Consulting",
+   "Bluepeak Software"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Jadavpur University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-accountant-3",
+  "role": "accountant",
+  "name": "Varun Das",
+  "email": "varun.das@example.com",
+  "phone": "+1 (415) 555-0132",
+  "city": "Bengaluru",
+  "title": "Accountant",
+  "years": 5,
+  "skills": [
+   "TDS",
+   "GST",
+   "financial statements",
+   "general ledger",
+   "audit"
+  ],
+  "extra_skill": "Excel",
+  "employers": [
+   "Vantage Cloudworks",
+   "Harbor Insurance"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Delhi University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-accountant-4",
+  "role": "accountant",
+  "name": "Swati Menon",
+  "email": "swati.menon@example.com",
+  "phone": "+1 (415) 555-0133",
+  "city": "Chennai",
+  "title": "Senior Accountant",
+  "years": 8,
+  "skills": [
+   "GST",
+   "accounts payable",
+   "audit",
+   "general ledger",
+   "TDS"
+  ],
+  "extra_skill": "dashboards",
+  "employers": [
+   "Harbor Insurance",
+   "Copperleaf Consulting",
+   "Saffron Retail"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Amity University",
+  "grad_year": 2018
+ },
+ {
+  "candidate_id": "syn-accountant-5",
+  "role": "accountant",
+  "name": "Kavya Iyer",
+  "email": "kavya.iyer@example.com",
+  "phone": "+1 (415) 555-0134",
+  "city": "Ahmedabad",
+  "title": "Lead Accountant",
+  "years": 14,
+  "skills": [
+   "Tally",
+   "audit",
+   "TDS",
+   "GST",
+   "SAP FI"
+  ],
+  "extra_skill": "data cleaning",
+  "employers": [
+   "Copperleaf Consulting",
+   "Granite Infra",
+   "Monsoon Media"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2012
+ },
+ {
+  "candidate_id": "syn-sales-1",
+  "role": "sales",
+  "name": "Kunal Banerjee",
+  "email": "kunal.banerjee@example.com",
+  "phone": "+1 (415) 555-0135",
+  "city": "Pune",
+  "title": "Junior Sales Executive",
+  "years": 1,
+  "skills": [
+   "Salesforce",
+   "quota attainment",
+   "B2B sales",
+   "account management",
+   "negotiation",
+   "key accounts",
+   "cold calling"
+  ],
+  "extra_skill": "SEM",
+  "employers": [
+   "Copperleaf Consulting"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "University of Mumbai",
+  "grad_year": 2025
+ },
+ {
+  "candidate_id": "syn-sales-2",
+  "role": "sales",
+  "name": "Ananya Naidu",
+  "email": "ananya.naidu@example.com",
+  "phone": "+1 (415) 555-0136",
+  "city": "Gurugram",
+  "title": "Sales Executive",
+  "years": 4,
+  "skills": [
+   "key accounts",
+   "Salesforce",
+   "pipeline management",
+   "negotiation",
+   "B2B sales",
+   "lead generation"
+  ],
+  "extra_skill": "HubSpot",
+  "employers": [
+   "Nimbus Systems",
+   "Monsoon Media"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Anna University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-sales-3",
+  "role": "sales",
+  "name": "Fatima Pillai",
+  "email": "fatima.pillai@example.com",
+  "phone": "+1 (415) 555-0137",
+  "city": "Pune",
+  "title": "Sales Executive",
+  "years": 6,
+  "skills": [
+   "negotiation",
+   "pipeline management",
+   "B2B sales",
+   "Salesforce",
+   "lead generation",
+   "cold calling"
+  ],
+  "extra_skill": "email campaigns",
+  "employers": [
+   "Vantage Cloudworks",
+   "Granite Infra"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Delhi University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-sales-4",
+  "role": "sales",
+  "name": "Nisha Khan",
+  "email": "nisha.khan@example.com",
+  "phone": "+1 (415) 555-0138",
+  "city": "Pune",
+  "title": "Senior Sales Executive",
+  "years": 7,
+  "skills": [
+   "cold calling",
+   "Salesforce",
+   "pipeline management",
+   "account management",
+   "negotiation",
+   "quota attainment"
+  ],
+  "extra_skill": "SEO",
+  "employers": [
+   "Nimbus Systems",
+   "Saffron Retail",
+   "Orchid Fintech"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Delhi University",
+  "grad_year": 2018
+ },
+ {
+  "candidate_id": "syn-sales-5",
+  "role": "sales",
+  "name": "Shreya Agarwal",
+  "email": "shreya.agarwal@example.com",
+  "phone": "+1 (415) 555-0139",
+  "city": "Pune",
+  "title": "Lead Sales Executive",
+  "years": 10,
+  "skills": [
+   "negotiation",
+   "quota attainment",
+   "B2B sales",
+   "pipeline management",
+   "lead generation",
+   "key accounts"
+  ],
+  "extra_skill": "HubSpot",
+  "employers": [
+   "Orchid Fintech",
+   "Lotus Learning",
+   "Indigo Logistics"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Anna University",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-marketing-1",
+  "role": "marketing",
+  "name": "Meera Patel",
+  "email": "meera.patel@example.com",
+  "phone": "+1 (415) 555-0140",
+  "city": "Pune",
+  "title": "Junior Digital Marketing Specialist",
+  "years": 1,
+  "skills": [
+   "Google Analytics",
+   "SEO",
+   "content marketing",
+   "Google Ads",
+   "SEM",
+   "social media"
+  ],
+  "extra_skill": "Salesforce",
+  "employers": [
+   "Peacock Payments"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "University of Mumbai",
+  "grad_year": 2025
+ },
+ {
+  "candidate_id": "syn-marketing-2",
+  "role": "marketing",
+  "name": "Omkar Khan",
+  "email": "omkar.khan@example.com",
+  "phone": "+1 (415) 555-0141",
+  "city": "Gurugram",
+  "title": "Digital Marketing Specialist",
+  "years": 4,
+  "skills": [
+   "SEO",
+   "Google Analytics",
+   "Google Ads",
+   "HubSpot",
+   "marketing automation",
+   "email campaigns"
+  ],
+  "extra_skill": "lead generation",
+  "employers": [
+   "Indigo Logistics",
+   "Peacock Payments"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "University of Mumbai",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-marketing-3",
+  "role": "marketing",
+  "name": "Nikhil Reddy",
+  "email": "nikhil.reddy@example.com",
+  "phone": "+1 (415) 555-0142",
+  "city": "Ahmedabad",
+  "title": "Digital Marketing Specialist",
+  "years": 4,
+  "skills": [
+   "email campaigns",
+   "marketing automation",
+   "Google Analytics",
+   "HubSpot",
+   "SEM"
+  ],
+  "extra_skill": "cold calling",
+  "employers": [
+   "Lattice Labs",
+   "Granite Infra"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Delhi University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-marketing-4",
+  "role": "marketing",
+  "name": "Harsh Das",
+  "email": "harsh.das@example.com",
+  "phone": "+1 (415) 555-0143",
+  "city": "Mumbai",
+  "title": "Senior Digital Marketing Specialist",
+  "years": 10,
+  "skills": [
+   "content marketing",
+   "social media",
+   "SEO",
+   "SEM",
+   "Google Analytics"
+  ],
+  "extra_skill": "account management",
+  "employers": [
+   "Granite Infra",
+   "Lotus Learning",
+   "Tamarind Health"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Amity University",
+  "grad_year": 2015
+ },
+ {
+  "candidate_id": "syn-marketing-5",
+  "role": "marketing",
+  "name": "Simran Banerjee",
+  "email": "simran.banerjee@example.com",
+  "phone": "+1 (415) 555-0144",
+  "city": "Kochi",
+  "title": "Lead Digital Marketing Specialist",
+  "years": 10,
+  "skills": [
+   "social media",
+   "content marketing",
+   "Google Ads",
+   "SEO",
+   "Google Analytics",
+   "HubSpot",
+   "email campaigns"
+  ],
+  "extra_skill": "account management",
+  "employers": [
+   "Granite Infra",
+   "Peacock Payments",
+   "Indigo Logistics"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2015
+ },
+ {
+  "candidate_id": "syn-ux-1",
+  "role": "ux",
+  "name": "Vihaan Bhat",
+  "email": "vihaan.bhat@example.com",
+  "phone": "+1 (415) 555-0145",
+  "city": "Pune",
+  "title": "Junior UX Designer",
+  "years": 1,
+  "skills": [
+   "Adobe XD",
+   "wireframing",
+   "usability testing",
+   "interaction design",
+   "Figma",
+   "design systems"
+  ],
+  "extra_skill": "Redux",
+  "employers": [
+   "Lotus Learning"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Delhi University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-ux-2",
+  "role": "ux",
+  "name": "Vikram Menon",
+  "email": "vikram.menon@example.com",
+  "phone": "+1 (415) 555-0146",
+  "city": "Kochi",
+  "title": "UX Designer",
+  "years": 4,
+  "skills": [
+   "user research",
+   "wireframing",
+   "design systems",
+   "interaction design",
+   "usability testing"
+  ],
+  "extra_skill": "Jest",
+  "employers": [
+   "Lattice Labs",
+   "Peacock Payments"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Amity University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-ux-3",
+  "role": "ux",
+  "name": "Kavya Verma",
+  "email": "kavya.verma@example.com",
+  "phone": "+1 (415) 555-0147",
+  "city": "Kochi",
+  "title": "UX Designer",
+  "years": 5,
+  "skills": [
+   "design systems",
+   "usability testing",
+   "prototyping",
+   "wireframing",
+   "Figma"
+  ],
+  "extra_skill": "TypeScript",
+  "employers": [
+   "Peacock Payments",
+   "Tamarind Health"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Delhi University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-ux-4",
+  "role": "ux",
+  "name": "Farhan Pillai",
+  "email": "farhan.pillai@example.com",
+  "phone": "+1 (415) 555-0148",
+  "city": "Kochi",
+  "title": "Senior UX Designer",
+  "years": 8,
+  "skills": [
+   "Adobe XD",
+   "Figma",
+   "user research",
+   "interaction design",
+   "design systems",
+   "wireframing",
+   "prototyping"
+  ],
+  "extra_skill": "CSS",
+  "employers": [
+   "Kestrel Analytics",
+   "Copperleaf Consulting",
+   "Bluepeak Software"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Amity University",
+  "grad_year": 2017
+ },
+ {
+  "candidate_id": "syn-ux-5",
+  "role": "ux",
+  "name": "Pooja Kulkarni",
+  "email": "pooja.kulkarni@example.com",
+  "phone": "+1 (415) 555-0149",
+  "city": "Mumbai",
+  "title": "Lead UX Designer",
+  "years": 12,
+  "skills": [
+   "user research",
+   "usability testing",
+   "Adobe XD",
+   "interaction design",
+   "wireframing",
+   "design systems"
+  ],
+  "extra_skill": "CSS",
+  "employers": [
+   "Indigo Logistics",
+   "Kestrel Analytics",
+   "Nimbus Systems"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Delhi University",
+  "grad_year": 2013
+ },
+ {
+  "candidate_id": "syn-backend-6",
+  "role": "backend",
+  "name": "Shreya Joshi",
+  "email": "shreya.joshi@example.com",
+  "phone": "+1 (415) 555-0150",
+  "city": "Chennai",
+  "title": "Junior Backend Software Engineer",
+  "years": 2,
+  "skills": [
+   "Django",
+   "Spring Boot",
+   "Kafka",
+   "Docker",
+   "microservices",
+   "Redis",
+   "FastAPI"
+  ],
+  "extra_skill": "Prometheus",
+  "employers": [
+   "Orchid Fintech"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Delhi University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-backend-7",
+  "role": "backend",
+  "name": "Rahul Joshi",
+  "email": "rahul.joshi@example.com",
+  "phone": "+1 (415) 555-0151",
+  "city": "Mumbai",
+  "title": "Backend Software Engineer",
+  "years": 4,
+  "skills": [
+   "Docker",
+   "Django",
+   "PostgreSQL",
+   "Redis",
+   "microservices"
+  ],
+  "extra_skill": "Kubernetes",
+  "employers": [
+   "Copperleaf Consulting",
+   "Lotus Learning"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Delhi University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-backend-8",
+  "role": "backend",
+  "name": "Rahul Naidu",
+  "email": "rahul.naidu@example.com",
+  "phone": "+1 (415) 555-0152",
+  "city": "Gurugram",
+  "title": "Backend Software Engineer",
+  "years": 5,
+  "skills": [
+   "Java",
+   "Django",
+   "microservices",
+   "FastAPI",
+   "Kafka",
+   "Redis",
+   "Python"
+  ],
+  "extra_skill": "GitHub Actions",
+  "employers": [
+   "Harbor Insurance",
+   "Granite Infra"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Delhi University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-backend-9",
+  "role": "backend",
+  "name": "Nikhil Patel",
+  "email": "nikhil.patel@example.com",
+  "phone": "+1 (415) 555-0153",
+  "city": "Hyderabad",
+  "title": "Senior Backend Software Engineer",
+  "years": 7,
+  "skills": [
+   "REST APIs",
+   "Docker",
+   "Redis",
+   "microservices",
+   "Kafka",
+   "Java"
+  ],
+  "extra_skill": "Kubernetes",
+  "employers": [
+   "Vantage Cloudworks",
+   "Zephyr Mobility",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Amity University",
+  "grad_year": 2018
+ },
+ {
+  "candidate_id": "syn-backend-10",
+  "role": "backend",
+  "name": "Kavya Khan",
+  "email": "kavya.khan@example.com",
+  "phone": "+1 (415) 555-0154",
+  "city": "Pune",
+  "title": "Lead Backend Software Engineer",
+  "years": 14,
+  "skills": [
+   "FastAPI",
+   "Redis",
+   "microservices",
+   "Kafka",
+   "Java",
+   "Spring Boot"
+  ],
+  "extra_skill": "AWS",
+  "employers": [
+   "Saffron Retail",
+   "Zephyr Mobility",
+   "Bluepeak Software"
+  ],
+  "degree": "B.Tech in Computer Science",
+  "university": "Delhi University",
+  "grad_year": 2011
+ },
+ {
+  "candidate_id": "syn-frontend-6",
+  "role": "frontend",
+  "name": "Dev Naidu",
+  "email": "dev.naidu@example.com",
+  "phone": "+1 (415) 555-0155",
+  "city": "Hyderabad",
+  "title": "Junior Frontend Developer",
+  "years": 1,
+  "skills": [
+   "accessibility",
+   "HTML",
+   "TypeScript",
+   "JavaScript",
+   "Jest",
+   "Webpack"
+  ],
+  "extra_skill": "usability testing",
+  "employers": [
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "University of Mumbai",
+  "grad_year": 2025
+ },
+ {
+  "candidate_id": "syn-frontend-7",
+  "role": "frontend",
+  "name": "Neha Menon",
+  "email": "neha.menon@example.com",
+  "phone": "+1 (415) 555-0156",
+  "city": "Bengaluru",
+  "title": "Frontend Developer",
+  "years": 3,
+  "skills": [
+   "Webpack",
+   "CSS",
+   "React",
+   "Redux",
+   "Jest"
+  ],
+  "extra_skill": "user research",
+  "employers": [
+   "Tamarind Health",
+   "Vantage Cloudworks"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Jadavpur University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-frontend-8",
+  "role": "frontend",
+  "name": "Riya Banerjee",
+  "email": "riya.banerjee@example.com",
+  "phone": "+1 (415) 555-0157",
+  "city": "Mumbai",
+  "title": "Frontend Developer",
+  "years": 6,
+  "skills": [
+   "React",
+   "Jest",
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Next.js",
+   "TypeScript"
+  ],
+  "extra_skill": "interaction design",
+  "employers": [
+   "Harbor Insurance",
+   "Kestrel Analytics"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Anna University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-frontend-9",
+  "role": "frontend",
+  "name": "Farhan Naidu",
+  "email": "farhan.naidu@example.com",
+  "phone": "+1 (415) 555-0158",
+  "city": "Gurugram",
+  "title": "Senior Frontend Developer",
+  "years": 10,
+  "skills": [
+   "Jest",
+   "Webpack",
+   "Next.js",
+   "JavaScript",
+   "HTML",
+   "TypeScript"
+  ],
+  "extra_skill": "design systems",
+  "employers": [
+   "Peacock Payments",
+   "Monsoon Media",
+   "Bluepeak Software"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Osmania University",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-frontend-10",
+  "role": "frontend",
+  "name": "Varun Pillai",
+  "email": "varun.pillai@example.com",
+  "phone": "+1 (415) 555-0159",
+  "city": "Pune",
+  "title": "Lead Frontend Developer",
+  "years": 12,
+  "skills": [
+   "Jest",
+   "TypeScript",
+   "HTML",
+   "Next.js",
+   "accessibility"
+  ],
+  "extra_skill": "wireframing",
+  "employers": [
+   "Kestrel Analytics",
+   "Saffron Retail",
+   "Monsoon Media"
+  ],
+  "degree": "B.Tech in Information Technology",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2014
+ },
+ {
+  "candidate_id": "syn-data_scientist-6",
+  "role": "data_scientist",
+  "name": "Simran Verma",
+  "email": "simran.verma@example.com",
+  "phone": "+1 (415) 555-0160",
+  "city": "Ahmedabad",
+  "title": "Junior Data Scientist",
+  "years": 1,
+  "skills": [
+   "deep learning",
+   "statistics",
+   "PyTorch",
+   "A/B testing",
+   "machine learning",
+   "pandas"
+  ],
+  "extra_skill": "stakeholder communication",
+  "employers": [
+   "Zephyr Mobility"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "VIT Vellore",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-data_scientist-7",
+  "role": "data_scientist",
+  "name": "Tejas Desai",
+  "email": "tejas.desai@example.com",
+  "phone": "+1 (415) 555-0161",
+  "city": "Bengaluru",
+  "title": "Data Scientist",
+  "years": 3,
+  "skills": [
+   "A/B testing",
+   "feature engineering",
+   "pandas",
+   "machine learning",
+   "deep learning"
+  ],
+  "extra_skill": "dashboards",
+  "employers": [
+   "Kestrel Analytics",
+   "Saffron Retail"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Amity University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-data_scientist-8",
+  "role": "data_scientist",
+  "name": "Arjun Sharma",
+  "email": "arjun.sharma@example.com",
+  "phone": "+1 (415) 555-0162",
+  "city": "Bengaluru",
+  "title": "Data Scientist",
+  "years": 5,
+  "skills": [
+   "Python",
+   "machine learning",
+   "A/B testing",
+   "feature engineering",
+   "scikit-learn",
+   "statistics",
+   "PyTorch"
+  ],
+  "extra_skill": "reporting",
+  "employers": [
+   "Granite Infra",
+   "Nimbus Systems"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Jadavpur University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-data_scientist-9",
+  "role": "data_scientist",
+  "name": "Simran Ghosh",
+  "email": "simran.ghosh@example.com",
+  "phone": "+1 (415) 555-0163",
+  "city": "Pune",
+  "title": "Senior Data Scientist",
+  "years": 9,
+  "skills": [
+   "A/B testing",
+   "feature engineering",
+   "pandas",
+   "deep learning",
+   "NLP"
+  ],
+  "extra_skill": "Python",
+  "employers": [
+   "Saffron Retail",
+   "Kestrel Analytics",
+   "Monsoon Media"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Osmania University",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-data_scientist-10",
+  "role": "data_scientist",
+  "name": "Riya Nair",
+  "email": "riya.nair@example.com",
+  "phone": "+1 (415) 555-0164",
+  "city": "Hyderabad",
+  "title": "Lead Data Scientist",
+  "years": 14,
+  "skills": [
+   "scikit-learn",
+   "PyTorch",
+   "A/B testing",
+   "NLP",
+   "Python",
+   "statistics"
+  ],
+  "extra_skill": "SQL",
+  "employers": [
+   "Vantage Cloudworks",
+   "Granite Infra",
+   "Indigo Logistics"
+  ],
+  "degree": "M.Sc in Statistics",
+  "university": "Amity University",
+  "grad_year": 2012
+ },
+ {
+  "candidate_id": "syn-data_analyst-6",
+  "role": "data_analyst",
+  "name": "Aryan Iyer",
+  "email": "aryan.iyer@example.com",
+  "phone": "+1 (415) 555-0165",
+  "city": "Ahmedabad",
+  "title": "Junior Data Analyst",
+  "years": 1,
+  "skills": [
+   "dashboards",
+   "Power BI",
+   "Tableau",
+   "Python",
+   "data cleaning",
+   "stakeholder communication"
+  ],
+  "extra_skill": "deep learning",
+  "employers": [
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Amity University",
+  "grad_year": 2025
+ },
+ {
+  "candidate_id": "syn-data_analyst-7",
+  "role": "data_analyst",
+  "name": "Leela Naidu",
+  "email": "leela.naidu@example.com",
+  "phone": "+1 (415) 555-0166",
+  "city": "Chennai",
+  "title": "Data Analyst",
+  "years": 4,
+  "skills": [
+   "Excel",
+   "reporting",
+   "Python",
+   "Power BI",
+   "SQL",
+   "Tableau"
+  ],
+  "extra_skill": "statistics",
+  "employers": [
+   "Kestrel Analytics",
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Amity University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-data_analyst-8",
+  "role": "data_analyst",
+  "name": "Tejas Verma",
+  "email": "tejas.verma@example.com",
+  "phone": "+1 (415) 555-0167",
+  "city": "Chennai",
+  "title": "Data Analyst",
+  "years": 6,
+  "skills": [
+   "reporting",
+   "Power BI",
+   "stakeholder communication",
+   "dashboards",
+   "Excel",
+   "SQL",
+   "data cleaning"
+  ],
+  "extra_skill": "machine learning",
+  "employers": [
+   "Nimbus Systems",
+   "Indigo Logistics"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Osmania University",
+  "grad_year": 2019
+ },
+ {
+  "candidate_id": "syn-data_analyst-9",
+  "role": "data_analyst",
+  "name": "Saanvi Bhat",
+  "email": "saanvi.bhat@example.com",
+  "phone": "+1 (415) 555-0168",
+  "city": "Chennai",
+  "title": "Senior Data Analyst",
+  "years": 8,
+  "skills": [
+   "Tableau",
+   "reporting",
+   "Python",
+   "data cleaning",
+   "stakeholder communication",
+   "SQL"
+  ],
+  "extra_skill": "PyTorch",
+  "employers": [
+   "Vantage Cloudworks",
+   "Zephyr Mobility",
+   "Indigo Logistics"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2017
+ },
+ {
+  "candidate_id": "syn-data_analyst-10",
+  "role": "data_analyst",
+  "name": "Swati Singh",
+  "email": "swati.singh@example.com",
+  "phone": "+1 (415) 555-0169",
+  "city": "Chennai",
+  "title": "Lead Data Analyst",
+  "years": 11,
+  "skills": [
+   "stakeholder communication",
+   "dashboards",
+   "Python",
+   "Power BI",
+   "data cleaning",
+   "Tableau"
+  ],
+  "extra_skill": "NLP",
+  "employers": [
+   "Tamarind Health",
+   "Zephyr Mobility",
+   "Saffron Retail"
+  ],
+  "degree": "B.Com with a Data Analytics certificate",
+  "university": "Jadavpur University",
+  "grad_year": 2014
+ },
+ {
+  "candidate_id": "syn-devops-6",
+  "role": "devops",
+  "name": "Nikhil Kulkarni",
+  "email": "nikhil.kulkarni@example.com",
+  "phone": "+1 (415) 555-0170",
+  "city": "Pune",
+  "title": "Junior DevOps Engineer",
+  "years": 2,
+  "skills": [
+   "CI/CD",
+   "Prometheus",
+   "GitHub Actions",
+   "monitoring",
+   "Terraform",
+   "Jenkins",
+   "Docker"
+  ],
+  "extra_skill": "Spring Boot",
+  "employers": [
+   "Granite Infra"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-devops-7",
+  "role": "devops",
+  "name": "Neha Iyer",
+  "email": "neha.iyer@example.com",
+  "phone": "+1 (415) 555-0171",
+  "city": "Chennai",
+  "title": "DevOps Engineer",
+  "years": 3,
+  "skills": [
+   "AWS",
+   "Jenkins",
+   "Kubernetes",
+   "Terraform",
+   "CI/CD",
+   "Linux"
+  ],
+  "extra_skill": "Docker",
+  "employers": [
+   "Monsoon Media",
+   "Lotus Learning"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "VIT Vellore",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-devops-8",
+  "role": "devops",
+  "name": "Aarav Ghosh",
+  "email": "aarav.ghosh@example.com",
+  "phone": "+1 (415) 555-0172",
+  "city": "Chennai",
+  "title": "DevOps Engineer",
+  "years": 4,
+  "skills": [
+   "monitoring",
+   "CI/CD",
+   "Docker",
+   "AWS",
+   "GitHub Actions"
+  ],
+  "extra_skill": "Kafka",
+  "employers": [
+   "Indigo Logistics",
+   "Nimbus Systems"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "University of Mumbai",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-devops-9",
+  "role": "devops",
+  "name": "Dev Mehta",
+  "email": "dev.mehta@example.com",
+  "phone": "+1 (415) 555-0173",
+  "city": "Ahmedabad",
+  "title": "Senior DevOps Engineer",
+  "years": 9,
+  "skills": [
+   "Prometheus",
+   "Kubernetes",
+   "Terraform",
+   "AWS",
+   "Jenkins",
+   "Docker",
+   "CI/CD"
+  ],
+  "extra_skill": "Redis",
+  "employers": [
+   "Monsoon Media",
+   "Granite Infra",
+   "Saffron Retail"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "Osmania University",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-devops-10",
+  "role": "devops",
+  "name": "Abhay Agarwal",
+  "email": "abhay.agarwal@example.com",
+  "phone": "+1 (415) 555-0174",
+  "city": "Bengaluru",
+  "title": "Lead DevOps Engineer",
+  "years": 10,
+  "skills": [
+   "monitoring",
+   "CI/CD",
+   "AWS",
+   "Kubernetes",
+   "Docker"
+  ],
+  "extra_skill": "FastAPI",
+  "employers": [
+   "Granite Infra",
+   "Zephyr Mobility",
+   "Indigo Logistics"
+  ],
+  "degree": "B.E. in Electronics",
+  "university": "Delhi University",
+  "grad_year": 2015
+ },
+ {
+  "candidate_id": "syn-hr-6",
+  "role": "hr",
+  "name": "Yash Joshi",
+  "email": "yash.joshi@example.com",
+  "phone": "+1 (415) 555-0175",
+  "city": "Ahmedabad",
+  "title": "Junior HR Generalist",
+  "years": 1,
+  "skills": [
+   "HRIS",
+   "sourcing",
+   "onboarding",
+   "performance reviews",
+   "employee relations"
+  ],
+  "extra_skill": "key accounts",
+  "employers": [
+   "Saffron Retail"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Amity University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-hr-7",
+  "role": "hr",
+  "name": "Vihaan Gupta",
+  "email": "vihaan.gupta@example.com",
+  "phone": "+1 (415) 555-0176",
+  "city": "Bengaluru",
+  "title": "HR Generalist",
+  "years": 3,
+  "skills": [
+   "payroll",
+   "onboarding",
+   "talent acquisition",
+   "employee relations",
+   "labour law compliance"
+  ],
+  "extra_skill": "Salesforce",
+  "employers": [
+   "Vantage Cloudworks",
+   "Granite Infra"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "VIT Vellore",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-hr-8",
+  "role": "hr",
+  "name": "Rohan Shetty",
+  "email": "rohan.shetty@example.com",
+  "phone": "+1 (415) 555-0177",
+  "city": "Hyderabad",
+  "title": "HR Generalist",
+  "years": 4,
+  "skills": [
+   "performance reviews",
+   "talent acquisition",
+   "HRIS",
+   "onboarding",
+   "recruiting",
+   "employee relations",
+   "payroll"
+  ],
+  "extra_skill": "lead generation",
+  "employers": [
+   "Saffron Retail",
+   "Indigo Logistics"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Osmania University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-hr-9",
+  "role": "hr",
+  "name": "Tejas Gupta",
+  "email": "tejas.gupta@example.com",
+  "phone": "+1 (415) 555-0178",
+  "city": "Mumbai",
+  "title": "Senior HR Generalist",
+  "years": 7,
+  "skills": [
+   "performance reviews",
+   "employee relations",
+   "labour law compliance",
+   "onboarding",
+   "payroll",
+   "HRIS"
+  ],
+  "extra_skill": "B2B sales",
+  "employers": [
+   "Peacock Payments",
+   "Zephyr Mobility",
+   "Orchid Fintech"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Anna University",
+  "grad_year": 2019
+ },
+ {
+  "candidate_id": "syn-hr-10",
+  "role": "hr",
+  "name": "Shreya Kulkarni",
+  "email": "shreya.kulkarni@example.com",
+  "phone": "+1 (415) 555-0179",
+  "city": "Gurugram",
+  "title": "Lead HR Generalist",
+  "years": 13,
+  "skills": [
+   "onboarding",
+   "performance reviews",
+   "payroll",
+   "HRIS",
+   "talent acquisition",
+   "recruiting"
+  ],
+  "extra_skill": "quota attainment",
+  "employers": [
+   "Indigo Logistics",
+   "Orchid Fintech",
+   "Bluepeak Software"
+  ],
+  "degree": "MBA in Human Resources",
+  "university": "Amity University",
+  "grad_year": 2013
+ },
+ {
+  "candidate_id": "syn-accountant-6",
+  "role": "accountant",
+  "name": "Rahul Ghosh",
+  "email": "rahul.ghosh@example.com",
+  "phone": "+1 (415) 555-0180",
+  "city": "Pune",
+  "title": "Junior Accountant",
+  "years": 2,
+  "skills": [
+   "accounts payable",
+   "SAP FI",
+   "month-end close",
+   "financial statements",
+   "Tally",
+   "TDS",
+   "reconciliation"
+  ],
+  "extra_skill": "Tableau",
+  "employers": [
+   "Harbor Insurance"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Osmania University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-accountant-7",
+  "role": "accountant",
+  "name": "Aryan Desai",
+  "email": "aryan.desai@example.com",
+  "phone": "+1 (415) 555-0181",
+  "city": "Hyderabad",
+  "title": "Accountant",
+  "years": 3,
+  "skills": [
+   "financial statements",
+   "accounts payable",
+   "TDS",
+   "Tally",
+   "month-end close"
+  ],
+  "extra_skill": "Power BI",
+  "employers": [
+   "Vantage Cloudworks",
+   "Lotus Learning"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Amity University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-accountant-8",
+  "role": "accountant",
+  "name": "Tejas Khan",
+  "email": "tejas.khan@example.com",
+  "phone": "+1 (415) 555-0182",
+  "city": "Ahmedabad",
+  "title": "Accountant",
+  "years": 6,
+  "skills": [
+   "accounts payable",
+   "audit",
+   "reconciliation",
+   "Tally",
+   "TDS"
+  ],
+  "extra_skill": "SQL",
+  "employers": [
+   "Saffron Retail",
+   "Tamarind Health"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2019
+ },
+ {
+  "candidate_id": "syn-accountant-9",
+  "role": "accountant",
+  "name": "Nisha Ghosh",
+  "email": "nisha.ghosh@example.com",
+  "phone": "+1 (415) 555-0183",
+  "city": "Bengaluru",
+  "title": "Senior Accountant",
+  "years": 7,
+  "skills": [
+   "audit",
+   "Tally",
+   "general ledger",
+   "TDS",
+   "GST",
+   "accounts payable",
+   "reconciliation"
+  ],
+  "extra_skill": "Excel",
+  "employers": [
+   "Lotus Learning",
+   "Lattice Labs",
+   "Peacock Payments"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "University of Mumbai",
+  "grad_year": 2019
+ },
+ {
+  "candidate_id": "syn-accountant-10",
+  "role": "accountant",
+  "name": "Pranav Mehta",
+  "email": "pranav.mehta@example.com",
+  "phone": "+1 (415) 555-0184",
+  "city": "Kochi",
+  "title": "Lead Accountant",
+  "years": 10,
+  "skills": [
+   "general ledger",
+   "Tally",
+   "month-end close",
+   "reconciliation",
+   "audit",
+   "TDS"
+  ],
+  "extra_skill": "dashboards",
+  "employers": [
+   "Harbor Insurance",
+   "Lotus Learning",
+   "Monsoon Media"
+  ],
+  "degree": "B.Com, CA Inter",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2016
+ },
+ {
+  "candidate_id": "syn-sales-6",
+  "role": "sales",
+  "name": "Yash Ghosh",
+  "email": "yash.ghosh@example.com",
+  "phone": "+1 (415) 555-0185",
+  "city": "Bengaluru",
+  "title": "Junior Sales Executive",
+  "years": 1,
+  "skills": [
+   "account management",
+   "lead generation",
+   "cold calling",
+   "quota attainment",
+   "negotiation",
+   "pipeline management",
+   "Salesforce"
+  ],
+  "extra_skill": "social media",
+  "employers": [
+   "Nimbus Systems"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "VIT Vellore",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-sales-7",
+  "role": "sales",
+  "name": "Shreya Verma",
+  "email": "shreya.verma@example.com",
+  "phone": "+1 (415) 555-0186",
+  "city": "Pune",
+  "title": "Sales Executive",
+  "years": 4,
+  "skills": [
+   "pipeline management",
+   "negotiation",
+   "lead generation",
+   "cold calling",
+   "Salesforce",
+   "key accounts",
+   "account management"
+  ],
+  "extra_skill": "social media",
+  "employers": [
+   "Kestrel Analytics",
+   "Granite Infra"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-sales-8",
+  "role": "sales",
+  "name": "Siddharth Verma",
+  "email": "siddharth.verma@example.com",
+  "phone": "+1 (415) 555-0187",
+  "city": "Chennai",
+  "title": "Sales Executive",
+  "years": 4,
+  "skills": [
+   "lead generation",
+   "key accounts",
+   "quota attainment",
+   "B2B sales",
+   "negotiation"
+  ],
+  "extra_skill": "SEO",
+  "employers": [
+   "Kestrel Analytics",
+   "Monsoon Media"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Amity University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-sales-9",
+  "role": "sales",
+  "name": "Gauri Menon",
+  "email": "gauri.menon@example.com",
+  "phone": "+1 (415) 555-0188",
+  "city": "Gurugram",
+  "title": "Senior Sales Executive",
+  "years": 8,
+  "skills": [
+   "Salesforce",
+   "quota attainment",
+   "lead generation",
+   "account management",
+   "cold calling"
+  ],
+  "extra_skill": "email campaigns",
+  "employers": [
+   "Indigo Logistics",
+   "Saffron Retail",
+   "Bluepeak Software"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Jadavpur University",
+  "grad_year": 2017
+ },
+ {
+  "candidate_id": "syn-sales-10",
+  "role": "sales",
+  "name": "Tara Das",
+  "email": "tara.das@example.com",
+  "phone": "+1 (415) 555-0189",
+  "city": "Gurugram",
+  "title": "Lead Sales Executive",
+  "years": 12,
+  "skills": [
+   "B2B sales",
+   "Salesforce",
+   "account management",
+   "pipeline management",
+   "negotiation",
+   "quota attainment"
+  ],
+  "extra_skill": "SEO",
+  "employers": [
+   "Granite Infra",
+   "Zephyr Mobility",
+   "Tamarind Health"
+  ],
+  "degree": "BBA in Marketing",
+  "university": "Osmania University",
+  "grad_year": 2013
+ },
+ {
+  "candidate_id": "syn-marketing-6",
+  "role": "marketing",
+  "name": "Imran Ghosh",
+  "email": "imran.ghosh@example.com",
+  "phone": "+1 (415) 555-0190",
+  "city": "Chennai",
+  "title": "Junior Digital Marketing Specialist",
+  "years": 2,
+  "skills": [
+   "content marketing",
+   "Google Analytics",
+   "SEM",
+   "marketing automation",
+   "social media"
+  ],
+  "extra_skill": "negotiation",
+  "employers": [
+   "Copperleaf Consulting"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Delhi University",
+  "grad_year": 2023
+ },
+ {
+  "candidate_id": "syn-marketing-7",
+  "role": "marketing",
+  "name": "Kavya Chatterjee",
+  "email": "kavya.chatterjee@example.com",
+  "phone": "+1 (415) 555-0191",
+  "city": "Chennai",
+  "title": "Digital Marketing Specialist",
+  "years": 3,
+  "skills": [
+   "Google Analytics",
+   "marketing automation",
+   "content marketing",
+   "HubSpot",
+   "SEM",
+   "social media",
+   "SEO"
+  ],
+  "extra_skill": "quota attainment",
+  "employers": [
+   "Vantage Cloudworks",
+   "Zephyr Mobility"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "University of Mumbai",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-marketing-8",
+  "role": "marketing",
+  "name": "Aditya Pillai",
+  "email": "aditya.pillai@example.com",
+  "phone": "+1 (415) 555-0192",
+  "city": "Pune",
+  "title": "Digital Marketing Specialist",
+  "years": 5,
+  "skills": [
+   "marketing automation",
+   "social media",
+   "SEO",
+   "Google Ads",
+   "HubSpot"
+  ],
+  "extra_skill": "B2B sales",
+  "employers": [
+   "Monsoon Media",
+   "Granite Infra"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Jadavpur University",
+  "grad_year": 2020
+ },
+ {
+  "candidate_id": "syn-marketing-9",
+  "role": "marketing",
+  "name": "Rashmi Nair",
+  "email": "rashmi.nair@example.com",
+  "phone": "+1 (415) 555-0193",
+  "city": "Chennai",
+  "title": "Senior Digital Marketing Specialist",
+  "years": 8,
+  "skills": [
+   "content marketing",
+   "SEO",
+   "SEM",
+   "Google Analytics",
+   "HubSpot",
+   "social media"
+  ],
+  "extra_skill": "negotiation",
+  "employers": [
+   "Granite Infra",
+   "Harbor Insurance",
+   "Orchid Fintech"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Osmania University",
+  "grad_year": 2017
+ },
+ {
+  "candidate_id": "syn-marketing-10",
+  "role": "marketing",
+  "name": "Aditi Das",
+  "email": "aditi.das@example.com",
+  "phone": "+1 (415) 555-0194",
+  "city": "Pune",
+  "title": "Lead Digital Marketing Specialist",
+  "years": 13,
+  "skills": [
+   "marketing automation",
+   "email campaigns",
+   "Google Ads",
+   "Google Analytics",
+   "HubSpot",
+   "social media"
+  ],
+  "extra_skill": "cold calling",
+  "employers": [
+   "Zephyr Mobility",
+   "Granite Infra",
+   "Lotus Learning"
+  ],
+  "degree": "MBA in Marketing",
+  "university": "Osmania University",
+  "grad_year": 2013
+ },
+ {
+  "candidate_id": "syn-ux-6",
+  "role": "ux",
+  "name": "Varun Patel",
+  "email": "varun.patel@example.com",
+  "phone": "+1 (415) 555-0195",
+  "city": "Kochi",
+  "title": "Junior UX Designer",
+  "years": 2,
+  "skills": [
+   "interaction design",
+   "Figma",
+   "usability testing",
+   "user research",
+   "design systems",
+   "Adobe XD"
+  ],
+  "extra_skill": "HTML",
+  "employers": [
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Delhi University",
+  "grad_year": 2024
+ },
+ {
+  "candidate_id": "syn-ux-7",
+  "role": "ux",
+  "name": "Meera Joshi",
+  "email": "meera.joshi@example.com",
+  "phone": "+1 (415) 555-0196",
+  "city": "Ahmedabad",
+  "title": "UX Designer",
+  "years": 4,
+  "skills": [
+   "interaction design",
+   "usability testing",
+   "user research",
+   "prototyping",
+   "wireframing"
+  ],
+  "extra_skill": "HTML",
+  "employers": [
+   "Zephyr Mobility",
+   "Indigo Logistics"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Delhi University",
+  "grad_year": 2021
+ },
+ {
+  "candidate_id": "syn-ux-8",
+  "role": "ux",
+  "name": "Kunal Gupta",
+  "email": "kunal.gupta@example.com",
+  "phone": "+1 (415) 555-0197",
+  "city": "Bengaluru",
+  "title": "UX Designer",
+  "years": 4,
+  "skills": [
+   "Adobe XD",
+   "user research",
+   "usability testing",
+   "Figma",
+   "design systems"
+  ],
+  "extra_skill": "TypeScript",
+  "employers": [
+   "Nimbus Systems",
+   "Monsoon Media"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Delhi University",
+  "grad_year": 2022
+ },
+ {
+  "candidate_id": "syn-ux-9",
+  "role": "ux",
+  "name": "Lakshmi Verma",
+  "email": "lakshmi.verma@example.com",
+  "phone": "+1 (415) 555-0198",
+  "city": "Ahmedabad",
+  "title": "Senior UX Designer",
+  "years": 7,
+  "skills": [
+   "wireframing",
+   "Figma",
+   "user research",
+   "usability testing",
+   "prototyping",
+   "design systems",
+   "interaction design"
+  ],
+  "extra_skill": "Webpack",
+  "employers": [
+   "Zephyr Mobility",
+   "Nimbus Systems",
+   "Harbor Insurance"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "Savitribai Phule Pune University",
+  "grad_year": 2019
+ },
+ {
+  "candidate_id": "syn-ux-10",
+  "role": "ux",
+  "name": "Nisha Joshi",
+  "email": "nisha.joshi@example.com",
+  "phone": "+1 (415) 555-0199",
+  "city": "Hyderabad",
+  "title": "Lead UX Designer",
+  "years": 10,
+  "skills": [
+   "usability testing",
+   "Adobe XD",
+   "wireframing",
+   "Figma",
+   "prototyping",
+   "interaction design",
+   "design systems"
+  ],
+  "extra_skill": "TypeScript",
+  "employers": [
+   "Indigo Logistics",
+   "Orchid Fintech",
+   "Copperleaf Consulting"
+  ],
+  "degree": "B.Des in Interaction Design",
+  "university": "VIT Vellore",
+  "grad_year": 2015
+ }
+]

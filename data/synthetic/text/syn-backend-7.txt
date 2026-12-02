@@ -1,0 +1,30 @@
+Rahul Joshi
+rahul.joshi@example.com | +1 (415) 555-0151 | Mumbai, India
+BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Results-oriented Backend Software Engineer with 4 years of experience designing, developing, and deploying robust and scalable microservices. Proven ability to leverage containerization and orchestration technologies for efficient deployment and management. Adept at working with relational and in-memory databases to ensure data integrity and optimal performance. Seeking to contribute technical expertise to a forward-thinking organization.
+
+SKILLS
+Docker, Django, PostgreSQL, Redis, microservices, Kubernetes
+
+EXPERIENCE
+Senior Backend Software Engineer
+Copperleaf Consulting | Jan 2023 - Present
+- Developed and maintained several core microservices using Django, improving system performance by 15% through query optimization and Redis caching.
+- Implemented CI/CD pipelines using Docker and Kubernetes, reducing deployment time by 40% and increasing release frequency.
+- Designed and managed PostgreSQL databases, ensuring data consistency and implementing complex indexing strategies for faster data retrieval.
+- Collaborated with cross-functional teams to define API specifications and integrate new features into existing microservices architecture.
+- Troubleshot and resolved production issues, ensuring high availability and reliability of backend systems.
+
+Backend Software Engineer
+Lotus Learning | Jun 2020 - Dec 2022
+- Contributed to the development of a new learning management system backend using Django, building RESTful APIs for user management and course delivery.
+- Utilized Docker for local development environments, ensuring consistency across developer machines and simplifying onboarding.
+- Managed and migrated data between PostgreSQL and Redis instances to support real-time user activity tracking and session management.
+- Participated in code reviews and contributed to the establishment of coding standards and best practices.
+- Assisted in the deployment of initial microservices to a Kubernetes cluster, gaining foundational experience in container orchestration.
+
+EDUCATION
+B.Tech in Computer Science
+Delhi University | 2022

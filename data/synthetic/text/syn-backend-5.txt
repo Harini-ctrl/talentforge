@@ -1,0 +1,38 @@
+Omkar Agarwal
+omkar.agarwal@example.com | +1 (415) 555-0104 | Ahmedabad, India
+LEAD BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Highly accomplished Lead Backend Software Engineer with 10 years of extensive experience designing, developing, and deploying robust and scalable backend systems. Proven ability to lead cross-functional teams, architect complex microservices, and deliver high-quality software solutions using a variety of modern technologies. Adept at optimizing database performance, ensuring seamless API integrations, and implementing efficient CI/CD pipelines. Seeking to leverage expertise in backend development and leadership to drive innovation in a challenging engineering role.
+
+SKILLS
+Docker, Spring Boot, REST APIs, Django, microservices, Python, PostgreSQL, Jenkins
+
+EXPERIENCE
+Lead Backend Software Engineer
+Orchid Fintech | Jan 2020 - Present
+- Led a team of 5 engineers in the design and implementation of a new microservices architecture for the core trading platform, improving system resilience and scalability.
+- Developed and maintained critical REST APIs using Spring Boot and Python, handling over 1 million requests per day with sub-second latency.
+- Optimized PostgreSQL database performance through advanced indexing and query tuning, resulting in a 25% reduction in average query execution time.
+- Implemented and managed CI/CD pipelines using Jenkins, automating build, test, and deployment processes, reducing release cycles by 40%.
+- Integrated new third-party services via REST APIs, expanding platform functionality and supporting new business initiatives.
+
+Senior Backend Engineer
+Kestrel Analytics | Jun 2017 - Dec 2019
+- Designed and built scalable microservices using Django and Python to process and analyze large datasets for predictive modeling.
+- Developed robust REST APIs to expose analytical insights and results to client-facing applications.
+- Utilized Docker for containerization of applications, ensuring consistent development and deployment environments.
+- Collaborated with frontend teams to define API contracts and ensure smooth integration of backend services.
+- Managed and optimized PostgreSQL databases, including schema design and data migration strategies.
+
+Backend Software Engineer
+Zephyr Mobility | Aug 2015 - May 2017
+- Developed backend services for a ride-sharing platform using Python and Flask, focusing on user authentication and ride matching algorithms.
+- Implemented REST APIs for communication between mobile applications and the backend infrastructure.
+- Contributed to the migration of monolithic services to a more distributed architecture.
+- Worked with PostgreSQL databases to store and retrieve user and trip data efficiently.
+- Gained experience with initial CI/CD practices using Jenkins for automated builds.
+
+EDUCATION
+B.Tech in Computer Science
+Delhi University | 2015

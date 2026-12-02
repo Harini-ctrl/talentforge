@@ -1,0 +1,30 @@
+Ananya Rao
+ananya.rao@example.com | +1 (415) 555-0111 | Pune, India
+DATA SCIENTIST
+
+SUMMARY
+Data Scientist with 4 years of experience leveraging machine learning and data analysis to drive business insights and product improvements. Proven ability to develop and deploy predictive models, conduct rigorous A/B testing, and translate complex data into actionable recommendations. Seeking to apply expertise in statistical modeling and Python-based data manipulation to contribute to innovative data-driven solutions.
+
+SKILLS
+machine learning, pandas, feature engineering, Python, A/B testing, scikit-learn, Power BI
+
+EXPERIENCE
+Data Scientist
+Saffron Retail | Jan 2023 - Present
+- Developed and deployed a customer churn prediction model using scikit-learn and pandas, achieving a 15% reduction in churn rate.
+- Designed and executed A/B tests for new website features, leading to a 10% increase in conversion rates through data-driven recommendations.
+- Performed extensive feature engineering on large customer datasets to improve model accuracy and performance.
+- Created interactive Power BI dashboards to visualize key retail metrics and present insights to stakeholders, enabling better inventory management.
+- Utilized Python and pandas for data cleaning, transformation, and exploratory data analysis of sales and customer behavior data.
+
+Data Analyst
+Zephyr Mobility | Jul 2021 - Dec 2022
+- Built predictive models for demand forecasting of ride-sharing services using machine learning techniques.
+- Analyzed user engagement data with pandas to identify key drivers of customer retention and satisfaction.
+- Conducted exploratory data analysis to uncover trends and patterns in mobility data, informing strategic business decisions.
+- Assisted in the implementation of new data pipelines and ensured data quality for downstream analytics.
+- Contributed to the development of data visualization reports using Python libraries to communicate findings to cross-functional teams.
+
+EDUCATION
+M.Sc in Statistics
+Osmania University | 2021

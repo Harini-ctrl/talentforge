@@ -1,0 +1,30 @@
+Vikram Menon
+vikram.menon@example.com | +1 (415) 555-0146 | Kochi, India
+UX DESIGNER
+
+SUMMARY
+Highly motivated UX Designer with 4 years of experience crafting intuitive and engaging user experiences. Proven ability to translate complex user needs into elegant design solutions through research, wireframing, and interaction design. Adept at collaborating with cross-functional teams and advocating for user-centered design principles. Passionate about leveraging design systems to ensure consistency and efficiency, and experienced in usability testing to validate design decisions.
+
+SKILLS
+user research, wireframing, design systems, interaction design, usability testing, Jest
+
+EXPERIENCE
+UX Designer
+Lattice Labs | Jan 2022 - Present
+- Conducted in-depth user research, including interviews and surveys, to identify pain points and opportunities for product improvement, leading to a 15% increase in user satisfaction.
+- Developed detailed wireframes and interactive prototypes for new features, facilitating clear communication with engineering and product teams.
+- Designed and maintained components within the company's design system, ensuring consistent user experiences across multiple platforms.
+- Executed usability testing sessions on early-stage designs, gathering valuable feedback that informed iterative design improvements and reduced post-launch bug reports by 10%.
+- Collaborated with product managers to define user flows and interaction design for a new mobile application, resulting in a successful launch.
+
+UX/UI Designer
+Peacock Payments | Jun 2020 - Dec 2021
+- Performed user research to understand the needs of small business owners, informing the redesign of the core payment processing dashboard.
+- Created low-fidelity wireframes and high-fidelity mockups to visualize user journeys and screen layouts.
+- Contributed to the development of initial design system guidelines for a new fintech product.
+- Conducted heuristic evaluations and usability tests to identify areas for improvement in the user interface.
+- Worked closely with front-end developers to ensure accurate implementation of designs, utilizing Jest for some front-end component testing.
+
+EDUCATION
+B.Des in Interaction Design
+Amity University | 2021

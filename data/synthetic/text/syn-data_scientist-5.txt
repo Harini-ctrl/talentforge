@@ -1,0 +1,37 @@
+Swati Nair
+swati.nair@example.com | +1 (415) 555-0114 | Pune, India
+LEAD DATA SCIENTIST
+
+SUMMARY
+Highly accomplished and results-oriented Lead Data Scientist with 13 years of experience driving data-informed decision-making and developing advanced analytical solutions. Proven expertise in statistical modeling, machine learning, natural language processing, and experimental design. Adept at translating complex data into actionable insights and leading cross-functional teams to deliver impactful projects. Seeking to leverage extensive experience in a challenging role that utilizes cutting-edge data science techniques.
+
+SKILLS
+statistics, scikit-learn, Python, NLP, A/B testing, reporting
+
+EXPERIENCE
+Lead Data Scientist
+Lotus Learning | Mar 2019 - Present
+- Led a team of 5 data scientists in developing and deploying a personalized learning recommendation engine, resulting in a 15% increase in user engagement.
+- Designed and implemented A/B tests for new platform features, analyzing results using statistical methods to inform product roadmap decisions.
+- Developed NLP models to analyze student feedback and identify key areas for curriculum improvement, leading to a 10% reduction in course drop-out rates.
+- Created automated reporting dashboards using Python and scikit-learn to track key performance indicators and provide insights to stakeholders.
+- Mentored junior data scientists, fostering a collaborative and data-driven team culture.
+
+Data Scientist
+Lattice Labs | Jun 2015 - Feb 2019
+- Built predictive models for customer churn using scikit-learn and Python, achieving a 20% improvement in prediction accuracy.
+- Conducted in-depth statistical analysis of user behavior data to identify drivers of customer satisfaction and loyalty.
+- Developed and deployed NLP solutions for sentiment analysis of customer reviews, enabling faster response to emerging issues.
+- Collaborated with engineering teams to integrate machine learning models into production systems.
+- Presented complex analytical findings and recommendations to non-technical audiences.
+
+Data Analyst
+Zephyr Mobility | Aug 2013 - May 2015
+- Performed exploratory data analysis and created reports to understand ride-sharing patterns and operational efficiency.
+- Assisted in the design and analysis of A/B tests for pricing strategies and driver incentives.
+- Developed SQL queries and Python scripts for data extraction, transformation, and loading.
+- Contributed to the development of data visualization dashboards for operational monitoring.
+
+EDUCATION
+M.Sc in Statistics
+Savitribai Phule Pune University, 2013

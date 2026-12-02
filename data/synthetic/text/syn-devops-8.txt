@@ -1,0 +1,30 @@
+Aarav Ghosh
+aarav.ghosh@example.com | +1 (415) 555-0172 | Chennai, India
+DEVOPS ENGINEER
+
+SUMMARY
+Highly motivated DevOps Engineer with 4 years of experience in optimizing software development lifecycles through robust CI/CD pipelines, effective monitoring solutions, and cloud infrastructure management. Proven ability to enhance system reliability, automate deployments, and ensure seamless integration of services. Seeking to leverage expertise in cloud technologies and automation to drive operational excellence.
+
+SKILLS
+monitoring, CI/CD, Docker, AWS, GitHub Actions, Kafka
+
+EXPERIENCE
+DevOps Engineer
+Indigo Logistics | Jan 2022 - Present
+- Designed and implemented CI/CD pipelines using GitHub Actions for automated code integration, testing, and deployment, reducing manual intervention by 70%.
+- Managed and scaled Docker containerized applications on AWS EC2 and ECS, ensuring high availability and efficient resource utilization.
+- Established comprehensive monitoring and alerting systems using Prometheus and Grafana, improving incident detection time by 40%.
+- Integrated Kafka for real-time data streaming and event-driven communication between microservices, enhancing data processing capabilities.
+- Collaborated with development teams to troubleshoot deployment issues and optimize application performance in production environments.
+
+DevOps Engineer
+Nimbus Systems | Jul 2021 - Dec 2021
+- Assisted in the setup and maintenance of CI/CD workflows for various projects, focusing on improving build and deployment speeds.
+- Gained hands-on experience with Docker for application packaging and deployment across different environments.
+- Participated in setting up basic monitoring tools to track application health and performance metrics.
+- Supported the team in managing cloud resources on AWS, including EC2 instances and S3 buckets.
+- Contributed to the documentation of DevOps processes and infrastructure configurations.
+
+EDUCATION
+B.E. in Electronics
+University of Mumbai | 2021

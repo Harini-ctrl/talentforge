@@ -1,0 +1,22 @@
+Nikhil Kulkarni
+nikhil.kulkarni@example.com | +1 (415) 555-0170 | Pune, India
+JUNIOR DEVOPS ENGINEER
+
+SUMMARY
+Motivated Junior DevOps Engineer with 2 years of experience in building and maintaining robust CI/CD pipelines, implementing effective monitoring solutions, and managing infrastructure as code. Proven ability to streamline development workflows and enhance system reliability through the use of tools like Docker, Terraform, and GitHub Actions. Eager to contribute to a dynamic team and further develop expertise in cloud-native technologies and automation.
+
+SKILLS
+CI/CD, Prometheus, GitHub Actions, monitoring, Terraform, Jenkins, Docker, Spring Boot
+
+EXPERIENCE
+Junior DevOps Engineer
+Granite Infra | Aug 2023 - Present
+- Developed and maintained CI/CD pipelines using Jenkins and GitHub Actions to automate the build, test, and deployment of Spring Boot applications.
+- Implemented infrastructure as code using Terraform to provision and manage cloud resources, ensuring consistency and reproducibility across environments.
+- Set up and configured Prometheus for application and infrastructure monitoring, establishing alerts for critical metrics to proactively identify and resolve issues.
+- Utilized Docker for containerizing applications, enabling consistent deployment across development, staging, and production environments.
+- Collaborated with development teams to troubleshoot deployment issues and optimize application performance, contributing to a 15% reduction in deployment time.
+
+EDUCATION
+B.E. in Electronics
+Savitribai Phule Pune University | 2023

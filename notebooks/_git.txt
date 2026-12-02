@@ -1,0 +1,77 @@
+ M .env.example
+ M .gitignore
+ M alembic.ini
+ D docker-compose.yml
+MM docs/PROJECT_PLAN.md
+ D migrations/README
+ M migrations/env.py
+ M migrations/script.py.mako
+ D migrations/versions/0f8859f47c58_create_jobs_and_candidates.py
+MM pyproject.toml
+AD scripts/qdrant_demo.py
+AD scripts/qdrant_peek.py
+ M src/talentforge/__init__.py
+ M src/talentforge/api/__init__.py
+ D src/talentforge/api/jobs.py
+MM src/talentforge/config.py
+ M src/talentforge/db/__init__.py
+ M src/talentforge/db/models.py
+ M src/talentforge/db/session.py
+ D src/talentforge/domain/__init__.py
+ D src/talentforge/domain/schemas.py
+AM src/talentforge/indexing/__init__.py
+AM src/talentforge/indexing/embeddings.py
+AD src/talentforge/indexing/qdrant_index.py
+ M src/talentforge/ingestion/__init__.py
+ M src/talentforge/ingestion/chunking.py
+ D src/talentforge/ingestion/pdf.py
+ M src/talentforge/ingestion/pii.py
+ M src/talentforge/main.py
+ D tests/conftest.py
+ D tests/test_health.py
+AD tests/test_indexing.py
+ D tests/test_ingestion.py
+ D tests/test_jobs_api.py
+ D tests/test_settings.py
+MM uv.lock
+?? data/
+?? frontend/
+?? migrations/versions/0001_initial.py
+?? migrations/versions/0002_ranking_v2.py
+?? migrations/versions/0003_screening_runs.py
+?? migrations/versions/0004_interviews_and_warnings.py
+?? migrations/versions/0005_outreach.py
+?? migrations/versions/0006_audit_events.py
+?? notebooks/
+?? src/talentforge/agents/
+?? src/talentforge/api/audit.py
+?? src/talentforge/api/auth.py
+?? src/talentforge/api/interview_routes.py
+?? src/talentforge/api/job_routes.py
+?? src/talentforge/api/outreach_routes.py
+?? src/talentforge/api/routes.py
+?? src/talentforge/api/schemas.py
+?? src/talentforge/api/screening_routes.py
+?? src/talentforge/api/search_cache.py
+?? src/talentforge/db/checkpoints.py
+?? src/talentforge/db/seed.py
+?? src/talentforge/discover.py
+?? src/talentforge/errors.py
+?? src/talentforge/evaluate.py
+?? src/talentforge/evaluation/
+?? src/talentforge/indexing/store.py
+?? src/talentforge/ingest.py
+?? src/talentforge/ingestion/cleaning.py
+?? src/talentforge/ingestion/loader.py
+?? src/talentforge/ingestion/sections.py
+?? src/talentforge/interviews.py
+?? src/talentforge/jobs.py
+?? src/talentforge/mcp_server.py
+?? src/talentforge/observability.py
+?? src/talentforge/outreach/
+?? src/talentforge/policy.py
+?? src/talentforge/retrieval/
+?? src/talentforge/screening/
+?? src/talentforge/security.py
+?? src/talentforge/synthetic.py
+?? src/talentforge/tls.py

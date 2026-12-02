@@ -1,0 +1,36 @@
+Nikhil Patel
+nikhil.patel@example.com | +1 (415) 555-0153 | Hyderabad, India
+SENIOR BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Highly accomplished Senior Backend Software Engineer with 7 years of experience designing, developing, and deploying scalable and resilient microservices. Proven expertise in building robust API solutions, optimizing data flow with distributed messaging systems, and ensuring efficient application deployment and management through containerization technologies. Adept at leading complex projects and mentoring junior engineers to deliver high-quality software.
+
+SKILLS
+REST APIs, Docker, Redis, microservices, Kafka, Java, Kubernetes
+
+EXPERIENCE
+Senior Backend Software Engineer
+Vantage Cloudworks | Jan 2021 - Present
+- Designed and implemented a new suite of REST APIs for core platform services, improving data retrieval efficiency by 25% and supporting new client integrations.
+- Led the migration of monolithic services to a microservices architecture, utilizing Docker and Kubernetes for container orchestration, resulting in enhanced scalability and faster deployment cycles.
+- Integrated Kafka for asynchronous communication between microservices, reducing processing latency for critical data streams by 40% and improving system resilience.
+- Developed and maintained caching strategies using Redis to optimize database performance for high-traffic endpoints, decreasing average response times by 30%.
+- Collaborated with cross-functional teams to define service-level objectives and ensure the reliability and availability of backend systems.
+
+Backend Software Engineer
+Zephyr Mobility | Jul 2018 - Dec 2020
+- Developed and maintained Java-based microservices for a ride-sharing platform, focusing on ride matching and driver management functionalities.
+- Implemented RESTful APIs to facilitate communication between mobile applications and backend services, ensuring seamless user experiences.
+- Utilized Docker for packaging and deploying services, contributing to consistent development and production environments.
+- Worked with Kafka to handle real-time event processing for user engagement features, such as push notifications and dynamic pricing updates.
+- Contributed to the optimization of database queries and implemented Redis caching for frequently accessed user data, improving application responsiveness.
+
+Software Engineer Intern
+Kestrel Analytics | Jan 2018 - Jun 2018
+- Assisted in the development of data processing pipelines using Java, contributing to the analysis of large datasets.
+- Gained exposure to microservices architecture and REST API design principles.
+- Participated in code reviews and learned best practices for software development.
+
+EDUCATION
+B.Tech in Computer Science
+Amity University | 2018

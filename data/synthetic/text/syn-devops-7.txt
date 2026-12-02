@@ -1,0 +1,29 @@
+Neha Iyer
+neha.iyer@example.com | +1 (415) 555-0171 | Chennai, India
+DEVOPS ENGINEER
+
+SUMMARY
+Results-oriented DevOps Engineer with 3 years of experience in automating and streamlining software development and deployment pipelines. Proven ability to implement and manage CI/CD workflows, infrastructure as code, and containerization technologies to enhance system reliability and efficiency. Seeking to leverage expertise in cloud infrastructure and automation to contribute to a dynamic engineering team.
+
+SKILLS
+AWS, Jenkins, Kubernetes, Terraform, CI/CD, Linux, Docker
+
+EXPERIENCE
+DevOps Engineer
+Monsoon Media | Sep 2022 - Present
+- Developed and maintained CI/CD pipelines using Jenkins to automate build, test, and deployment processes, reducing deployment time by 25%.
+- Implemented infrastructure as code using Terraform to provision and manage AWS resources, ensuring consistent and repeatable environments.
+- Managed and scaled containerized applications using Docker and Kubernetes, improving application portability and resilience.
+- Configured and maintained Linux-based servers and services, ensuring optimal performance and security.
+- Collaborated with development teams to troubleshoot and resolve deployment-related issues, improving overall application stability.
+
+Junior DevOps Engineer
+Lotus Learning | Jul 2022 - Aug 2022
+- Assisted in the setup and configuration of Jenkins for continuous integration.
+- Gained hands-on experience with Docker for containerizing applications.
+- Supported the management of Linux environments and basic AWS services.
+- Participated in team efforts to automate routine operational tasks.
+
+EDUCATION
+B.E. in Electronics
+VIT Vellore | 2022

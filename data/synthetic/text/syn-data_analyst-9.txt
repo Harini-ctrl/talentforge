@@ -1,0 +1,36 @@
+Saanvi Bhat
+saanvi.bhat@example.com | +1 (415) 555-0168 | Chennai, India
+SENIOR DATA ANALYST
+
+SUMMARY
+Highly analytical and results-oriented Senior Data Analyst with 8 years of experience leveraging data to drive business insights and optimize operations. Proven ability to translate complex data into actionable recommendations through advanced analytics, robust reporting, and effective stakeholder communication. Expertise in data cleaning, SQL, Python, and data visualization tools. Seeking to apply data-driven strategies to solve challenging business problems.
+
+SKILLS
+Tableau, reporting, Python, data cleaning, stakeholder communication, SQL, PyTorch
+
+EXPERIENCE
+Senior Data Analyst
+Vantage Cloudworks | Aug 2020 - Present
+- Developed and maintained advanced Tableau dashboards to monitor key performance indicators for cloud service adoption, leading to a 15% improvement in service utilization tracking.
+- Utilized Python for automated data cleaning and transformation of large datasets, reducing manual processing time by 40% and ensuring data integrity for downstream analysis.
+- Collaborated with product management and engineering teams to define data requirements and deliver actionable insights that informed product roadmap decisions.
+- Implemented PyTorch models for predictive analytics on customer churn, achieving an accuracy of 85% and enabling targeted retention campaigns.
+- Presented complex analytical findings and strategic recommendations to senior leadership, facilitating data-informed decision-making across departments.
+
+Data Analyst
+Zephyr Mobility | Jan 2018 - Jul 2020
+- Designed and generated regular performance reports using SQL and Tableau, providing critical insights into fleet efficiency and rider behavior for a ride-sharing platform.
+- Conducted thorough data cleaning and validation on user engagement data, improving the reliability of A/B test results by 20%.
+- Supported marketing teams by analyzing campaign performance data, identifying key drivers of customer acquisition and optimizing ad spend by 10%.
+- Communicated analytical findings to cross-functional teams, including operations and marketing, to support strategic initiatives.
+
+Junior Data Analyst
+Indigo Logistics | Jul 2017 - Dec 2017
+- Assisted in the collection, cleaning, and organization of logistics data, ensuring accuracy and completeness for analysis.
+- Developed basic SQL queries to extract data for ad-hoc reporting requests from the operations team.
+- Created simple data visualizations to illustrate trends in shipping times and delivery success rates.
+- Supported senior analysts in data preparation tasks for larger analytical projects.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+Savitribai Phule Pune University | 2017

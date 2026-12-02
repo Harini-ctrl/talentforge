@@ -1,0 +1,38 @@
+Nisha Joshi
+nisha.joshi@example.com | +1 (415) 555-0199 | Hyderabad, India
+LEAD UX DESIGNER
+
+SUMMARY
+Highly accomplished and results-oriented Lead UX Designer with 10 years of experience crafting intuitive and engaging user experiences across diverse industries. Proven ability to lead design teams, translate complex requirements into elegant solutions, and advocate for user-centered design principles. Expertise in all phases of the design process, from research and wireframing to prototyping and usability testing, ensuring high-quality, user-friendly products. Passionate about creating scalable design systems and leveraging modern design tools to drive innovation.
+
+SKILLS
+usability testing, Adobe XD, wireframing, Figma, prototyping, interaction design, design systems, TypeScript
+
+EXPERIENCE
+Lead UX Designer
+Indigo Logistics | Jan 2020 - Present
+- Led a team of 5 UX designers, overseeing the end-to-end design process for a new suite of logistics management tools, resulting in a 25% increase in user adoption.
+- Conducted extensive usability testing and user research to identify pain points and opportunities for improvement in existing workflows, directly influencing product roadmap decisions.
+- Developed and maintained a comprehensive design system, ensuring consistency and efficiency across multiple product lines and reducing design iteration time by 15%.
+- Created high-fidelity interactive prototypes in Figma for complex features, facilitating clear communication with engineering teams and stakeholders, and reducing development rework by 20%.
+- Collaborated closely with product managers and engineers to integrate user feedback and technical constraints into iterative design cycles, ensuring seamless interaction design.
+
+Senior UX Designer
+Orchid Fintech | Mar 2017 - Dec 2019
+- Designed and prototyped user interfaces for a mobile banking application, focusing on simplifying complex financial transactions and improving user trust.
+- Performed detailed wireframing and interaction design for new feature sets, leading to a 30% reduction in customer support inquiries related to feature usage.
+- Executed comprehensive usability testing sessions, gathering qualitative and quantitative data to refine the user experience and inform design decisions.
+- Utilized Adobe XD extensively for rapid prototyping and design iteration, effectively communicating design concepts to cross-functional teams.
+- Contributed to the early stages of defining a scalable design system for the company's digital platforms.
+
+UX Designer
+Copperleaf Consulting | Jul 2015 - Feb 2017
+- Developed wireframes and interactive prototypes for various client projects, spanning e-commerce and healthcare industries.
+- Conducted user interviews and heuristic evaluations to understand user needs and identify usability issues.
+- Collaborated with visual designers to translate wireframes into polished user interfaces.
+- Participated in cross-functional team meetings to discuss project requirements and design solutions.
+- Gained foundational experience in interaction design principles and the importance of user-centered design.
+
+EDUCATION
+B.Des in Interaction Design
+VIT Vellore | 2015

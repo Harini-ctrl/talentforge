@@ -1,0 +1,23 @@
+Rahul Ghosh
+rahul.ghosh@example.com | +1 (415) 555-0180 | Pune, India
+JUNIOR ACCOUNTANT
+
+SUMMARY
+Detail-oriented and motivated Junior Accountant with 2 years of experience in financial operations and accounting support. Proven ability to manage accounts payable, perform reconciliations, and assist with month-end closing procedures. Eager to leverage accounting knowledge and analytical skills in a challenging role.
+
+SKILLS
+accounts payable, SAP FI, month-end close, financial statements, Tally, TDS, reconciliation, Tableau
+
+EXPERIENCE
+Harbor Insurance
+Accountant | Jan 2022 - Present
+- Managed the end-to-end accounts payable process, ensuring timely and accurate processing of vendor invoices and payments using Tally.
+- Assisted in the preparation of monthly financial statements and provided supporting documentation for audits.
+- Performed bank reconciliations and intercompany reconciliations to ensure data accuracy and identify discrepancies.
+- Supported the month-end close process by preparing journal entries and reconciling various ledger accounts.
+- Utilized SAP FI module for various accounting functions and data retrieval.
+- Assisted in the calculation and deduction of TDS (Tax Deducted at Source) as per regulations.
+- Generated reports and visualizations using Tableau to present financial data insights.
+
+EDUCATION
+B.Com, CA Inter, Osmania University, 2024

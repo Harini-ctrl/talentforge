@@ -1,0 +1,29 @@
+Gauri Rao
+gauri.rao@example.com | +1 (415) 555-0106 | Bengaluru, India
+FRONTEND DEVELOPER
+
+SUMMARY
+Frontend Developer with 3 years of experience building and maintaining user-centric web applications. Proven ability to translate complex design requirements into functional and visually appealing interfaces. Adept at collaborating with cross-functional teams to deliver high-quality software solutions. Passionate about creating robust, scalable, and accessible user experiences through modern frontend technologies and design systems.
+
+SKILLS
+Jest, Next.js, CSS, React, Webpack, JavaScript, design systems
+
+EXPERIENCE
+Frontend Developer
+Granite Infra | Jun 2023 - Present
+- Developed and implemented new features for a large-scale internal dashboard using React and Next.js, improving data visualization efficiency by 20%.
+- Collaborated with UX/UI designers to integrate a new design system, ensuring brand consistency across multiple client-facing applications and reducing UI development time by 15%.
+- Wrote comprehensive unit and integration tests using Jest for critical frontend components, achieving 90% code coverage and significantly reducing production bugs.
+- Optimized application performance by refactoring JavaScript code and configuring Webpack build processes, resulting in a 25% reduction in initial load times.
+- Mentored junior developers on best practices in React development and effective use of Jest for testing.
+
+Frontend Developer Intern
+Saffron Retail | Sep 2022 - May 2023
+- Assisted in the development of e-commerce website components using React and modern CSS techniques, contributing to a more responsive and user-friendly shopping experience.
+- Participated in code reviews, providing and receiving constructive feedback to improve code quality and maintainability.
+- Worked with Webpack for module bundling and asset management, ensuring efficient delivery of frontend assets.
+- Gained exposure to developing and consuming APIs for dynamic content integration.
+
+EDUCATION
+B.Tech in Information Technology
+Jadavpur University | 2023

@@ -1,23 +1,14 @@
-# Optional: local Qdrant + Postgres. Skip if you use Qdrant Cloud and Neon instead.
+# Runs the app container with your .env (Postgres and Qdrant are cloud services, so nothing else
+# is needed).   docker compose up --build   -> http://localhost:8000
 services:
-  postgres:
-    image: postgres:16
-    environment:
-      POSTGRES_USER: talentforge
-      POSTGRES_PASSWORD: talentforge
-      POSTGRES_DB: talentforge
+  talentforge:
+    build: .
+    env_file: .env
     ports:
-      - "5432:5432"
+      - "8000:8000"
     volumes:
-      - pgdata:/var/lib/postgresql/data
-
-  qdrant:
-    image: qdrant/qdrant:latest
-    ports:
-      - "6333:6333"
-    volumes:
-      - qdrantdata:/qdrant/storage
+      - outbox:/app/data/outbox   # dry-run invites (.eml) survive a restart
+    restart: unless-stopped
 
 volumes:
-  pgdata:
-  qdrantdata:
+  outbox:

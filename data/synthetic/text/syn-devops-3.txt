@@ -1,0 +1,30 @@
+Kunal Patel
+kunal.patel@example.com | +1 (415) 555-0122 | Kochi, India
+DEVOPS ENGINEER
+
+SUMMARY
+Highly motivated and results-oriented DevOps Engineer with 5 years of experience specializing in building and maintaining robust CI/CD pipelines, automating infrastructure, and ensuring the reliability and scalability of applications. Proven ability to leverage tools like Kubernetes, Prometheus, and GitHub Actions to streamline development workflows and enhance system performance. Seeking to apply expertise in cloud-native technologies and continuous integration to drive operational excellence.
+
+SKILLS
+Prometheus, Kubernetes, GitHub Actions, Jenkins, CI/CD, Kafka
+
+EXPERIENCE
+DevOps Engineer
+Lotus Learning | Jan 2022 - Present
+- Designed and implemented a comprehensive CI/CD pipeline using GitHub Actions and Jenkins, reducing deployment times by 40% and increasing release frequency.
+- Managed and scaled Kubernetes clusters, ensuring high availability and efficient resource utilization for production environments.
+- Integrated Prometheus for monitoring application and infrastructure health, establishing alerts for critical metrics and proactively resolving issues.
+- Implemented Kafka for robust message queuing and data streaming, improving inter-service communication and data processing capabilities.
+- Collaborated with development and operations teams to automate infrastructure provisioning and configuration management.
+
+DevOps Engineer
+Saffron Retail | Jun 2020 - Dec 2021
+- Developed and maintained CI/CD pipelines using Jenkins to automate build, test, and deployment processes for various microservices.
+- Set up and configured Prometheus monitoring solutions to track key performance indicators and identify potential bottlenecks.
+- Assisted in the deployment and management of applications on Kubernetes clusters, ensuring smooth rollouts and rollbacks.
+- Contributed to the adoption of CI/CD best practices across development teams, fostering a culture of continuous improvement.
+- Implemented initial Kafka infrastructure to support event-driven architecture for new product features.
+
+EDUCATION
+B.E. in Electronics
+University of Mumbai | 2020

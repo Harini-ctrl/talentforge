@@ -1,0 +1,22 @@
+Simran Verma
+simran.verma@example.com | +1 (415) 555-0160 | Ahmedabad, India
+JUNIOR DATA SCIENTIST
+
+SUMMARY
+Highly motivated Junior Data Scientist with 1 year of experience in leveraging deep learning, machine learning, and statistical analysis to drive data-informed decisions. Proven ability to design and implement A/B tests, analyze complex datasets using pandas, and communicate findings effectively to stakeholders. Eager to contribute to innovative projects and develop impactful data solutions.
+
+SKILLS
+deep learning, statistics, PyTorch, A/B testing, machine learning, pandas, stakeholder communication
+
+EXPERIENCE
+Data Scientist Intern
+Zephyr Mobility | Jan 2023 - Dec 2023
+- Developed and trained deep learning models using PyTorch for predictive maintenance of vehicle fleets, resulting in a 15% reduction in unexpected downtime.
+- Conducted statistical analysis on ride-sharing data to identify key performance indicators and provided actionable insights to product management through detailed reports and presentations.
+- Designed and executed A/B tests for new feature rollouts, analyzing results using pandas to measure impact on user engagement and conversion rates.
+- Collaborated with cross-functional teams, including engineers and product managers, to define project requirements and communicate complex technical findings in a clear and concise manner.
+- Built data pipelines and performed data cleaning and preprocessing for large datasets, ensuring data integrity for subsequent machine learning model development.
+
+EDUCATION
+M.Sc in Statistics
+VIT Vellore | 2024

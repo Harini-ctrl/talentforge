@@ -1,0 +1,37 @@
+Abhay Agarwal
+abhay.agarwal@example.com | +1 (415) 555-0174 | Bengaluru, India
+LEAD DEVOPS ENGINEER
+
+SUMMARY
+Results-oriented Lead DevOps Engineer with 10 years of experience designing, implementing, and managing robust CI/CD pipelines, cloud infrastructure, and containerization solutions. Proven ability to enhance system reliability, automate deployments, and optimize performance across complex cloud environments. Expertise in leveraging AWS, Kubernetes, and Docker to drive efficient software delivery and operational excellence.
+
+SKILLS
+monitoring, CI/CD, AWS, Kubernetes, Docker, FastAPI
+
+EXPERIENCE
+Lead DevOps Engineer
+Granite Infra | Jan 2019 - Present
+- Architected and maintained a scalable CI/CD pipeline using Jenkins, Docker, and Kubernetes, reducing deployment times by 40% and improving code release frequency.
+- Implemented comprehensive monitoring solutions with Prometheus and Grafana, enabling proactive identification and resolution of system issues, resulting in a 25% decrease in downtime.
+- Managed and optimized AWS infrastructure, including EC2, S3, RDS, and VPC, ensuring high availability and cost-efficiency for production environments.
+- Developed and deployed microservices using FastAPI on Kubernetes clusters, streamlining application development and scaling.
+- Led a team of DevOps engineers, providing technical guidance and fostering best practices in automation and cloud operations.
+
+DevOps Engineer
+Zephyr Mobility | Jun 2016 - Dec 2018
+- Built and managed CI/CD pipelines for mobile and web applications, automating build, test, and deployment processes.
+- Utilized Docker for containerizing applications, ensuring consistency across development, testing, and production environments.
+- Configured and managed AWS services to support application infrastructure, focusing on security and scalability.
+- Implemented basic monitoring tools to track application performance and system health.
+- Collaborated with development teams to integrate DevOps practices into the software development lifecycle.
+
+Junior DevOps Engineer
+Indigo Logistics | Aug 2015 - May 2016
+- Assisted in the setup and maintenance of CI/CD tools and processes.
+- Gained foundational experience with AWS services and containerization technologies.
+- Supported the operations team in monitoring system performance and addressing infrastructure issues.
+- Participated in script development for automation tasks.
+
+EDUCATION
+B.E. in Electronics
+Delhi University, 2015

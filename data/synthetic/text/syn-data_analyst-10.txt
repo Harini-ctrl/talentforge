@@ -1,0 +1,37 @@
+Swati Singh
+swati.singh@example.com | +1 (415) 555-0169 | Chennai, India
+LEAD DATA ANALYST
+
+SUMMARY
+Highly accomplished and results-oriented Lead Data Analyst with over 11 years of experience driving data-informed decision-making across diverse industries. Proven ability to translate complex data into actionable insights, develop robust dashboards, and communicate effectively with stakeholders at all levels. Expertise in data cleaning, visualization, and advanced analytics, including Python and NLP, to solve critical business challenges and optimize performance. Seeking to leverage a strong analytical background and leadership skills to contribute to a forward-thinking organization.
+
+SKILLS
+stakeholder communication, dashboards, Python, Power BI, data cleaning, Tableau, NLP
+
+EXPERIENCE
+Lead Data Analyst
+Tamarind Health | Jan 2019 - Present
+- Led a team of data analysts in designing and implementing comprehensive data strategies for patient care improvement and operational efficiency.
+- Developed and maintained interactive dashboards in Power BI and Tableau, providing key performance indicators and insights to executive leadership, resulting in a 15% reduction in patient wait times.
+- Utilized Python for advanced data analysis, including statistical modeling and predictive analytics, to forecast patient admission trends.
+- Implemented data cleaning and validation processes to ensure the accuracy and reliability of healthcare datasets, enhancing data integrity for regulatory reporting.
+- Applied NLP techniques to analyze patient feedback surveys, identifying key areas for service enhancement and improving patient satisfaction scores by 10%.
+
+Data Analyst
+Zephyr Mobility | Jun 2015 - Dec 2018
+- Analyzed large datasets related to vehicle performance and customer usage patterns using Python, identifying opportunities for product improvement.
+- Created and presented regular reports and dashboards to management, visualizing trends in fleet efficiency and maintenance needs.
+- Performed extensive data cleaning and transformation on raw sensor data, ensuring data quality for subsequent analysis.
+- Collaborated with engineering teams to define data requirements for new feature development.
+- Assisted in the development of customer segmentation models based on mobility behavior.
+
+Junior Data Analyst
+Saffron Retail | Jul 2014 - May 2015
+- Supported senior analysts in data extraction, cleaning, and preparation for various retail analytics projects.
+- Contributed to the development of sales performance dashboards using Tableau.
+- Performed basic data analysis to identify product sales trends and inventory levels.
+- Assisted in documenting data sources and analysis methodologies.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+Jadavpur University | 2014

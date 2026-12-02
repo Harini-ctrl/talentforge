@@ -1,0 +1,30 @@
+Farhan Kapoor
+farhan.kapoor@example.com | +1 (415) 555-0101 | Hyderabad, India
+BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Highly motivated Backend Software Engineer with 4 years of experience designing, developing, and deploying robust and scalable applications. Proven ability to leverage a diverse set of technologies including Python frameworks, Java, microservices architecture, and cloud-native solutions. Adept at working in fast-paced, agile environments and committed to delivering high-quality software through effective testing and CI/CD practices. Seeking to contribute technical expertise to challenging backend development projects.
+
+SKILLS
+FastAPI, Django, Spring Boot, PostgreSQL, Docker, Java, Kafka, CI/CD
+
+EXPERIENCE
+Senior Backend Engineer
+Peacock Payments | Jan 2023 - Present
+- Developed and maintained critical microservices using FastAPI and PostgreSQL, improving transaction processing speed by 15%.
+- Implemented Kafka for asynchronous communication between services, reducing API latency and enhancing system resilience.
+- Containerized applications using Docker, streamlining deployment pipelines and ensuring consistency across development and production environments.
+- Collaborated with cross-functional teams to define API specifications and integrate new features, contributing to the successful launch of a new payment gateway.
+- Established and managed CI/CD pipelines for automated testing and deployment, significantly decreasing release cycles.
+
+Backend Software Engineer
+Tamarind Health | Jul 2020 - Dec 2022
+- Built and optimized RESTful APIs with Django and PostgreSQL to manage patient records and appointment scheduling.
+- Developed backend services using Spring Boot for a new telemedicine platform, supporting over 10,000 concurrent users.
+- Contributed to the design and implementation of data models for PostgreSQL databases, ensuring data integrity and efficient querying.
+- Participated in code reviews and mentored junior engineers, promoting best practices in Java development.
+- Assisted in setting up initial Docker environments for local development and testing.
+
+EDUCATION
+B.Tech in Computer Science
+VIT Vellore | 2022

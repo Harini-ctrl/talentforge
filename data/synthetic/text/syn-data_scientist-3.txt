@@ -1,0 +1,29 @@
+Gauri Agarwal
+gauri.agarwal@example.com | +1 (415) 555-0112 | Ahmedabad, India
+DATA SCIENTIST
+
+SUMMARY
+Data Scientist with 6 years of experience in developing and deploying machine learning models, performing rigorous statistical analysis, and extracting actionable insights from complex datasets. Proven ability to leverage Python, pandas, and advanced feature engineering techniques to drive data-driven decision-making and optimize business outcomes. Expertise in A/B testing, NLP, and data cleaning to ensure high-quality data for model development.
+
+SKILLS
+NLP, pandas, A/B testing, Python, statistics, feature engineering, machine learning, data cleaning
+
+EXPERIENCE
+Indigo Logistics
+Data Scientist | Jan 2021 - Present
+- Developed and deployed a natural language processing (NLP) model to analyze customer feedback, identifying key areas for service improvement and resulting in a 15% reduction in customer complaints.
+- Utilized pandas and Python to clean and preprocess large, unstructured datasets, ensuring data integrity for subsequent machine learning tasks.
+- Designed and executed A/B tests for new logistics route optimizations, leading to a 10% improvement in delivery efficiency.
+- Performed extensive feature engineering on shipping data to build predictive models for delivery times, achieving 90% accuracy.
+- Applied statistical methods to analyze operational performance metrics, providing insights that informed strategic resource allocation.
+
+Monsoon Media
+Junior Data Scientist | Jul 2019 - Dec 2020
+- Assisted in the development of machine learning algorithms for content recommendation systems, improving user engagement by 12%.
+- Conducted data cleaning and exploratory data analysis on user behavior data using pandas and Python.
+- Contributed to feature engineering efforts for audience segmentation models.
+- Supported statistical analysis of campaign performance data to measure effectiveness.
+- Gained foundational experience in applying machine learning techniques to real-world business problems.
+
+EDUCATION
+M.Sc in Statistics, Osmania University, 2019

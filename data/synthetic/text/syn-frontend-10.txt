@@ -1,0 +1,37 @@
+Varun Pillai
+varun.pillai@example.com | +1 (415) 555-0159 | Pune, India
+LEAD FRONTEND DEVELOPER
+
+SUMMARY
+Highly accomplished and results-oriented Lead Frontend Developer with 12 years of comprehensive experience in designing, developing, and delivering robust and user-friendly web applications. Proven ability to lead cross-functional teams, mentor junior developers, and drive technical excellence. Expertise in modern frontend frameworks and a strong commitment to code quality, performance, and accessibility. Adept at translating complex business requirements into elegant and efficient frontend solutions.
+
+SKILLS
+Jest, TypeScript, HTML, Next.js, accessibility, wireframing
+
+EXPERIENCE
+Lead Frontend Developer
+Kestrel Analytics | Mar 2019 - Present
+- Led a team of 5 frontend engineers in the development of a new data visualization platform using Next.js and TypeScript, improving user engagement by 25%.
+- Implemented comprehensive end-to-end testing strategies with Jest, reducing critical bugs in production by 40%.
+- Championed accessibility best practices, ensuring WCAG 2.1 AA compliance for all user-facing features, expanding the addressable user base.
+- Collaborated closely with UX/UI designers on wireframing and prototyping new features, leading to a streamlined development process and faster iteration cycles.
+- Optimized application performance through code refactoring and advanced caching techniques, resulting in a 30% decrease in page load times.
+
+Senior Frontend Engineer
+Saffron Retail | Jun 2015 - Feb 2019
+- Developed and maintained the frontend architecture for a large-scale e-commerce platform using React and TypeScript, supporting millions of daily transactions.
+- Contributed to the design and implementation of a component library, increasing development velocity by 20% across multiple projects.
+- Wrote unit and integration tests using Jest, ensuring code stability and reducing regression issues.
+- Worked on improving the accessibility of the customer-facing website, enhancing usability for users with disabilities.
+- Participated in code reviews, providing constructive feedback to peers and promoting high-quality code standards.
+
+Frontend Developer
+Monsoon Media | Aug 2014 - May 2015
+- Developed interactive user interfaces for various web applications using HTML, CSS, and JavaScript.
+- Implemented responsive designs that ensured optimal viewing across all devices.
+- Assisted in the creation of wireframes for new website features.
+- Gained foundational experience in frontend development best practices and version control systems.
+
+EDUCATION
+B.Tech in Information Technology
+Savitribai Phule Pune University | 2014

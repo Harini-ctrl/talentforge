@@ -1,0 +1,23 @@
+Varun Patel
+varun.patel@example.com | +1 (415) 555-0195 | Kochi, India
+JUNIOR UX DESIGNER
+
+SUMMARY
+Detail-oriented Junior UX Designer with 2 years of experience crafting intuitive and engaging user experiences. Proven ability to conduct thorough user research, translate findings into actionable design solutions, and iterate based on usability testing. Proficient in industry-standard design tools and committed to building accessible and user-centered products. Seeking to leverage design skills in a challenging new role.
+
+SKILLS
+interaction design, Figma, usability testing, user research, design systems, Adobe XD, HTML
+
+EXPERIENCE
+Copperleaf Consulting
+UX Designer | Jan 2023 - Present
+- Conducted user research through interviews and surveys to identify pain points and unmet user needs for a client's mobile application.
+- Developed wireframes and interactive prototypes in Figma to explore and validate design concepts for new feature sets.
+- Performed usability testing on proposed designs, gathering qualitative feedback and identifying areas for improvement to enhance user flow.
+- Collaborated with product managers and developers to translate user research insights into effective design solutions, ensuring alignment with business goals.
+- Contributed to the development and maintenance of a growing design system, promoting consistency across multiple product interfaces.
+- Created high-fidelity mockups in Adobe XD for key user journeys, presenting design rationales to stakeholders.
+- Assisted in the implementation of front-end changes by providing clear specifications and collaborating on HTML structure.
+
+EDUCATION
+B.Des in Interaction Design, Delhi University, 2024

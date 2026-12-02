@@ -1,0 +1,30 @@
+Zoya Naidu
+zoya.naidu@example.com | +1 (415) 555-0121 | Chennai, India
+DEVOPS ENGINEER
+
+SUMMARY
+Results-oriented DevOps Engineer with 4 years of experience in building and maintaining scalable, reliable, and efficient cloud infrastructure. Proven expertise in CI/CD pipelines, containerization, orchestration, and monitoring solutions. Adept at leveraging AWS services, Kubernetes, and Docker to streamline development and deployment processes, ensuring high availability and performance.
+
+SKILLS
+AWS, Prometheus, Linux, Kubernetes, Docker, REST APIs
+
+EXPERIENCE
+DevOps Engineer
+Peacock Payments | Jan 2023 - Present
+- Designed and implemented CI/CD pipelines using Jenkins and Docker, automating build, test, and deployment processes for microservices, reducing deployment time by 30%.
+- Managed and scaled Kubernetes clusters on AWS EKS, ensuring high availability and fault tolerance for critical applications.
+- Developed and maintained Prometheus monitoring solutions, setting up alerts for key performance indicators and system health, proactively resolving issues before they impacted users.
+- Implemented robust logging and tracing strategies across distributed systems, enhancing debugging capabilities and incident response times.
+- Collaborated with development teams to optimize application performance and resource utilization within Docker containers and Kubernetes environments.
+
+DevOps Engineer
+Kestrel Analytics | Feb 2021 - Dec 2022
+- Contributed to the migration of on-premises applications to AWS, utilizing EC2, S3, and RDS, resulting in improved scalability and reduced operational costs.
+- Set up and configured Dockerized applications, ensuring consistent environments across development, staging, and production.
+- Developed and maintained shell scripts for automating routine Linux system administration tasks, improving operational efficiency.
+- Assisted in the implementation of a centralized logging system, aggregating logs from various services for easier analysis and troubleshooting.
+- Participated in the design and implementation of REST API gateways for internal services, ensuring secure and efficient communication.
+
+EDUCATION
+B.E. in Electronics
+Savitribai Phule Pune University | 2022

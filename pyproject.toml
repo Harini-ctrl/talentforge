@@ -10,11 +10,32 @@ requires-python = ">=3.12"
 dependencies = [
     "alembic>=1.20.1",
     "fastapi>=0.165.0",
+    "fastembed>=0.9.1",
+    "ftfy>=6.3.1",
+    "httpx>=0.29.0",
+    "icalendar>=7.3.2",
+    "langchain-classic>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.5",
+    "langchain-qdrant>=1.1.0",
+    "langchain-text-splitters>=1.2.0",
+    "langchain-typesafe>=0.1.0",
+    "langfuse>=5.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "mcp>=1.30.0",
+    "pandas>=3.1.1",
     "psycopg[binary]>=3.3.9",
     "pydantic-settings>=2.16.3",
     "pydantic[email]>=2.14.4",
     "pymupdf>=2.2",
+    "python-multipart>=0.0.34",
+    "qdrant-client>=1.20.0",
     "sqlalchemy>=2.1.9",
+    "truststore>=0.10.5",
+    "tzdata>=2026.6",
     "uvicorn[standard]>=0.54.0",
 ]
 
@@ -32,6 +53,7 @@ select = ["E", "F", "I", "UP", "B"]
 python_version = "3.12"
 strict = true
 files = ["src"]
+untyped_calls_exclude = ["pymupdf"]
 
 [build-system]
 requires = ["uv_build>=0.12.24,<0.13.0"]
@@ -39,7 +61,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "httpx>=0.29.0",
+    "ipykernel>=7.4.0",
     "mypy>=2.4.1",
     "pytest>=9.2.0",
     "ruff>=0.17.6",

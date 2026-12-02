@@ -1,0 +1,30 @@
+Divya Patel
+divya.patel@example.com | +1 (415) 555-0117 | Hyderabad, India
+DATA ANALYST
+
+SUMMARY
+Results-oriented Data Analyst with 5 years of experience transforming raw data into actionable insights. Proven ability to develop comprehensive dashboards and reports using Power BI and Tableau, enhancing data-driven decision-making. Skilled in Python for data manipulation and analysis, and experienced in communicating complex findings to diverse stakeholders. Eager to leverage analytical expertise to contribute to organizational growth.
+
+SKILLS
+Power BI, stakeholder communication, Python, dashboards, Tableau, scikit-learn
+
+EXPERIENCE
+Data Analyst
+Nimbus Systems | Jan 2022 - Present
+- Developed interactive dashboards in Power BI and Tableau to visualize key performance indicators, leading to a 15% improvement in identifying operational bottlenecks.
+- Utilized Python libraries such as Pandas and NumPy for data cleaning, transformation, and advanced analysis of large datasets.
+- Collaborated with product management teams to define data requirements and deliver insights that informed product development strategies.
+- Presented complex analytical findings and recommendations to executive leadership, facilitating a clearer understanding of market trends and customer behavior.
+- Built predictive models using scikit-learn to forecast sales trends, achieving an accuracy of 88% and enabling more effective inventory management.
+
+Data Specialist
+Kestrel Analytics | Jul 2020 - Dec 2021
+- Created and maintained daily, weekly, and monthly reports and dashboards using Tableau to track campaign performance and customer engagement.
+- Performed data validation and quality checks to ensure the accuracy and reliability of reporting.
+- Assisted in the analysis of A/B test results using Python, providing insights into user behavior to optimize website features.
+- Communicated data insights and preliminary findings to junior marketing teams, supporting their campaign planning.
+- Supported senior analysts in preparing data for ad-hoc requests and deeper dives into specific business questions.
+
+EDUCATION
+B.Com with a Data Analytics certificate
+Jadavpur University | 2020

@@ -1,0 +1,36 @@
+Rashmi Banerjee
+rashmi.banerjee@example.com | +1 (415) 555-0124 | Chennai, India
+LEAD DEVOPS ENGINEER
+
+SUMMARY
+Highly accomplished and results-oriented Lead DevOps Engineer with 12 years of experience designing, implementing, and maintaining robust CI/CD pipelines, cloud infrastructure, and monitoring solutions. Proven ability to drive operational efficiency, improve system reliability, and foster collaboration between development and operations teams. Expertise in leveraging cutting-edge tools and methodologies to deliver scalable and secure software solutions. Passionate about automating infrastructure and deployment processes to accelerate development cycles and enhance product quality.
+
+SKILLS
+GitHub Actions, Terraform, Kubernetes, Jenkins, monitoring, Django
+
+EXPERIENCE
+Peacock Payments
+Lead DevOps Engineer | Jan 2019 - Present
+- Spearheaded the migration of monolithic applications to a microservices architecture on Kubernetes, improving scalability and resilience.
+- Developed and maintained CI/CD pipelines using GitHub Actions and Jenkins, reducing deployment times by 40% and increasing release frequency.
+- Implemented Infrastructure as Code (IaC) using Terraform to provision and manage cloud resources, ensuring consistency and repeatability across environments.
+- Established comprehensive monitoring and alerting systems using Prometheus and Grafana, leading to a 50% reduction in critical incidents.
+- Collaborated with development teams to optimize Django application performance and deployment strategies within Kubernetes clusters.
+
+Lattice Labs
+Senior DevOps Engineer | Jun 2015 - Dec 2018
+- Designed and managed CI/CD pipelines for multiple projects, enabling automated builds, testing, and deployments using Jenkins.
+- Deployed and managed containerized applications using Docker and Kubernetes, ensuring high availability and efficient resource utilization.
+- Implemented monitoring solutions to track application health and performance, proactively identifying and resolving bottlenecks.
+- Wrote and maintained Terraform scripts for cloud infrastructure provisioning, significantly reducing manual configuration efforts.
+- Supported the development team by troubleshooting deployment issues and optimizing application configurations.
+
+Zephyr Mobility
+DevOps Engineer | Aug 2014 - May 2015
+- Assisted in the setup and maintenance of Jenkins CI/CD pipelines for a growing portfolio of mobile applications.
+- Gained foundational experience with cloud infrastructure management and deployment best practices.
+- Participated in early adoption of containerization technologies to streamline development workflows.
+- Contributed to the implementation of basic monitoring tools to track server health and application availability.
+
+EDUCATION
+B.E. in Electronics, Delhi University, 2014

@@ -1,0 +1,23 @@
+Dev Naidu
+dev.naidu@example.com | +1 (415) 555-0155 | Hyderabad, India
+JUNIOR FRONTEND DEVELOPER
+
+SUMMARY
+Enthusiastic Junior Frontend Developer with 1 year of experience focused on building user-friendly and accessible web applications. Proven ability to implement features, conduct usability testing, and contribute to frontend development using modern JavaScript frameworks and testing tools. Eager to leverage technical skills and a passion for quality in a challenging new role.
+
+SKILLS
+accessibility, HTML, TypeScript, JavaScript, Jest, Webpack, usability testing
+
+EXPERIENCE
+Junior Frontend Developer
+Copperleaf Consulting | Jan 2024 - Present
+- Developed and maintained responsive frontend components using HTML, TypeScript, and JavaScript, ensuring cross-browser compatibility.
+- Implemented accessibility best practices (WCAG 2.1 AA) into new features, improving usability for a wider audience.
+- Wrote unit and integration tests using Jest to ensure code quality and prevent regressions, achieving 90% test coverage for critical modules.
+- Collaborated with designers and product managers to conduct usability testing sessions, gathering feedback to iterate on user interfaces.
+- Configured and optimized Webpack build processes to improve frontend performance and reduce load times.
+- Contributed to the development of a new customer portal, focusing on intuitive navigation and a seamless user experience.
+
+EDUCATION
+B.Tech in Information Technology
+University of Mumbai | 2025

@@ -8,3 +8,11 @@ __pycache__/
 .ruff_cache/
 dist/
 node_modules/
+notebooks/sample_pdfs/
+data/resume_pdfs/
+
+.cache/
+data/outbox/
+data/kaggle/
+data/hf/
+data/eval/

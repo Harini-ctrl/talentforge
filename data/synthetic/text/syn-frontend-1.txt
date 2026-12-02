@@ -1,0 +1,21 @@
+Neha Chatterjee
+neha.chatterjee@example.com | +1 (415) 555-0105 | Kochi, India
+JUNIOR FRONTEND DEVELOPER
+
+SUMMARY
+Highly motivated Junior Frontend Developer with 2 years of experience in building and optimizing user-friendly web applications. Proven ability to translate design mockups into responsive, accessible, and performant interfaces using modern JavaScript frameworks and libraries. Eager to contribute to innovative projects and further develop expertise in frontend development and testing methodologies.
+
+SKILLS
+accessibility, Redux, JavaScript, Next.js, CSS, React, Adobe XD
+
+EXPERIENCE
+Tamarind Health | Mar 2023 - Present
+Junior Frontend Developer
+- Developed and maintained responsive user interfaces for healthcare applications using React, Redux, and Next.js, ensuring cross-browser compatibility and adherence to design specifications from Adobe XD mockups.
+- Implemented accessibility best practices (WCAG 2.1 AA) into frontend components, conducting manual checks and utilizing tools to identify and resolve issues, improving user experience for individuals with disabilities.
+- Collaborated with backend developers and UI/UX designers to integrate new features and iterate on existing functionalities, translating complex requirements into clean, maintainable JavaScript code.
+- Optimized application performance by refactoring JavaScript code, improving CSS rendering, and implementing efficient state management with Redux, resulting in faster load times and a smoother user experience.
+- Participated in code reviews, providing constructive feedback to peers and incorporating suggestions to enhance code quality and team development standards.
+
+EDUCATION
+B.Tech in Information Technology, Anna University, 2023

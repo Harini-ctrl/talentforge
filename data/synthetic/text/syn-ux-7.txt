@@ -1,0 +1,29 @@
+Meera Joshi
+meera.joshi@example.com | +1 (415) 555-0196 | Ahmedabad, India
+UX DESIGNER
+
+SUMMARY
+Highly motivated and user-centric UX Designer with 4 years of experience crafting intuitive and engaging digital products. Proven ability to translate complex user needs into elegant design solutions through rigorous user research, usability testing, and iterative prototyping. Passionate about creating seamless user experiences that drive product success and user satisfaction. Seeking to leverage design expertise in a challenging new role.
+
+SKILLS
+interaction design, usability testing, user research, prototyping, wireframing, HTML
+
+EXPERIENCE
+UX Designer
+Zephyr Mobility | Jun 2021 - Present
+- Conducted in-depth user research and usability testing for a new ride-sharing application, identifying key pain points and areas for improvement in the booking and payment flows.
+- Developed high-fidelity interactive prototypes using Figma to simulate user journeys and gather early feedback, leading to a 15% reduction in user errors during beta testing.
+- Created detailed wireframes and user flows for the mobile app's onboarding process, significantly improving user retention rates by 20% within the first month of launch.
+- Collaborated closely with product managers and front-end developers to ensure design feasibility and accurate implementation of HTML-based UI components.
+- Led design iterations based on A/B testing results and user feedback, resulting in a 25% increase in task completion rates for core application features.
+
+UX Intern
+Indigo Logistics | Sep 2020 - May 2021
+- Assisted senior UX designers in conducting user interviews and analyzing survey data to understand the needs of logistics professionals.
+- Contributed to the wireframing and prototyping of a new dashboard interface for fleet management, focusing on data visualization and ease of navigation.
+- Participated in heuristic evaluations of existing software, providing recommendations for improving usability and accessibility.
+- Gained practical experience in translating user research findings into actionable design recommendations and basic HTML structure.
+
+EDUCATION
+B.Des in Interaction Design
+Delhi University | 2021

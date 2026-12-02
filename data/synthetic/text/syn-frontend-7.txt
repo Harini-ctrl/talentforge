@@ -1,0 +1,29 @@
+Neha Menon
+neha.menon@example.com | +1 (415) 555-0156 | Bengaluru, India
+FRONTEND DEVELOPER
+
+SUMMARY
+Frontend Developer with 3 years of experience building responsive and user-friendly web applications. Proven ability to translate complex user needs into intuitive interfaces, leveraging a strong understanding of modern JavaScript frameworks and state management. Experienced in optimizing frontend build processes and ensuring application quality through comprehensive testing. Passionate about user research and delivering exceptional user experiences.
+
+SKILLS
+Webpack, CSS, React, Redux, Jest, user research
+
+EXPERIENCE
+Frontend Developer
+Tamarind Health | May 2022 - Present
+- Developed and maintained the user interface for a patient portal application using React and Redux, improving user engagement by 15%.
+- Implemented robust testing strategies with Jest, achieving 90% code coverage for critical frontend components and reducing production bugs by 20%.
+- Collaborated with UX researchers to conduct user interviews and usability testing, translating feedback into actionable design improvements for new features.
+- Optimized frontend build times by configuring Webpack, resulting in a 30% reduction in initial page load speed.
+- Styled complex UI elements and ensured cross-browser compatibility using advanced CSS techniques.
+
+Frontend Developer Intern
+Vantage Cloudworks | June 2021 - August 2021
+- Assisted in the development of internal tools using React, contributing to the creation of reusable UI components.
+- Participated in code reviews and learned best practices for frontend development and state management with Redux.
+- Gained exposure to frontend build tools and debugging techniques.
+- Supported the team in writing unit tests using Jest for new feature development.
+
+EDUCATION
+B.Tech in Information Technology
+Jadavpur University | 2022

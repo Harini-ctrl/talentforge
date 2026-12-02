@@ -1,0 +1,30 @@
+Rahul Naidu
+rahul.naidu@example.com | +1 (415) 555-0152 | Gurugram, India
+BACKEND SOFTWARE ENGINEER
+
+SUMMARY
+Highly motivated Backend Software Engineer with 5 years of experience in designing, developing, and deploying robust and scalable microservices. Proven ability to leverage Python, Java, and related frameworks like Django and FastAPI to build high-performance applications. Experienced in integrating messaging queues and caching systems such as Kafka and Redis to ensure efficient data flow and low latency. Adept at utilizing CI/CD pipelines with GitHub Actions for streamlined development and deployment processes. Seeking to contribute technical expertise to a challenging backend engineering role.
+
+SKILLS
+Java, Django, microservices, FastAPI, Kafka, Redis, Python, GitHub Actions
+
+EXPERIENCE
+Senior Backend Engineer
+Harbor Insurance | Jan 2022 - Present
+- Designed and implemented new microservices using Python and FastAPI, improving system modularity and developer efficiency.
+- Developed and maintained Kafka producers and consumers for real-time data ingestion and processing, handling over 1 million messages daily.
+- Integrated Redis caching solutions into critical services, reducing API response times by 40% and significantly decreasing database load.
+- Contributed to the development of a new claims processing system, ensuring high availability and fault tolerance.
+- Utilized GitHub Actions for automated testing, building, and deployment of microservices, reducing manual deployment time by 75%.
+
+Backend Software Engineer
+Granite Infra | Jul 2020 - Dec 2021
+- Developed backend services using Django and Python for core infrastructure features, focusing on data management and API development.
+- Implemented RESTful APIs to support frontend applications and external integrations.
+- Collaborated with QA teams to identify and resolve bugs, ensuring product stability.
+- Participated in code reviews and contributed to establishing coding standards within the team.
+- Gained initial experience with microservices architecture and asynchronous communication patterns.
+
+EDUCATION
+B.Tech in Computer Science
+Delhi University | 2021

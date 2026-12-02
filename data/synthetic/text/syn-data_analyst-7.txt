@@ -1,0 +1,30 @@
+Leela Naidu
+leela.naidu@example.com | +1 (415) 555-0166 | Chennai, India
+DATA ANALYST
+
+SUMMARY
+Detail-oriented Data Analyst with 4 years of experience in extracting, analyzing, and visualizing data to drive business decisions. Proven ability to translate complex datasets into actionable insights through proficiency in reporting, statistical analysis, and data visualization tools. Seeking to leverage strong analytical skills and technical expertise in a challenging data-focused role.
+
+SKILLS
+Excel, reporting, Python, Power BI, SQL, Tableau, statistics
+
+EXPERIENCE
+Data Analyst
+Kestrel Analytics | Jan 2022 - Present
+- Developed automated reporting dashboards using Power BI and Tableau to track key performance indicators, reducing manual reporting time by 20% and improving data accessibility for stakeholders.
+- Utilized Python and SQL to extract, clean, and transform large datasets from multiple sources, ensuring data integrity for subsequent analysis.
+- Performed statistical analysis on customer behavior data to identify trends and provide recommendations that contributed to a 15% increase in customer retention.
+- Created ad-hoc reports and visualizations in Excel and Power BI to answer specific business questions, supporting strategic planning and product development.
+- Collaborated with cross-functional teams to define data requirements and deliver insights that informed marketing campaign optimization.
+
+Junior Data Analyst
+Copperleaf Consulting | Jul 2020 - Dec 2021
+- Assisted senior analysts in data collection, cleaning, and preparation using Excel and SQL for various client projects.
+- Generated regular performance reports and dashboards using Tableau, providing clear visualizations of project progress and outcomes.
+- Conducted preliminary statistical analysis on survey data to support client research initiatives.
+- Supported the development of data-driven presentations and communicated findings to project managers.
+- Gained foundational experience in data interpretation and the importance of accurate data for business insights.
+
+EDUCATION
+B.Com with Data Analytics certificate
+Amity University | 2022

@@ -1,0 +1,34 @@
+Simran Ghosh
+simran.ghosh@example.com | +1 (415) 555-0163 | Pune, India
+SENIOR DATA SCIENTIST
+
+SUMMARY
+Highly accomplished Senior Data Scientist with 9 years of experience driving data-informed product development and strategic decision-making. Proven ability to leverage advanced statistical modeling, machine learning techniques, and natural language processing to extract actionable insights and optimize business outcomes. Expertise in experimental design, feature development, and implementing scalable data solutions.
+
+SKILLS
+A/B testing, feature engineering, pandas, deep learning, NLP, Python
+
+EXPERIENCE
+Saffron Retail
+Senior Data Scientist | Aug 2020 - Present
+- Led the design and analysis of A/B tests for new website features, resulting in a 15% increase in conversion rates and a 10% uplift in average order value.
+- Developed and deployed advanced NLP models to analyze customer reviews, identifying key areas for product improvement and increasing customer satisfaction scores by 8%.
+- Engineered new features using pandas and Python for recommendation engines, improving click-through rates by 20% and driving significant revenue growth.
+- Collaborated with engineering teams to implement deep learning models for personalized marketing campaigns, achieving a 25% higher engagement rate compared to previous methods.
+- Mentored junior data scientists on best practices for experimental design and model deployment.
+
+Kestrel Analytics
+Data Scientist | Sep 2017 - Jul 2020
+- Conducted in-depth customer segmentation using clustering algorithms and feature engineering techniques, enabling targeted marketing strategies that increased campaign ROI by 12%.
+- Built and optimized predictive models for customer churn using Python and pandas, reducing churn by 5% within the first year of implementation.
+- Performed extensive data cleaning and preprocessing on large datasets, ensuring data integrity for subsequent analysis and model training.
+- Contributed to the development of a real-time anomaly detection system, reducing fraudulent transactions by 7%.
+
+Monsoon Media
+Junior Data Analyst | Jun 2016 - Aug 2017
+- Assisted in the design and execution of A/B tests for content optimization, leading to a 10% improvement in user engagement metrics.
+- Developed data visualization dashboards using Python libraries to communicate key performance indicators to stakeholders.
+- Performed exploratory data analysis to identify trends and patterns in user behavior.
+
+EDUCATION
+M.Sc in Statistics, Osmania University, 2016

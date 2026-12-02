@@ -1,0 +1,36 @@
+Meera Mehta
+meera.mehta@example.com | +1 (415) 555-0123 | Kochi, India
+SENIOR DEVOPS ENGINEER
+
+SUMMARY
+Results-oriented Senior DevOps Engineer with 7 years of experience designing, implementing, and managing robust CI/CD pipelines and cloud infrastructure. Proven ability to enhance system reliability, automate deployments, and optimize performance using cutting-edge technologies. Expertise in cloud platforms, infrastructure as code, monitoring, and containerization, focused on delivering scalable and resilient solutions.
+
+SKILLS
+Terraform, Prometheus, GitHub Actions, AWS, CI/CD, Linux, Java
+
+EXPERIENCE
+Senior DevOps Engineer
+Granite Infra | Jan 2021 - Present
+- Developed and maintained CI/CD pipelines using GitHub Actions for automated build, test, and deployment of Java applications to AWS environments, reducing deployment time by 40%.
+- Implemented and managed infrastructure as code using Terraform for provisioning and configuring AWS resources, ensuring consistent and reproducible environments.
+- Set up and configured Prometheus for comprehensive system monitoring and alerting across distributed Linux systems, improving issue detection time by 50%.
+- Collaborated with development teams to integrate best practices for CI/CD and infrastructure management, fostering a culture of shared responsibility.
+- Troubleshot and resolved complex production issues, ensuring high availability and performance of critical applications.
+
+DevOps Engineer
+Tamarind Health | Mar 2019 - Dec 2020
+- Designed and implemented CI/CD pipelines to automate the software development lifecycle, increasing deployment frequency by 30%.
+- Managed and optimized AWS cloud infrastructure, focusing on cost efficiency and scalability.
+- Deployed and managed containerized applications using Docker and Kubernetes.
+- Implemented monitoring solutions using Prometheus and Grafana to track system health and performance.
+- Wrote and maintained shell scripts for various automation tasks on Linux servers.
+
+Junior DevOps Engineer
+Kestrel Analytics | Jul 2018 - Feb 2019
+- Assisted in the setup and maintenance of CI/CD tools and processes.
+- Supported the administration of Linux servers and AWS cloud environments.
+- Gained hands-on experience with infrastructure automation tools.
+- Participated in troubleshooting and incident response activities.
+
+EDUCATION
+B.E. in Electronics, Savitribai Phule Pune University, 2018

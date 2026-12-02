@@ -1,0 +1,37 @@
+Harsh Gupta
+harsh.gupta@example.com | +1 (415) 555-0108 | Hyderabad, India
+SENIOR FRONTEND DEVELOPER
+
+SUMMARY
+Highly skilled and results-oriented Senior Frontend Developer with 8 years of experience building and optimizing user-centric web applications. Proven ability to lead frontend development initiatives, mentor junior engineers, and deliver high-quality, scalable solutions. Expertise in modern JavaScript frameworks, state management, and ensuring exceptional user experience through rigorous testing. Passionate about clean code, performance optimization, and staying abreast of emerging frontend technologies.
+
+SKILLS
+JavaScript, React, HTML, Redux, TypeScript, CSS, usability testing
+
+EXPERIENCE
+Senior Frontend Developer
+Orchid Fintech | Nov 2021 - Present
+- Led the development of a new customer onboarding portal using React and TypeScript, improving user registration completion rates by 15%.
+- Implemented a complex state management solution with Redux, enhancing application performance and reducing load times by 20% for key features.
+- Collaborated with UX/UI designers to translate intricate wireframes and mockups into responsive, pixel-perfect interfaces using HTML, CSS, and JavaScript.
+- Conducted extensive usability testing sessions with stakeholders and end-users, identifying critical pain points and driving iterative improvements that led to a 25% reduction in support tickets.
+- Mentored a team of 3 junior frontend developers, providing technical guidance and code reviews to ensure adherence to best practices and coding standards.
+
+Frontend Developer
+Vantage Cloudworks | Jun 2018 - Oct 2021
+- Developed and maintained multiple client-facing dashboards and applications using React, JavaScript, and Redux.
+- Contributed to the architectural design of new frontend features, focusing on scalability and maintainability.
+- Optimized application performance by refactoring legacy JavaScript code and implementing efficient CSS practices, resulting in a 30% improvement in page load speed.
+- Performed cross-browser compatibility testing and ensured a consistent user experience across different devices and screen resolutions.
+- Integrated third-party APIs and services to extend application functionality, seamlessly connecting frontend components with backend systems.
+
+Junior Frontend Developer
+Lotus Learning | Jul 2016 - May 2018
+- Assisted in the development of educational web applications using HTML, CSS, and JavaScript.
+- Implemented frontend components based on design specifications, ensuring responsiveness and visual accuracy.
+- Participated in code reviews and learned best practices for frontend development.
+- Conducted basic usability testing and reported bugs to the development team.
+
+EDUCATION
+B.Tech in Information Technology
+Anna University | 2018

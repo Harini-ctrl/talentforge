@@ -1,43 +1,69 @@
-"""Mask personal data before text reaches Qdrant, Jev, an LLM, logs or traces."""
+"""Mask personal data before text is embedded, stored in Qdrant or sent to an outside model."""
+
+from __future__ import annotations
+
 import re
 
-EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
-URL_RE = re.compile(r"(?:https?://|www\.)[^\s<>()]+|(?:linkedin|github)\.com/[^\s<>()]+", re.I)
-# Candidate phone numbers; the digit count is checked so date ranges like 2019-2023 survive.
-PHONE_RE = re.compile(r"(?<![\w])\+?\d[\d\s().-]{7,}\d(?![\w])")
+from talentforge.ingestion.sections import section_of
+from talentforge.security import AADHAAR, DOB, PAN
 
-EMAIL_TOKEN = "[EMAIL]"
-PHONE_TOKEN = "[PHONE]"
-URL_TOKEN = "[URL]"
-NAME_TOKEN = "[NAME]"
+_CONTACTS: list[tuple[str, re.Pattern[str]]] = [
+    ("EMAIL", re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")),
+    ("URL", re.compile(r"(?:https?://|www\.)\S+|(?:linkedin|github)\.com/\S+", re.IGNORECASE)),
+    ("DOB", DOB),
+    ("PAN", PAN),
+    ("AADHAAR", AADHAAR),  # before PHONE: 12 digits in groups of 4 also look like a phone number
+    ("PHONE", re.compile(
+        r"(?<!\w)(?:\+?\d{1,3}[\s.-]?)?(?:\(\d{3}\)|\d{3}\)|\d{3})[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)"
+    )),
+]
+_NAME_LINE = re.compile(r"^(?:[A-Z]{1,3}\.?\s+)?[A-Z][a-z]+(?:[ '-][A-Z][a-z]+){0,3}$")
+_JOB_WORDS = frozenset(
+    """manager engineer accountant assistant specialist analyst director chef teacher designer nurse
+    technician representative associate consultant officer coordinator administrator developer
+    advocate supervisor clerk intern sales senior junior lead executive president advisor recruiter
+    generalist scientist architect devops""".split()
+)
+NAME_SCAN_LINES = 6  # a name is only looked for in the first lines, above the first heading
 
 
-def _mask_phone(match: re.Match[str]) -> str:
-    digits = sum(c.isdigit() for c in match.group())
-    return PHONE_TOKEN if 10 <= digits <= 15 else match.group()
+def mask_contacts(text: str) -> str:
+    """Emails, URLs, dates of birth, PAN, Aadhaar and phone numbers become [EMAIL], [URL], [DOB],
+    [PAN], [AADHAAR] and [PHONE]."""
+    for tag, pattern in _CONTACTS:
+        text = pattern.sub(f"[{tag}]", text)
+    return text
 
 
-def mask_pii(text: str, *, names: list[str] | None = None) -> str:
-    """Replace emails, URLs, phone numbers and the given names with placeholder tokens.
+def is_name_line(line: str) -> bool:
+    """1-4 capitalised words (initials allowed), not all capitals, not a heading or a job title."""
+    s = line.strip()
+    if not _NAME_LINE.match(s) or s.isupper() or section_of(s) is not None:
+        return False
+    return not any(word.lower() in _JOB_WORDS for word in re.split(r"[ '-]", s))
 
-    Emails and URLs go first so their digits and dots are not misread as phone numbers.
-    Each whole name and each name part of 3+ letters is masked, case-insensitively.
+
+def mask_names(text: str) -> tuple[str, list[str]]:
+    """Name lines above the first heading become [NAME], and the same names are masked everywhere.
+
+    Returns the masked text and the names found. Use the names for counting only; never store them.
     """
-    masked = EMAIL_RE.sub(EMAIL_TOKEN, text)
-    masked = URL_RE.sub(URL_TOKEN, masked)
-    masked = PHONE_RE.sub(_mask_phone, masked)
-    for name in _name_patterns(names or []):
-        masked = name.sub(NAME_TOKEN, masked)
-    return masked
+    lines = text.splitlines()
+    names: list[str] = []
+    for i, line in enumerate(lines[:NAME_SCAN_LINES]):
+        if section_of(line) is not None:
+            break
+        if is_name_line(line):
+            names.append(line.strip())
+            lines[i] = "[NAME]"
+    masked = "\n".join(lines)
+    tokens = sorted({t for name in names for t in re.split(r"[ '-]", name) if len(t) > 2})
+    for token in tokens:
+        masked = re.sub(rf"\b{re.escape(token)}\b", "[NAME]", masked)
+    return masked, names
 
 
-def _name_patterns(names: list[str]) -> list[re.Pattern[str]]:
-    terms: set[str] = set()
-    for name in names:
-        full = " ".join(name.split())
-        if full:
-            terms.add(full)
-        terms.update(part for part in full.split() if len(part) >= 3)
-    # Longest first so "Harini Peesapati" is replaced before "Harini".
-    ordered = sorted(terms, key=len, reverse=True)
-    return [re.compile(rf"(?<!\w){re.escape(t)}(?!\w)", re.I) for t in ordered]
+def mask_pii(text: str) -> tuple[str, int]:
+    """Contacts, then names. Returns the masked text and how many name lines were masked."""
+    masked, names = mask_names(mask_contacts(text))
+    return masked, len(names)

@@ -1,0 +1,38 @@
+Farhan Naidu
+farhan.naidu@example.com | +1 (415) 555-0158 | Gurugram, India
+SENIOR FRONTEND DEVELOPER
+
+SUMMARY
+Highly accomplished Senior Frontend Developer with a decade of experience architecting and implementing robust, user-centric web applications. Proven ability to lead cross-functional teams, drive technical innovation, and deliver high-quality code across diverse technology stacks. Expertise in modern JavaScript frameworks, build tools, and design system implementation, with a strong focus on performance, scalability, and maintainability. Passionate about leveraging cutting-edge frontend technologies to solve complex business challenges and enhance user experiences.
+
+SKILLS
+JavaScript, TypeScript, HTML, Next.js, Jest, Webpack, design systems
+
+EXPERIENCE
+Senior Frontend Developer
+Peacock Payments | Jan 2021 - Present
+- Led the development of a new payment gateway interface using Next.js and TypeScript, improving transaction processing speed by 25% and enhancing user trust.
+- Designed and implemented a comprehensive design system, ensuring brand consistency and accelerating development cycles across multiple product teams.
+- Integrated Jest for unit and integration testing, increasing code coverage by 40% and reducing critical bugs in production by 15%.
+- Optimized Webpack configurations to reduce build times by 30% and improve frontend application performance.
+- Mentored junior developers on best practices in modern frontend development, including state management and component-based architecture.
+
+Frontend Developer
+Monsoon Media | Jun 2018 - Dec 2020
+- Developed and maintained several key features for a high-traffic e-commerce platform using JavaScript and modern HTML/CSS.
+- Collaborated with UX designers to translate wireframes and mockups into responsive and interactive user interfaces.
+- Implemented automated testing strategies using Jest, contributing to a more stable and reliable codebase.
+- Contributed to the refactoring of legacy code, improving application maintainability and performance.
+- Played a key role in migrating parts of the application to a new framework, ensuring a smooth transition with minimal disruption.
+
+Junior Frontend Developer
+Bluepeak Software | Aug 2016 - May 2018
+- Assisted in the development of internal tools and client-facing dashboards using JavaScript and HTML.
+- Wrote and maintained frontend code, ensuring adherence to coding standards and best practices.
+- Participated in code reviews and contributed to team discussions on technical solutions.
+- Gained foundational experience with build tools like Webpack and testing frameworks.
+- Supported the implementation of UI components based on design specifications.
+
+EDUCATION
+B.Tech in Information Technology
+Osmania University | 2016

@@ -1,0 +1,30 @@
+Kavya Verma
+kavya.verma@example.com | +1 (415) 555-0147 | Kochi, India
+UX DESIGNER
+
+SUMMARY
+A results-oriented UX Designer with 5 years of experience crafting intuitive and engaging digital experiences. Proven ability to translate complex user needs into elegant design solutions through a strong understanding of user-centered design principles, usability testing, and iterative prototyping. Passionate about leveraging design systems to ensure consistency and efficiency across products. Seeking to apply design expertise to challenging projects.
+
+SKILLS
+design systems, usability testing, prototyping, wireframing, Figma, TypeScript
+
+EXPERIENCE
+Senior UX Designer
+Peacock Payments | Jan 2022 - Present
+- Led the design of a new mobile payment flow, resulting in a 20% increase in transaction completion rates by simplifying the user journey and incorporating feedback from extensive usability testing.
+- Developed and maintained a comprehensive design system in Figma, standardizing UI components and patterns across multiple product lines, which reduced design and development time by an estimated 15%.
+- Created detailed wireframes and interactive prototypes for new feature development, collaborating closely with product managers and engineers to ensure alignment with user requirements and technical feasibility.
+- Conducted heuristic evaluations and user interviews to identify pain points and inform design iterations, leading to a 10% improvement in user satisfaction scores for key features.
+- Explored the use of TypeScript in front-end development to improve code quality and maintainability for design system components, facilitating smoother handoffs to engineering.
+
+UX Designer
+Tamarind Health | Aug 2019 - Dec 2021
+- Designed user interfaces for a patient portal application, focusing on clarity and ease of navigation for diverse user demographics.
+- Performed usability testing on early-stage prototypes, gathering valuable insights that guided the refinement of information architecture and user flows.
+- Developed high-fidelity prototypes in Figma to communicate design concepts and interaction details to stakeholders and the development team.
+- Created wireframes and user journey maps to visualize user interactions and identify potential usability issues before development.
+- Contributed to the initial stages of establishing design guidelines and component libraries to promote consistency in the product.
+
+EDUCATION
+B.Des in Interaction Design
+Delhi University, 2021
