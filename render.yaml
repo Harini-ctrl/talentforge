@@ -4,7 +4,7 @@ services:
   - type: web
     name: talentforge
     runtime: docker
-    plan: starter            # bge-small and LangGraph need more memory than the free plan's 512 MB
+    plan: free               # 512 MB, sleeps after 15 min idle; use starter if it runs out of memory
     healthCheckPath: /api/health
     autoDeploy: true
     envVars:
