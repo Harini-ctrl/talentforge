@@ -37,6 +37,9 @@ tools that "score" candidates rarely show *why*. TalentForge addresses each of t
 
 ## Demo accounts
 
+**Hosted app: https://talentforge-o1ca.onrender.com** (free plan: the first visit after a quiet spell
+takes about a minute while it wakes up).
+
 Sign in to the hosted app with one of these demo accounts. They exist for judging only and use a
 separate, low-credit model account; the passwords are changed after the hackathon.
 
