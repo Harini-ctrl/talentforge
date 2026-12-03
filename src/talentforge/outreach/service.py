@@ -30,7 +30,7 @@ from talentforge.db import (
 )
 from talentforge.db.checkpoints import checkpointer
 from talentforge.errors import CREDITS_MESSAGE, is_credits_error
-from talentforge.observability import get_tracing, merge, traced
+from talentforge.observability import merge, observe
 from talentforge.outreach import gateway
 from talentforge.outreach.graph import OutreachDeps, Person, build_outreach
 
@@ -115,6 +115,41 @@ def _record_usage(run_id: str, board: list[dict[str, Any]], prices: dict[str, tu
             cost_usd=Decimal(str(round(jev["cost"], 6)))))
 
 
+def _trace_input(graph_input: Any) -> dict[str, Any]:
+    """What this run was asked to do, for the trace (not the raw LangGraph input)."""
+    if graph_input is None:
+        return {"action": "resume from the last checkpoint"}
+    if isinstance(graph_input, Command):
+        d = graph_input.resume if isinstance(graph_input.resume, dict) else {}
+        return {"action": "recruiter decision",
+                "send": [{"candidate": x.get("candidate_id"), "time": x.get("slot") or "as drafted",
+                          "edited": bool(x.get("message") or x.get("subject"))}
+                         for x in d.get("send", [])],
+                "note": d.get("note", "")}
+    return {"action": "write invites", "role": graph_input.get("role"),
+            "candidates": graph_input.get("candidate_ids", []),
+            "interview_minutes": graph_input.get("minutes")}
+
+
+def _trace_output(state: Any) -> dict[str, Any]:
+    """The drafts or the send results, for the trace (not the whole graph state)."""
+    values = state.values
+    if APPROVAL_NODE in state.next:
+        return {"status": "paused: waiting for the recruiter's approval",
+                "drafts": [{"candidate": b.get("candidate_id"), "time": b.get("slot"),
+                            "subject": b.get("subject"), "written_by": b.get("source"),
+                            "flags": b.get("flags", [])} for b in values.get("board") or []]}
+    if not state.next and values.get("results") is not None:
+        d = values.get("decision") or {}
+        return {"status": "finished",
+                "sent": [{"candidate": r.get("candidate_id"), "result": r.get("status"),
+                          "reason": r.get("reason", "")} for r in values["results"]],
+                "blocked": [{"candidate": b.get("candidate_id"), "reasons": b.get("reasons")}
+                            for b in d.get("blocked", [])],
+                "left_out": d.get("skipped", [])}
+    return {"status": "stopped before the approval step", "next": list(state.next)}
+
+
 def _drive(deps: OutreachDeps, run_id: str, graph_input: Any, jev_model: str) -> None:
     """Run the graph until it pauses or ends, then copy the result onto the run row."""
     with get_sessionmaker()() as session:
@@ -128,14 +163,17 @@ def _drive(deps: OutreachDeps, run_id: str, graph_input: Any, jev_model: str) ->
         names = {c: p.name for c, p in people.items()}
         with checkpointer() as saver:
             graph = build_outreach(deps, saver, people)
-            run_config = merge(config, traced("outreach", session_id=job_id, tags=["outreach"]))
-            progress.emit(job_id, "outreach", "start", "Outreach graph started" if graph_input
-                          is not None else "Resuming the outreach graph from its last checkpoint")
-            for update in graph.stream(graph_input, run_config, stream_mode="updates"):
-                for node, text, kind in progress.describe_update("outreach", update, names):
-                    progress.emit(job_id, "outreach", node, text, kind)
-            state = graph.get_state(config)
-        get_tracing().flush()
+            with observe("Outreach", input=_trace_input(graph_input), session_id=job_id,
+                         tags=["outreach"], kind="agent") as obs:
+                run_config = merge(config, {**obs.config, "run_name": "outreach graph"})
+                progress.emit(job_id, "outreach", "start", "Outreach graph started"
+                              if graph_input is not None
+                              else "Resuming the outreach graph from its last checkpoint")
+                for update in graph.stream(graph_input, run_config, stream_mode="updates"):
+                    for node, text, kind in progress.describe_update("outreach", update, names):
+                        progress.emit(job_id, "outreach", node, text, kind)
+                state = graph.get_state(config)
+                obs.output = _trace_output(state)
     except Exception as exc:
         logger.exception("outreach run %s failed", run_id)
         progress.emit(job_id, "outreach", "error", "Outreach stopped: "

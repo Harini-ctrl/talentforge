@@ -31,6 +31,7 @@ from typing import Any, Literal
 from langchain_core.callbacks import BaseCallbackHandler
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_core.outputs import LLMResult
+from langchain_core.runnables import RunnableConfig
 from langchain_core.tools import BaseTool, StructuredTool
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_mcp_adapters.tools import load_mcp_tools
@@ -41,7 +42,7 @@ from pydantic import BaseModel, Field
 
 from talentforge.config import REPO_ROOT, Settings, get_settings
 from talentforge.errors import is_credits_error
-from talentforge.observability import get_tracing, merge, traced
+from talentforge.observability import merge, observe
 
 logger = logging.getLogger(__name__)
 
@@ -298,6 +299,29 @@ class Interviewer:
     async def _attempt(self, model: str, run_id: str, candidate_id: str, role: str,
                        row: dict[str, Any],
                        on_event: Callable[[str, str], None] | None = None) -> InterviewResult:
+        """One model's attempt, traced as one readable span: the plan and the tool calls."""
+        trace_input = {"candidate": candidate_id, "screening_run": run_id, "role": role,
+                       "model": model}
+        with observe("Interview agent", input=trace_input, session_id=run_id,
+                     tags=["interview", model], kind="agent") as obs:
+            result = await self._attempt_untraced(model, run_id, candidate_id, role, row,
+                                                  on_event, obs.config)
+            plan = result.checked.plan
+            obs.output = {
+                "summary": plan.summary,
+                "questions": [f"[{q.kind}] {q.requirement}: {q.question}" for q in plan.questions],
+                "mcp_tool_calls": [f"{c['tool']}({c['topic']})" if c.get("topic") else c["tool"]
+                                   for c in result.tool_calls],
+                "refused_tool_calls": result.blocked,
+                "output_checks": result.checked.problems,
+                "cost_usd": round(result.cost_usd, 5),
+            }
+            return result
+
+    async def _attempt_untraced(self, model: str, run_id: str, candidate_id: str, role: str,
+                                row: dict[str, Any],
+                                on_event: Callable[[str, str], None] | None,
+                                trace_config: RunnableConfig) -> InterviewResult:
         guard, budget = ToolGuard(run_id, candidate_id, on_event=on_event), RunBudget()
         guard._tell("agent", f"Interview agent started ({model}); connecting to the MCP server")
         start = time.perf_counter()
@@ -311,10 +335,9 @@ class Interviewer:
             out = await asyncio.wait_for(
                 agent.ainvoke({"messages": [("user", user)]}, config=merge(
                     {"recursion_limit": MAX_STEPS, "callbacks": [budget]},
-                    traced("interview", session_id=run_id, tags=["interview", model]))),
+                    {**trace_config, "run_name": "ReAct agent with MCP tools"})),
                 timeout=RUN_TIMEOUT_S,
             )
-        get_tracing().flush()
         plan = out.get("structured_response")
         if not isinstance(plan, InterviewPlan):
             raise ValueError("the agent returned no plan")

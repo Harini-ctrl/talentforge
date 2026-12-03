@@ -22,7 +22,7 @@ from talentforge.db.checkpoints import checkpointer
 from talentforge.db.models import Candidate, Job, JobCandidate, LlmUsage, ScreeningRun
 from talentforge.db.session import get_sessionmaker
 from talentforge.errors import CREDITS_MESSAGE, is_credits_error
-from talentforge.observability import get_tracing, merge, traced
+from talentforge.observability import merge, observe
 from talentforge.screening.graph import ScreeningDeps, build_graph
 
 logger = logging.getLogger(__name__)
@@ -69,6 +69,39 @@ def _record_usage(run_id: str, model: str, board: list[dict[str, Any]],
         ))
 
 
+def _trace_input(graph_input: Any) -> dict[str, Any]:
+    """What this run was asked to do, for the trace (not the raw LangGraph input)."""
+    if graph_input is None:
+        return {"action": "resume from the last checkpoint"}
+    if isinstance(graph_input, Command):
+        d = graph_input.resume if isinstance(graph_input.resume, dict) else {}
+        return {"action": "recruiter decision", "approved": d.get("approved", []),
+                "rejected": d.get("rejected", []), "note": d.get("note", "")}
+    card = graph_input.get("scorecard") or {}
+    return {"action": "screen candidates", "role": card.get("role_title"),
+            "candidates": graph_input.get("candidate_ids", []),
+            "requirements": [r.get("name") for r in card.get("requirements", [])]}
+
+
+def _trace_output(state: Any) -> dict[str, Any]:
+    """The ranked result or the decision, for the trace (not the whole graph state)."""
+    values = state.values
+    if APPROVAL_NODE in state.next:
+        return {"status": "paused: waiting for the recruiter's approval",
+                "ranking": [{"rank": b.get("rank"), "candidate": b.get("candidate_id"),
+                             "score": b.get("final"),
+                             "missing_must_haves": b.get("missing_must_haves", []),
+                             "needs_review": b.get("needs_review", []),
+                             "strengths": b.get("strengths", [])}
+                            for b in values.get("board") or []],
+                "validation_problems": values.get("problems") or []}
+    if not state.next and values.get("decision") is not None:
+        d = values["decision"]
+        return {"status": "finished: shortlist saved", "approved": d.get("approved", []),
+                "rejected": d.get("rejected", [])}
+    return {"status": "stopped before the approval step", "next": list(state.next)}
+
+
 def _drive(deps: ScreeningDeps, run_id: str, graph_input: Any) -> None:
     """Run the graph until it pauses or ends, then copy the result onto the run row."""
     with get_sessionmaker()() as session:
@@ -81,15 +114,18 @@ def _drive(deps: ScreeningDeps, run_id: str, graph_input: Any) -> None:
     try:
         with checkpointer() as saver:
             graph = build_graph(deps, saver)
-            run_config = merge(config, traced("screening", session_id=job_id, tags=["screening"]))
             names = candidate_names(job_id)
-            progress.emit(job_id, "screening", "start", "Screening graph started" if graph_input
-                          is not None else "Resuming the screening graph from its last checkpoint")
-            for update in graph.stream(graph_input, run_config, stream_mode="updates"):
-                for node, text, kind in progress.describe_update("screening", update, names):
-                    progress.emit(job_id, "screening", node, text, kind)
-            state = graph.get_state(config)
-        get_tracing().flush()
+            with observe("Screening", input=_trace_input(graph_input), session_id=job_id,
+                         tags=["screening"], kind="agent") as obs:
+                run_config = merge(config, {**obs.config, "run_name": "screening graph"})
+                progress.emit(job_id, "screening", "start", "Screening graph started"
+                              if graph_input is not None
+                              else "Resuming the screening graph from its last checkpoint")
+                for update in graph.stream(graph_input, run_config, stream_mode="updates"):
+                    for node, text, kind in progress.describe_update("screening", update, names):
+                        progress.emit(job_id, "screening", node, text, kind)
+                state = graph.get_state(config)
+                obs.output = _trace_output(state)
     except Exception as exc:
         logger.exception("screening run %s failed", run_id)
         progress.emit(job_id, "screening", "error", "Screening stopped: "

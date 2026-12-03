@@ -23,7 +23,6 @@ from langchain_openai import ChatOpenAI
 from pydantic import BaseModel, Field
 
 from talentforge.config import Settings
-from talentforge.observability import traced
 
 logger = logging.getLogger(__name__)
 
@@ -94,7 +93,8 @@ class Reviewer:
                     plan = llm.with_structured_output(ReviewPlan, method="json_schema").invoke(
                         [SystemMessage(SYSTEM_PROMPT),
                          HumanMessage(f"Role: {role}\n\nItems:\n{listing}")],
-                        config=traced("screening_reviewer", tags=["screening", "reviewer"]))
+                        # no own tracer: inherits the screening run's, so it nests in that trace
+                        config={"run_name": "Reviewer agent"})
                 for model, counts in cb.usage_metadata.items():
                     result.usage.append({"model": model,
                                          "input_tokens": int(counts.get("input_tokens", 0)),

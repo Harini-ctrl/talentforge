@@ -10,6 +10,8 @@ reached, the app runs normally and untraced.
 from __future__ import annotations
 
 import logging
+from collections.abc import Iterator
+from contextlib import ExitStack, contextmanager
 from functools import lru_cache
 from typing import Any
 
@@ -92,6 +94,73 @@ class Tracing:
                 self._client.shutdown()
             except Exception:
                 logger.warning("Langfuse shutdown failed", exc_info=True)
+
+
+class Observation:
+    """A handle on one traced operation. `config` goes to `invoke`, so every LangChain step nests
+    under this span; `output` is shown as the trace's output. Both are harmless when tracing is
+    off."""
+
+    def __init__(self, span: Any = None, config: RunnableConfig | None = None) -> None:
+        self._span = span
+        self.config: RunnableConfig = config or {}
+        self.output: Any = None
+
+    def _finish(self, error: BaseException | None) -> None:
+        if self._span is None:
+            return
+        try:
+            if error is None:
+                self._span.update(output=self.output)
+            else:
+                self._span.update(output=self.output, level="ERROR",
+                                  status_message=f"{type(error).__name__}: {str(error)[:300]}")
+        except Exception:
+            logger.warning("could not record the trace output", exc_info=True)
+
+
+@contextmanager
+def observe(name: str, *, input: Any, session_id: str | None = None,
+            tags: list[str] | None = None, kind: str = "chain") -> Iterator[Observation]:
+    """One readable trace per operation: a top-level span named `name` with a short `input` and
+    the `output` you set on the handle; the LangChain/LangGraph steps nest under it.
+
+        with observe("jd_analyst", input={"job_description": text}) as obs:
+            card = chain.invoke(messages, config=obs.config)
+            obs.output = {"role": card.role_title, ...}
+
+    Tracing fails open: if Langfuse is off or fails, the body still runs, untraced. Emails, phone
+    numbers and personal fields are masked by the client before anything is sent.
+    """
+    tracing = get_tracing()
+    stack = ExitStack()
+    handle = Observation()
+    client, public_key = tracing._client, tracing._public_key
+    if client is not None:
+        try:
+            from langfuse import propagate_attributes
+            from langfuse.langchain import CallbackHandler
+
+            stack.enter_context(propagate_attributes(
+                session_id=session_id, tags=["talentforge", *(tags or [])], trace_name=name))
+            span = stack.enter_context(client.start_as_current_observation(
+                name=name, as_type=kind, input=input))
+            handle = Observation(span, {"callbacks": [CallbackHandler(public_key=public_key)]})
+        except Exception:
+            logger.warning("could not start the trace %s; running untraced", name, exc_info=True)
+            stack.close()
+            stack = ExitStack()
+            handle = Observation()
+    try:
+        with stack:
+            try:
+                yield handle
+            except BaseException as exc:
+                handle._finish(exc)
+                raise
+            handle._finish(None)
+    finally:
+        tracing.flush()
 
 
 @lru_cache

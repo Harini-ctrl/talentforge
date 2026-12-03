@@ -35,6 +35,7 @@ ACTIVE = "active"
 
 _EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 _PHONE = re.compile(r"(?<!\w)(?!(?:19|20)\d\d(?:\s*[-\u2013 ]\s*(?:19|20)\d\d)+(?!\d))"  # years
+                    r"(?!(?:19|20)\d\d-\d\d-\d\d(?!\d))"  # ISO dates such as 2026-12-04
                     r"\+?\d[\d ()-]{7,}\d(?!\w)")
 # Indian identifiers and dates of birth (checked before phone numbers, which look alike).
 PAN = re.compile(r"\b[A-Z]{5}\d{4}[A-Z]\b")

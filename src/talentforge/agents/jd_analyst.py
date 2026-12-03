@@ -22,7 +22,7 @@ from pydantic import BaseModel, Field
 
 from talentforge.config import Settings, get_settings
 from talentforge.errors import is_credits_error
-from talentforge.observability import get_tracing, traced
+from talentforge.observability import observe
 from talentforge.retrieval.jev import Decision
 from talentforge.security import INJECTION
 
@@ -292,18 +292,34 @@ class JDAnalyst:
             SystemMessage(SYSTEM_PROMPT),
             HumanMessage(f"Job description:\n\n{cleaned}"),
         ]
-        with get_usage_metadata_callback() as callback:
-            card = self._runnable.invoke(messages, config=traced("jd_analyst", tags=["jd"]))
-        get_tracing().flush()
-        latency_ms = (time.perf_counter() - start) * 1000
-        usage = []
-        for model, counts in callback.usage_metadata.items():
-            price_in, price_out = _price(self._settings, model)
-            tokens_in, tokens_out = counts["input_tokens"], counts["output_tokens"]
-            cost = tokens_in * price_in / 1e6 + tokens_out * price_out / 1e6
-            usage.append(ModelUsage(model, tokens_in, tokens_out, cost))
-        analysis = Analysis(clean_scorecard(card), tuple(usage), latency_ms,
-                            tuple(warnings), check)
+        trace_input = {"job_description": description.strip()[:4000],
+                       "removed_as_instructions": removed}
+        with observe("JD Analyst", input=trace_input, tags=["jd"], kind="agent") as obs:
+            with get_usage_metadata_callback() as callback:
+                card = self._runnable.invoke(
+                    messages, config={**obs.config, "run_name": "scorecard model call"})
+            latency_ms = (time.perf_counter() - start) * 1000
+            usage = []
+            for model, counts in callback.usage_metadata.items():
+                price_in, price_out = _price(self._settings, model)
+                tokens_in, tokens_out = counts["input_tokens"], counts["output_tokens"]
+                cost = tokens_in * price_in / 1e6 + tokens_out * price_out / 1e6
+                usage.append(ModelUsage(model, tokens_in, tokens_out, cost))
+            analysis = Analysis(clean_scorecard(card), tuple(usage), latency_ms,
+                                tuple(warnings), check)
+            sc = analysis.scorecard
+            obs.output = {
+                "role": sc.role_title,
+                "seniority": sc.seniority,
+                "years": f"{sc.min_years if sc.min_years is not None else '?'}-"
+                         f"{sc.max_years if sc.max_years is not None else 'any'}",
+                "must_have": [f"{r.name} (weight {r.weight})" for r in sc.requirements
+                              if r.must_have],
+                "nice_to_have": [f"{r.name} (weight {r.weight})" for r in sc.requirements
+                                 if not r.must_have],
+                "warnings": list(warnings),
+                "model": analysis.model,
+            }
         logger.info(
             "jd analyst: %d requirements by %s, %.0f ms, %d warnings",
             len(analysis.scorecard.requirements), analysis.model, latency_ms, len(warnings),
