@@ -1,4 +1,5 @@
-"""Set up the database: run migrations, create LangGraph's tables, load the synthetic candidates.
+"""Set up the database: run migrations, create LangGraph's tables, load the 112 golden-set
+candidates (100 generated, 12 hand-labelled).
 
 Usage: uv run python -m talentforge.db.seed
 Safe to run again: candidates are upserted by id.
@@ -61,12 +62,21 @@ def load_candidates(path: Path = SPECS) -> int:
         return int(session.scalar(select(func.count()).select_from(Candidate)) or 0)
 
 
+def get_count() -> int:
+    with get_sessionmaker()() as session:
+        return int(session.scalar(select(func.count()).select_from(Candidate)) or 0)
+
+
 def main() -> int:
     logging.basicConfig(level=logging.INFO, format=LOG_FORMAT)
     use_system_trust_store()
     migrate()
     setup_checkpoint_tables()
-    total = load_candidates()
+    load_candidates()
+    from talentforge.demo_ai import add_profiles  # the 12 hand-labelled profiles
+
+    add_profiles()
+    total = int(get_count())
     logger.info("database ready: migrations at head, checkpoint tables, %d candidates", total)
     return 0
 

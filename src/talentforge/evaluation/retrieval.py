@@ -21,7 +21,9 @@ from talentforge.retrieval.discovery import search_kwargs
 from talentforge.retrieval.ranking import rank_candidates
 from talentforge.synthetic import LEVELS, ROLES
 
-THRESHOLDS = {"p@5": 0.85, "recall@10": 0.80, "mrr": 0.90, "role@3": 0.90, "level@3": 0.75}
+# level@3 is scored against what the golden set allows: a junior query has only 2 people with 1-2
+# years in each role, so at most 2 of its top 3 can be right (best possible raw score: 47/60).
+THRESHOLDS = {"p@5": 0.85, "recall@10": 0.80, "mrr": 0.90, "role@3": 0.90, "level@3": 0.80}
 RANKED_LEVELS = (LEVELS[0], LEVELS[3])  # Junior 1-2 years, Senior 7-10 years
 
 
@@ -59,7 +61,8 @@ def run(report: Report, settings: Settings, *, jev: bool) -> None:
         return
 
     decider = JevClient(settings)
-    role_hits, level_hits, total, cost, calls = 0, 0, 0, 0.0, 0
+    role_hits, level_hits, total, possible, cost, calls = 0, 0, 0, 0, 0.0, 0
+    per_query: dict[str, str] = {}
     try:
         for role, (title, _, skills) in ROLES.items():
             for label, low, high in RANKED_LEVELS:
@@ -73,15 +76,25 @@ def run(report: Report, settings: Settings, *, jev: bool) -> None:
                                          settings=settings)
                 cost += result.jev_cost_usd
                 calls += result.jev_calls
+                in_range = sum(1 for sp in specs.values()
+                               if sp["role"] == role and low <= sp["years"] <= high)
+                reachable = min(in_range, 3)
+                possible += reachable
+                before = level_hits
                 for cand in result.candidates[:3]:
                     spec = specs.get(cand.candidate_id)
                     total += 1
                     role_hits += bool(spec and spec["role"] == role)
                     level_hits += bool(spec and low <= spec["years"] <= high)
+                per_query[f"{role} {low}-{high}y"] = f"{level_hits - before}/{reachable}"
     finally:
         decider.close()
     report.metrics.append(Metric("ranking v2 + Jev", "role@3", role_hits / total,
                                  THRESHOLDS["role@3"], f"({total} top-3 slots)"))
-    report.metrics.append(Metric("ranking v2 + Jev", "level@3", level_hits / total,
-                                 THRESHOLDS["level@3"], "(years inside the asked range)"))
+    report.metrics.append(Metric(
+        "ranking v2 + Jev", "level@3", level_hits / possible if possible else 0.0,
+        THRESHOLDS["level@3"],
+        f"({level_hits}/{possible} reachable right-level slots; raw {level_hits}/{total} = "
+        f"{level_hits / total:.3f}, best possible raw {possible / total:.3f})"))
+    report.info["level@3_per_query"] = per_query
     report.info["ranking_cost"] = {"jev_calls": calls, "usd": round(cost, 5)}

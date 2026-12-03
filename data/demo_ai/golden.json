@@ -1,0 +1,30 @@
+{
+ "about": "Hand-written labels for the 12 demo-pool profiles, for one job. Grade 2 = shows all three must-haves (a Python FastAPI service, RAG with a vector index, retrieval measured on labelled questions); 1 = shows some of them or adjacent work; 0 = a different specialty. Years are copied from each profile's summary passage.",
+ "job": {
+  "role_title": "AI Engineer - Retrieval & Evaluation",
+  "seniority": "mid",
+  "min_years": 3,
+  "max_years": 5,
+  "summary": "Build a Python FastAPI service that answers questions from manuals with cited passages, and measure its retrieval.",
+  "requirements": [
+   {"name": "FastAPI", "kind": "skill", "weight": 5, "must_have": true, "search_query": "Python FastAPI service"},
+   {"name": "RAG", "kind": "skill", "weight": 5, "must_have": true, "search_query": "retrieval-augmented generation with a vector index"},
+   {"name": "Retrieval evaluation", "kind": "skill", "weight": 4, "must_have": true, "search_query": "retrieval evaluation on labelled questions, recall@k"},
+   {"name": "Monitoring", "kind": "skill", "weight": 2, "must_have": false, "search_query": "tracing or latency monitoring"}
+  ]
+ },
+ "labels": {
+  "demo-ai-v1-rag":       {"grade": 2, "years": 4, "why": "FastAPI RAG service with cited passages; labelled 120 questions, recall@5 0.71 to 0.84"},
+  "demo-ai-v1-search":    {"grade": 2, "years": 3, "why": "FastAPI RAG service with reranking; compared retrievers on 90 labelled questions with nDCG@10"},
+  "demo-ai-v1-assistant": {"grade": 2, "years": 5, "why": "FastAPI + pgvector RAG with source links; held-out question set, retrieval recall tracked"},
+  "demo-ai-v1-lead":      {"grade": 2, "years": 9, "why": "Led a FastAPI RAG assistant; recall@5 on a labelled set each release (above the 3-5 year range)"},
+  "demo-ai-v1-prototype": {"grade": 1, "years": 3, "why": "FastAPI + FAISS RAG prototype, but judged by pilot feedback, not a retrieval metric"},
+  "demo-ai-v1-eval":      {"grade": 1, "years": 4, "why": "Retrieval evaluation (recall@5, groundedness), but did not build the service"},
+  "demo-ai-v1-vector":    {"grade": 1, "years": 5, "why": "Vector search with recall@10, but catalogue search, no FastAPI or RAG answers"},
+  "demo-ai-v1-junior":    {"grade": 1, "years": 1, "why": "RAG notebook with Qdrant and reference questions, no API, 1 year"},
+  "demo-ai-v1-serving":   {"grade": 0, "years": 4, "why": "Model serving behind FastAPI, no retrieval or RAG"},
+  "demo-ai-v1-nlp":       {"grade": 0, "years": 3, "why": "Entity extraction model, no retrieval"},
+  "demo-ai-v1-data":      {"grade": 0, "years": 3, "why": "Document ingestion pipelines, no retrieval or API"},
+  "demo-ai-v1-vision":    {"grade": 0, "years": 4, "why": "Computer vision, a different field"}
+ }
+}

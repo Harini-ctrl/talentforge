@@ -1,0 +1,674 @@
+[
+ {
+  "page_content": "AI Engineer - Knowledge Assistants | summary\n5 years of experience as a AI Engineer - Knowledge Assistants.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-assistant",
+   "chunk_id": "demo-ai-v1-assistant:0",
+   "title": "AI Engineer - Knowledge Assistants",
+   "section": "summary",
+   "job": "",
+   "text": "5 years of experience as a AI Engineer - Knowledge Assistants.",
+   "source": "demo-ai-v1-assistant.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Knowledge Assistants | skills\nPython, FastAPI, embeddings, pgvector, RAG, answer evaluation",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-assistant",
+   "chunk_id": "demo-ai-v1-assistant:1",
+   "title": "AI Engineer - Knowledge Assistants",
+   "section": "skills",
+   "job": "",
+   "text": "Python, FastAPI, embeddings, pgvector, RAG, answer evaluation",
+   "source": "demo-ai-v1-assistant.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Knowledge Assistants | experience\nBuilt and served a Python RAG assistant using FastAPI and pgvector. Every response linked to\nits source paragraph; absent sources triggered an abstention.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-assistant",
+   "chunk_id": "demo-ai-v1-assistant:2",
+   "title": "AI Engineer - Knowledge Assistants",
+   "section": "experience",
+   "job": "",
+   "text": "Built and served a Python RAG assistant using FastAPI and pgvector. Every response linked to\nits source paragraph; absent sources triggered an abstention.",
+   "source": "demo-ai-v1-assistant.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Knowledge Assistants | other\nBuilt a held-out set of policy questions with expected passages. Tracked retrieval recall and\nmanually reviewed answers with broken citations before rollout.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-assistant",
+   "chunk_id": "demo-ai-v1-assistant:3",
+   "title": "AI Engineer - Knowledge Assistants",
+   "section": "other",
+   "job": "",
+   "text": "Built a held-out set of policy questions with expected passages. Tracked retrieval recall and\nmanually reviewed answers with broken citations before rollout.",
+   "source": "demo-ai-v1-assistant.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Data Engineer - AI Pipelines | summary\n3 years of experience as a Data Engineer - AI Pipelines.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-data",
+   "chunk_id": "demo-ai-v1-data:0",
+   "title": "Data Engineer - AI Pipelines",
+   "section": "summary",
+   "job": "",
+   "text": "3 years of experience as a Data Engineer - AI Pipelines.",
+   "source": "demo-ai-v1-data.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Data Engineer - AI Pipelines | skills\nPython, Airflow, SQL, document processing, data quality",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-data",
+   "chunk_id": "demo-ai-v1-data:1",
+   "title": "Data Engineer - AI Pipelines",
+   "section": "skills",
+   "job": "",
+   "text": "Python, Airflow, SQL, document processing, data quality",
+   "source": "demo-ai-v1-data.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Data Engineer - AI Pipelines | experience\nBuilt ingestion pipelines that parsed and versioned documents for a search team. Validated\nschemas and tracked the lineage of extracted text.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-data",
+   "chunk_id": "demo-ai-v1-data:2",
+   "title": "Data Engineer - AI Pipelines",
+   "section": "experience",
+   "job": "",
+   "text": "Built ingestion pipelines that parsed and versioned documents for a search team. Validated\nschemas and tracked the lineage of extracted text.",
+   "source": "demo-ai-v1-data.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Data Engineer - AI Pipelines | other\nAdded replayable backfills and checks for stale source documents before publication.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-data",
+   "chunk_id": "demo-ai-v1-data:3",
+   "title": "Data Engineer - AI Pipelines",
+   "section": "other",
+   "job": "",
+   "text": "Added replayable backfills and checks for stale source documents before publication.",
+   "source": "demo-ai-v1-data.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "LLM Evaluation Engineer | summary\n4 years of experience as a LLM Evaluation Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-eval",
+   "chunk_id": "demo-ai-v1-eval:0",
+   "title": "LLM Evaluation Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "4 years of experience as a LLM Evaluation Engineer.",
+   "source": "demo-ai-v1-eval.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "LLM Evaluation Engineer | skills\nPython, labeled test sets, retrieval evaluation, groundedness, SQL",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-eval",
+   "chunk_id": "demo-ai-v1-eval:1",
+   "title": "LLM Evaluation Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, labeled test sets, retrieval evaluation, groundedness, SQL",
+   "source": "demo-ai-v1-eval.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "LLM Evaluation Engineer | experience\nBuilt offline Python evaluations for a question-answering team. Annotated relevant passages and\nmeasured recall@5 separately from whether the final answer was grounded.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-eval",
+   "chunk_id": "demo-ai-v1-eval:2",
+   "title": "LLM Evaluation Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Built offline Python evaluations for a question-answering team. Annotated relevant passages and\nmeasured recall@5 separately from whether the final answer was grounded.",
+   "source": "demo-ai-v1-eval.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "LLM Evaluation Engineer | other\nSet up regression reports sliced by question type. Found a retriever change that helped short\nquestions but hid policy exceptions.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-eval",
+   "chunk_id": "demo-ai-v1-eval:3",
+   "title": "LLM Evaluation Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Set up regression reports sliced by question type. Found a retriever change that helped short\nquestions but hid policy exceptions.",
+   "source": "demo-ai-v1-eval.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Junior AI Engineer | summary\n1 years of experience as a Junior AI Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-junior",
+   "chunk_id": "demo-ai-v1-junior:0",
+   "title": "Junior AI Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "1 years of experience as a Junior AI Engineer.",
+   "source": "demo-ai-v1-junior.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Junior AI Engineer | skills\nPython, RAG, embeddings, Qdrant, notebooks",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-junior",
+   "chunk_id": "demo-ai-v1-junior:1",
+   "title": "Junior AI Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, RAG, embeddings, Qdrant, notebooks",
+   "source": "demo-ai-v1-junior.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Junior AI Engineer | experience\nBuilt a notebook that chunked course notes, indexed embeddings in Qdrant and retrieved passages\nto ground responses to student questions.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-junior",
+   "chunk_id": "demo-ai-v1-junior:2",
+   "title": "Junior AI Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Built a notebook that chunked course notes, indexed embeddings in Qdrant and retrieved passages\nto ground responses to student questions.",
+   "source": "demo-ai-v1-junior.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Junior AI Engineer | other\nMaintained a small set of reference questions and inspected the top three passages.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-junior",
+   "chunk_id": "demo-ai-v1-junior:3",
+   "title": "Junior AI Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Maintained a small set of reference questions and inspected the top three passages.",
+   "source": "demo-ai-v1-junior.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Staff AI Engineer | summary\n9 years of experience as a Staff AI Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-lead",
+   "chunk_id": "demo-ai-v1-lead:0",
+   "title": "Staff AI Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "9 years of experience as a Staff AI Engineer.",
+   "source": "demo-ai-v1-lead.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Staff AI Engineer | skills\nPython, FastAPI, RAG, vector retrieval, evaluation, monitoring",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-lead",
+   "chunk_id": "demo-ai-v1-lead:1",
+   "title": "Staff AI Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, FastAPI, RAG, vector retrieval, evaluation, monitoring",
+   "source": "demo-ai-v1-lead.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Staff AI Engineer | experience\nLed deployment of a Python FastAPI assistant grounded in retrieved knowledge-base passages.\nAdded retrieval timeouts and an abstention path for empty results.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-lead",
+   "chunk_id": "demo-ai-v1-lead:2",
+   "title": "Staff AI Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Led deployment of a Python FastAPI assistant grounded in retrieved knowledge-base passages.\nAdded retrieval timeouts and an abstention path for empty results.",
+   "source": "demo-ai-v1-lead.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Staff AI Engineer | other\nCompared retrievers on a labeled evaluation set and tracked recall@5 and citation accuracy on\neach release. Mentored two teams operating the service.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-lead",
+   "chunk_id": "demo-ai-v1-lead:3",
+   "title": "Staff AI Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Compared retrievers on a labeled evaluation set and tracked recall@5 and citation accuracy on\neach release. Mentored two teams operating the service.",
+   "source": "demo-ai-v1-lead.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "NLP Engineer | summary\n3 years of experience as a NLP Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-nlp",
+   "chunk_id": "demo-ai-v1-nlp:0",
+   "title": "NLP Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "3 years of experience as a NLP Engineer.",
+   "source": "demo-ai-v1-nlp.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "NLP Engineer | skills\nPython, PyTorch, transformers, token classification, error analysis",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-nlp",
+   "chunk_id": "demo-ai-v1-nlp:1",
+   "title": "NLP Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, PyTorch, transformers, token classification, error analysis",
+   "source": "demo-ai-v1-nlp.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "NLP Engineer | experience\nTrained a multilingual entity extractor for support tickets. Evaluated entity-level precision\nand recall on a held-out corpus broken down by language.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-nlp",
+   "chunk_id": "demo-ai-v1-nlp:2",
+   "title": "NLP Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Trained a multilingual entity extractor for support tickets. Evaluated entity-level precision\nand recall on a held-out corpus broken down by language.",
+   "source": "demo-ai-v1-nlp.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "NLP Engineer | other\nWrote Python scripts to flag inconsistent labels before retraining the extractor.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-nlp",
+   "chunk_id": "demo-ai-v1-nlp:3",
+   "title": "NLP Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Wrote Python scripts to flag inconsistent labels before retraining the extractor.",
+   "source": "demo-ai-v1-nlp.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Application Engineer | summary\n3 years of experience as a AI Application Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-prototype",
+   "chunk_id": "demo-ai-v1-prototype:0",
+   "title": "AI Application Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "3 years of experience as a AI Application Engineer.",
+   "source": "demo-ai-v1-prototype.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Application Engineer | skills\nPython, FastAPI, embeddings, FAISS, document chunking",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-prototype",
+   "chunk_id": "demo-ai-v1-prototype:1",
+   "title": "AI Application Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, FastAPI, embeddings, FAISS, document chunking",
+   "source": "demo-ai-v1-prototype.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Application Engineer | experience\nBuilt a FastAPI prototype for asking questions about manuals. The Python service retrieved\npassages from FAISS and displayed them alongside the generated answer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-prototype",
+   "chunk_id": "demo-ai-v1-prototype:2",
+   "title": "AI Application Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Built a FastAPI prototype for asking questions about manuals. The Python service retrieved\npassages from FAISS and displayed them alongside the generated answer.",
+   "source": "demo-ai-v1-prototype.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Application Engineer | other\nCollected free-text feedback from six pilot users and used it to adjust chunk size.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-prototype",
+   "chunk_id": "demo-ai-v1-prototype:3",
+   "title": "AI Application Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Collected free-text feedback from six pilot users and used it to adjust chunk size.",
+   "source": "demo-ai-v1-prototype.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Document Retrieval | summary\n4 years of experience as a AI Engineer - Document Retrieval.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-rag",
+   "chunk_id": "demo-ai-v1-rag:0",
+   "title": "AI Engineer - Document Retrieval",
+   "section": "summary",
+   "job": "",
+   "text": "4 years of experience as a AI Engineer - Document Retrieval.",
+   "source": "demo-ai-v1-rag.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Document Retrieval | skills\nPython, FastAPI, retrieval-augmented generation (RAG), Qdrant, recall@5",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-rag",
+   "chunk_id": "demo-ai-v1-rag:1",
+   "title": "AI Engineer - Document Retrieval",
+   "section": "skills",
+   "job": "",
+   "text": "Python, FastAPI, retrieval-augmented generation (RAG), Qdrant, recall@5",
+   "source": "demo-ai-v1-rag.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Document Retrieval | experience\nDeployed a Python FastAPI service that answers support questions with cited passages. Indexed\nmanuals in Qdrant and included a document ID with every answer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-rag",
+   "chunk_id": "demo-ai-v1-rag:2",
+   "title": "AI Engineer - Document Retrieval",
+   "section": "experience",
+   "job": "",
+   "text": "Deployed a Python FastAPI service that answers support questions with cited passages. Indexed\nmanuals in Qdrant and included a document ID with every answer.",
+   "source": "demo-ai-v1-rag.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "AI Engineer - Document Retrieval | other\nLabeled 120 support questions with the right passages. Smaller chunks raised recall@5 from 0.71\nto 0.84 on held-out questions. Added a release regression test.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-rag",
+   "chunk_id": "demo-ai-v1-rag:3",
+   "title": "AI Engineer - Document Retrieval",
+   "section": "other",
+   "job": "",
+   "text": "Labeled 120 support questions with the right passages. Smaller chunks raised recall@5 from 0.71\nto 0.84 on held-out questions. Added a release regression test.",
+   "source": "demo-ai-v1-rag.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Applied AI Engineer - Search | summary\n3 years of experience as a Applied AI Engineer - Search.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-search",
+   "chunk_id": "demo-ai-v1-search:0",
+   "title": "Applied AI Engineer - Search",
+   "section": "summary",
+   "job": "",
+   "text": "3 years of experience as a Applied AI Engineer - Search.",
+   "source": "demo-ai-v1-search.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Applied AI Engineer - Search | skills\nPython, FastAPI, vector search, reranking, nDCG, RAG",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-search",
+   "chunk_id": "demo-ai-v1-search:1",
+   "title": "Applied AI Engineer - Search",
+   "section": "skills",
+   "job": "",
+   "text": "Python, FastAPI, vector search, reranking, nDCG, RAG",
+   "source": "demo-ai-v1-search.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Applied AI Engineer - Search | experience\nShipped a FastAPI retrieval-augmented generation service in Python. Combined keyword and vector\nsearch, then reranked passages before generating an answer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-search",
+   "chunk_id": "demo-ai-v1-search:2",
+   "title": "Applied AI Engineer - Search",
+   "section": "experience",
+   "job": "",
+   "text": "Shipped a FastAPI retrieval-augmented generation service in Python. Combined keyword and vector\nsearch, then reranked passages before generating an answer.",
+   "source": "demo-ai-v1-search.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Applied AI Engineer - Search | other\nCompared dense and hybrid retrieval against 90 labeled questions using nDCG@10. Chose hybrid\nfor product codes after reviewing the cases dense search missed.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-search",
+   "chunk_id": "demo-ai-v1-search:3",
+   "title": "Applied AI Engineer - Search",
+   "section": "other",
+   "job": "",
+   "text": "Compared dense and hybrid retrieval against 90 labeled questions using nDCG@10. Chose hybrid\nfor product codes after reviewing the cases dense search missed.",
+   "source": "demo-ai-v1-search.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "ML Platform Engineer | summary\n4 years of experience as a ML Platform Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-serving",
+   "chunk_id": "demo-ai-v1-serving:0",
+   "title": "ML Platform Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "4 years of experience as a ML Platform Engineer.",
+   "source": "demo-ai-v1-serving.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "ML Platform Engineer | skills\nPython, FastAPI, Docker, Kubernetes, tracing",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-serving",
+   "chunk_id": "demo-ai-v1-serving:1",
+   "title": "ML Platform Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, FastAPI, Docker, Kubernetes, tracing",
+   "source": "demo-ai-v1-serving.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "ML Platform Engineer | experience\nServed text classification models behind FastAPI. Batched inference and rolled out new versions\nwith canaries, per-model latency monitoring and automatic rollback.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-serving",
+   "chunk_id": "demo-ai-v1-serving:2",
+   "title": "ML Platform Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Served text classification models behind FastAPI. Batched inference and rolled out new versions\nwith canaries, per-model latency monitoring and automatic rollback.",
+   "source": "demo-ai-v1-serving.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "ML Platform Engineer | other\nLoad-tested concurrent Python inference requests and investigated memory spikes.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-serving",
+   "chunk_id": "demo-ai-v1-serving:3",
+   "title": "ML Platform Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Load-tested concurrent Python inference requests and investigated memory spikes.",
+   "source": "demo-ai-v1-serving.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Vector Search Engineer | summary\n5 years of experience as a Vector Search Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vector",
+   "chunk_id": "demo-ai-v1-vector:0",
+   "title": "Vector Search Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "5 years of experience as a Vector Search Engineer.",
+   "source": "demo-ai-v1-vector.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Vector Search Engineer | skills\nPython, Qdrant, semantic search, embeddings, latency profiling",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vector",
+   "chunk_id": "demo-ai-v1-vector:1",
+   "title": "Vector Search Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, Qdrant, semantic search, embeddings, latency profiling",
+   "source": "demo-ai-v1-vector.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Vector Search Engineer | experience\nOperated a vector index for catalog search. Tuned Qdrant filters and indexed payloads to cut\np95 query latency while preserving product-category boundaries.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vector",
+   "chunk_id": "demo-ai-v1-vector:2",
+   "title": "Vector Search Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Operated a vector index for catalog search. Tuned Qdrant filters and indexed payloads to cut\np95 query latency while preserving product-category boundaries.",
+   "source": "demo-ai-v1-vector.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Vector Search Engineer | other\nCompared embedding indexes on labeled search sessions using recall@10 and latency.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vector",
+   "chunk_id": "demo-ai-v1-vector:3",
+   "title": "Vector Search Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Compared embedding indexes on labeled search sessions using recall@10 and latency.",
+   "source": "demo-ai-v1-vector.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Computer Vision Engineer | summary\n4 years of experience as a Computer Vision Engineer.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vision",
+   "chunk_id": "demo-ai-v1-vision:0",
+   "title": "Computer Vision Engineer",
+   "section": "summary",
+   "job": "",
+   "text": "4 years of experience as a Computer Vision Engineer.",
+   "source": "demo-ai-v1-vision.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Computer Vision Engineer | skills\nPython, PyTorch, object detection, ONNX, inference",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vision",
+   "chunk_id": "demo-ai-v1-vision:1",
+   "title": "Computer Vision Engineer",
+   "section": "skills",
+   "job": "",
+   "text": "Python, PyTorch, object detection, ONNX, inference",
+   "source": "demo-ai-v1-vision.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Computer Vision Engineer | experience\nBuilt a camera inspection model. Evaluated detection accuracy by lighting condition and\nexported the model to ONNX for edge inference.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vision",
+   "chunk_id": "demo-ai-v1-vision:2",
+   "title": "Computer Vision Engineer",
+   "section": "experience",
+   "job": "",
+   "text": "Built a camera inspection model. Evaluated detection accuracy by lighting condition and\nexported the model to ONNX for edge inference.",
+   "source": "demo-ai-v1-vision.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ },
+ {
+  "page_content": "Computer Vision Engineer | other\nQuantized the detector and measured the tradeoff between latency and missed defects.",
+  "metadata": {
+   "candidate_id": "demo-ai-v1-vision",
+   "chunk_id": "demo-ai-v1-vision:3",
+   "title": "Computer Vision Engineer",
+   "section": "other",
+   "job": "",
+   "text": "Quantized the detector and measured the tradeoff between latency and missed defects.",
+   "source": "demo-ai-v1-vision.pdf",
+   "tenant_id": "default",
+   "status": "active"
+  }
+ }
+]

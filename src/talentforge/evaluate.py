@@ -18,7 +18,7 @@ import sys
 
 from talentforge.config import LOG_FORMAT, REPO_ROOT, get_settings
 from talentforge.evaluation import agents as agents_eval
-from talentforge.evaluation import guardrails
+from talentforge.evaluation import demo_pool, guardrails
 from talentforge.evaluation import retrieval as retrieval_eval
 from talentforge.evaluation import security as security_eval
 from talentforge.evaluation.report import Report, guard
@@ -45,6 +45,8 @@ def main(argv: list[str] | None = None) -> int:
     if not args.offline:
         guard(report, "search quality", "index is reachable",
               lambda: _ran(retrieval_eval.run, report, settings, jev=not args.no_jev))
+        guard(report, "search quality", "AI Engineer job (hand-labelled part of the golden set)",
+              lambda: _ran(demo_pool.run, report, settings, jev=not args.no_jev))
         if not args.no_jev:
             agents_eval.run_with_jev(report, settings)
         tracing = get_tracing()

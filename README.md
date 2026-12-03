@@ -180,8 +180,8 @@ orange = paused for a person (`interrupt()`).
 - **Bounded.** The loop runs at most once.
 - **Safe.** The reviewer never sees resume text, only the requirement and the worker's reason, so
   injected text can't steer it. If its model fails, a rule in code writes the search.
-- **Measured.** On labelled candidates, real skills credited rose from 14/15 to 15/15, and no skill
-  from another role was credited.
+- **Checked.** The release gate runs the loop and confirms that only unclear requirements are sent
+  back, at most once, that the better result is kept, and that the run still pauses for approval.
 
 Both graphs save state with `langgraph-checkpoint-postgres`. A run paused at `interrupt()` survives
 a server restart and is resumed on the same thread with the recruiter's decision. A run that failed
@@ -227,13 +227,66 @@ flowchart LR
     style OUT fill:#f8f8ff,stroke:#c7d2fe
 ```
 
-Retrieval quality is measured, not assumed. Every change was compared in `notebooks/workbench.ipynb`:
+### Golden set
 
-- **Rerankers.** Comparing rerankers, ranking v2 lifted "right level in top 3" from 0.667 to 0.883,
-  and nDCG@10 from 0.909 to 0.954.
-- **Passage choice.** Putting passages that name the requirement first raised skills found from
-  0.880 to 0.976.
-- **Release gate.** The gate checks dense recall@10 on 10 role queries; it is currently 1.000.
+The golden set is **112 fictional people** whose right answers are known before any search runs.
+It is every candidate in the index: the release gate checks that each indexed person is in the
+golden set and each golden-set person is indexed (112 = 112).
+
+| Part | People | How the answers are known | File |
+|---|---|---|---|
+| Generated resumes | 100 (10 roles x 5 levels x 2) | Written from specs in code: true role, years, skills, one extra skill | `data/synthetic/specs.json` |
+| AI-engineer profiles | 12 | Labelled by hand for one job, "AI Engineer - Retrieval & Evaluation (3-5 years)": grade 2 = shows all three must-haves (a Python FastAPI service, RAG with a vector index, retrieval measured on labelled questions), 1 = some of them, 0 = another specialty; each grade has its reason | `data/demo_ai/golden.json` |
+
+The two parts sit in separate files because they were made differently, but setup loads both, and
+every search runs against all 112, so each part competes with the other. What each test uses:
+
+| Used for | Ground truth |
+|---|---|
+| Search quality (10 role queries) | The 10 resumes written for a role are the relevant results for its query |
+| Ranking by experience | The person's true years must fall inside the job's range |
+| AI Engineer job | Graded 2/1/0; exactly 3 people are both strong fits and inside 3-5 years |
+| Screening agents (5 labelled candidates, one per role: backend, DevOps, HR, accountant, data analyst) | Their own skills must be credited; another role's skills must not be |
+| Hard queries (28, in the notebook) | Hand-written queries with the candidates that should come first |
+
+### Measured results
+
+From the full release gate, `uv run python -m talentforge.evaluate` (3 December 2026: 12 metrics
+and 63 checks, all passing, $0.02 of Jev calls), and the notebook experiments in
+`notebooks/workbench.ipynb`:
+
+| What | Result | How it was measured |
+|---|---|---|
+| Dense search, p@5 | **1.000** (gate ≥ 0.85) | 10 role queries against the golden set |
+| Dense search, recall@10 | **1.000** (gate ≥ 0.80) | same |
+| Dense search, MRR | **1.000** (gate ≥ 0.90) | same |
+| Ranked search: right role in the top 3 | **1.000** (gate ≥ 0.90) | 20 scorecards (10 roles, junior and senior), 60 top-3 slots |
+| Ranked search: right experience level in the top 3 | **0.872** (gate ≥ 0.80) | 41 of the 47 slots the golden set allows* |
+| AI Engineer job: nDCG@10 | **0.969** (gate ≥ 0.80) | AI Engineer job, graded 2/1/0, all 112 candidates compete |
+| AI Engineer job: relevant people in the top 10 | **8 / 8** (gate ≥ 0.75) | same |
+| AI Engineer job: strong fits with 3-5 years in the ranked top 3 | **3 / 3** (gate ≥ 0.66) | ranking v2 + Jev |
+| Screening agents: real skills credited | **15 / 15** (gate ≥ 0.80) | 5 labelled candidates, real screening graph and Jev |
+| Screening agents: another role's skills left uncredited | **10 / 10** (gate ≥ 0.90) | same |
+| Interview questions judged relevant | **0.935** (gate ≥ 0.70) | 20 questions from the latest 3 plans, Jev as judge |
+| Interview questions judged fair | **0.977** (gate ≥ 0.90) | same |
+| Ranking v2: right experience level in the top 3 | 0.667 → **0.883** | 10 job descriptions, notebook section 13 |
+| Ranking v2: nDCG@10 | 0.909 → **0.954** | same |
+| Screening: skills the person has, found | 0.880 → **0.976** | 20 candidates, 200 checks, notebook section 17 |
+| Release gate checks | **63 / 63 pass** | guardrails, agent paths, security, policy, SMTP rails, index scan |
+| Resume index: chunks with contact details or AI instructions | **0 of 581** | full index scan |
+
+\* The golden set has only 2 people with 1-2 years in each role, so a junior query can get at most
+2 of its top 3 right; the best possible raw score is 47 / 60. Measured against all 60 slots, the
+raw score is 0.683. The weakest queries were junior data analyst (0 of 2) and senior backend
+engineer (1 of 3): both returned people from the right role with the wrong years.
+
+On the AI Engineer job, plain dense search put the staff engineer (a strong fit, but 9 years) 4th; ranking
+v2's experience penalty moved him to 5th, behind the three strong fits with 3-5 years, which then
+fill the top 3.
+
+Each role in the benchmark uses its own vocabulary, so the role queries are easy and score 1.000.
+The 28 harder queries in the notebook (roles that sit close together) are where the methods were
+told apart, and where reranking and passage choice made the differences above.
 
 ## Reliability and production engineering
 
@@ -335,14 +388,14 @@ talentforge/
   frontend/        React UI (6 steps)
   migrations/      Alembic 0001-0006
   notebooks/workbench.ipynb   every experiment, run before code moves to src/
-  data/synthetic/  100 fictional resumes (specs, text, PDF)
+  data/synthetic/  100 generated resumes (specs, text, PDF)    data/demo_ai/  12 hand-labelled profiles
   docs/PROJECT_PLAN.md        decisions, evidence and status
   Dockerfile, docker-compose.yml, render.yaml, .github/workflows/ci.yml
 ```
 
 ## Run it yourself (optional)
 
-The hosted app is already set up, with the 100 candidates in Postgres and their resumes indexed in
+The hosted app is already set up, with the 112 candidates in Postgres and their resumes indexed in
 Qdrant, so judges only need the demo accounts above. These steps are for running TalentForge
 on your own machine with your own database and keys.
 
@@ -356,8 +409,8 @@ uv sync                                   # Python dependencies
 cd frontend; npm install; cd ..           # UI dependencies
 Copy-Item .env.example .env               # then fill in the database, Qdrant and OpenRouter keys
 
-uv run python -m talentforge.db.seed      # tables, LangGraph checkpoints, 100 candidates
-uv run python -m talentforge.ingest       # index the 100 resumes into Qdrant
+uv run python -m talentforge.db.seed      # tables, LangGraph checkpoints, 112 candidates
+uv run python -m talentforge.ingest       # index all 112 into Qdrant (no model calls)
 uv run python -m talentforge.users set admin admin --generate   # prints the password once
 ```
 
@@ -382,7 +435,7 @@ Other commands:
   security, policy, the agents' paths and the SMTP rails.
 - `uv run python -m talentforge.evaluate --no-jev`: adds the index scan and retrieval recall.
 - `uv run python -m talentforge.evaluate`: everything, plus ranking, screening accuracy and the
-  interview judge. It costs about $0.015 of Jev calls.
+  interview judge. It costs about $0.02 of Jev calls.
 - `uv run python -m talentforge.mcp_server`: the MCP server on its own (the API starts it for the
   Interview agent).
 - `uv run python -m ruff check src migrations` and `uv run python -m mypy`: lint and type check.
@@ -401,7 +454,7 @@ dashboard or the CLI before deploying. Any Docker host works the same way: one c
 
 ## Limitations
 
-- **Synthetic data.** The benchmark has 100 fictional people in 10 roles. Each role has its own
+- **Synthetic data.** All 112 people are fictional. The 100 generated ones are in 10 roles, each with its own
   vocabulary, so scores run high; the harder queries show the differences.
 - **Live progress is polled.** The UI asks every 0.7 s while a step runs, and events are kept in
   memory per process. That's fine for one API worker; use Redis pub/sub for several.

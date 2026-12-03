@@ -1,2 +1,0 @@
-All checks passed!
-Success: no issues found in 64 source files

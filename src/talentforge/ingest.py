@@ -13,6 +13,7 @@ from pathlib import Path
 from langchain_core.documents import Document
 
 from talentforge.config import LOG_FORMAT, REPO_ROOT, get_settings
+from talentforge.demo_ai import passages as demo_passages
 from talentforge.indexing import (
     ensure_collection,
     get_client,
@@ -61,7 +62,7 @@ def build_chunks(
 
 
 def main(argv: list[str] | None = None) -> int:
-    """Index every PDF in the folder into the configured collection."""
+    """Index every PDF in the folder, plus the 12 hand-labelled profiles, into the collection."""
     parser = argparse.ArgumentParser(description="Index resume PDFs into Qdrant.")
     parser.add_argument("--pdf-dir", type=Path, default=DEFAULT_PDF_DIR)
     parser.add_argument(
@@ -85,7 +86,10 @@ def main(argv: list[str] | None = None) -> int:
         recreate_collection(client, name, settings.embedding_dim)
     else:
         ensure_collection(client, name, settings.embedding_dim)
-    written = index_chunks(get_store(client, name, get_embeddings()), chunks)
+    store = get_store(client, name, get_embeddings())
+    written = index_chunks(store, chunks)
+    # the 12 hand-labelled profiles of the golden set, so a rebuild never drops them
+    written += index_chunks(store, demo_passages(settings))
     logger.info(
         "indexed %d chunks from %d resumes (%d skipped) into %s, which now holds %d points; %.1fs",
         written, len(paths) - len(skipped), len(skipped), name, client.count(name).count,

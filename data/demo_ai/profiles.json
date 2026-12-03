@@ -1,0 +1,110 @@
+[
+ {
+  "id": "demo-ai-v1-assistant",
+  "full_name": "Tara Lake",
+  "email": "demo-ai-v1-assistant@example.com",
+  "phone": null,
+  "city": null,
+  "title": "AI Engineer - Knowledge Assistants",
+  "source_file": "demo-ai-v1-assistant.pdf"
+ },
+ {
+  "id": "demo-ai-v1-data",
+  "full_name": "Neil Grove",
+  "email": "demo-ai-v1-data@example.com",
+  "phone": null,
+  "city": null,
+  "title": "Data Engineer - AI Pipelines",
+  "source_file": "demo-ai-v1-data.pdf"
+ },
+ {
+  "id": "demo-ai-v1-eval",
+  "full_name": "Nila Moss",
+  "email": "demo-ai-v1-eval@example.com",
+  "phone": null,
+  "city": null,
+  "title": "LLM Evaluation Engineer",
+  "source_file": "demo-ai-v1-eval.pdf"
+ },
+ {
+  "id": "demo-ai-v1-junior",
+  "full_name": "Ira Reed",
+  "email": "demo-ai-v1-junior@example.com",
+  "phone": null,
+  "city": null,
+  "title": "Junior AI Engineer",
+  "source_file": "demo-ai-v1-junior.pdf"
+ },
+ {
+  "id": "demo-ai-v1-lead",
+  "full_name": "Kiran Dale",
+  "email": "demo-ai-v1-lead@example.com",
+  "phone": null,
+  "city": null,
+  "title": "Staff AI Engineer",
+  "source_file": "demo-ai-v1-lead.pdf"
+ },
+ {
+  "id": "demo-ai-v1-nlp",
+  "full_name": "Dev Birch",
+  "email": "demo-ai-v1-nlp@example.com",
+  "phone": null,
+  "city": null,
+  "title": "NLP Engineer",
+  "source_file": "demo-ai-v1-nlp.pdf"
+ },
+ {
+  "id": "demo-ai-v1-prototype",
+  "full_name": "Sam Fern",
+  "email": "demo-ai-v1-prototype@example.com",
+  "phone": null,
+  "city": null,
+  "title": "AI Application Engineer",
+  "source_file": "demo-ai-v1-prototype.pdf"
+ },
+ {
+  "id": "demo-ai-v1-rag",
+  "full_name": "Mira Vale",
+  "email": "demo-ai-v1-rag@example.com",
+  "phone": null,
+  "city": null,
+  "title": "AI Engineer - Document Retrieval",
+  "source_file": "demo-ai-v1-rag.pdf"
+ },
+ {
+  "id": "demo-ai-v1-search",
+  "full_name": "Rian Brook",
+  "email": "demo-ai-v1-search@example.com",
+  "phone": null,
+  "city": null,
+  "title": "Applied AI Engineer - Search",
+  "source_file": "demo-ai-v1-search.pdf"
+ },
+ {
+  "id": "demo-ai-v1-serving",
+  "full_name": "Leena Cove",
+  "email": "demo-ai-v1-serving@example.com",
+  "phone": null,
+  "city": null,
+  "title": "ML Platform Engineer",
+  "source_file": "demo-ai-v1-serving.pdf"
+ },
+ {
+  "id": "demo-ai-v1-vector",
+  "full_name": "Ari Wren",
+  "email": "demo-ai-v1-vector@example.com",
+  "phone": null,
+  "city": null,
+  "title": "Vector Search Engineer",
+  "source_file": "demo-ai-v1-vector.pdf"
+ },
+ {
+  "id": "demo-ai-v1-vision",
+  "full_name": "Pia Finch",
+  "email": "demo-ai-v1-vision@example.com",
+  "phone": null,
+  "city": null,
+  "title": "Computer Vision Engineer",
+  "source_file": "demo-ai-v1-vision.pdf"
+ }
+]
