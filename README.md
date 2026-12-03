@@ -1,13 +1,75 @@
-# TalentForge
+# TalentForge: an evidence-driven, multi-agent hiring co-pilot
+
+**Live app: https://talentforge-o1ca.onrender.com** · [demo accounts](#try-it-demo-accounts) ·
+built for AgentForge 2026, Theme 1 (AI-powered talent and workforce platforms)
 
 A hiring co-pilot built on **LangGraph**. A recruiter pastes a job description and TalentForge takes it
 from there. Agents turn the description into a scorecard and find matching people in a resume index.
 They screen each shortlisted person against every requirement, with cited proof, and plan the
 interviews. Finally they draft the invites. Nothing important happens without a person: the run
 **pauses for the recruiter's approval** twice, before a shortlist is accepted and before any email
-is sent. Every pause, failure and restart is survived through a Postgres checkpointer.
+is sent. A Postgres checkpointer saves the state after every step, so a paused or interrupted run
+resumes from its last saved step.
 
-Built for AgentForge 2026, Theme 1: AI-powered talent and workforce platforms.
+## Key results
+
+Measured on a golden set of 112 fictional people with known answers ([details](#golden-set));
+these are benchmark results, not evidence of real-world hiring performance.
+
+| What improved | Before | After | What changed |
+|---|---|---|---|
+| Right experience level in the top 3 | 0.667 | **0.883** | Ranking v2: years worked out in code, one Jev check per must-have |
+| Ranked search nDCG@10 | 0.909 | **0.954** | same |
+| Skills a candidate has, found by screening | 0.880 | **0.976** | Passages that name the requirement are judged first |
+
+On the hand-labelled AI Engineer job, where 12 similar profiles compete with 100 others, search
+reaches **nDCG@10 0.969**, finds **8 of 8** relevant people in the top 10, and puts exactly the
+**3** right people in the top 3. The release gate passes **63 / 63** checks.
+
+## Contents
+
+- [Try it: demo accounts](#try-it-demo-accounts)
+- [The problem](#the-problem) · [Features](#features)
+- [Architecture](#architecture): [LangGraph workflows](#langgraph-workflows),
+  [MCP server](#mcp-server-the-interview-agents-tools), [RAG pipeline](#rag-pipeline)
+- [Golden set](#golden-set) · [Measured results](#measured-results)
+- [Reliability](#reliability-and-production-engineering) · [Security](#security) ·
+  [Technology choices](#technology-choices)
+- [Project structure](#project-structure) · [Run locally](#run-locally) ·
+  [Docker and deployment](#docker-and-deployment) · [Limitations](#limitations)
+
+Experiments behind every choice: [notebooks/workbench.ipynb](notebooks/workbench.ipynb).
+Decisions, evidence and status: [docs/PROJECT_PLAN.md](docs/PROJECT_PLAN.md).
+
+## Try it: demo accounts
+
+**Hosted app: https://talentforge-o1ca.onrender.com.** It runs on a free plan, so the first visit
+after a quiet spell takes about a minute while it wakes up.
+
+These accounts are **temporary, for judging only**. They use a separate, low-credit model account,
+and the passwords are rotated after judging.
+
+| Role | Username | Password | What it can do |
+|---|---|---|---|
+| Admin | `admin` | `dChYwzS85XCtSx3i` | Everything a recruiter can, plus the **Audit log** page |
+| Recruiter | `asha` | `ux7CcMXy4cj7jKr4` | Create jobs, search, screen, approve shortlists, plan interviews, approve outreach |
+| Viewer | `ravi` | `nHCsdZqBtPnxWipm` | Read jobs and results only; every change is refused by the API |
+
+**Quick test (about 5 minutes):**
+
+1. Sign in as `asha`. Open an existing job (for example **DevOps Engineer**, already screened) or
+   create one with **+ New job**.
+2. **Candidates:** click **Find candidates** and open a result's matching passages.
+3. **Screening:** open a requirement's **Proof** to see the cited resume passages.
+4. **Interviews:** click **Plan interview** (about 30 seconds); the agent calls the MCP tools.
+5. **Outreach:** write an invite, edit it, approve it, then read it in the test inbox below.
+6. Sign in as `ravi` and click **Create job**: the API refuses it. Sign in as `admin` to see the
+   refusal in the **Audit log**.
+
+**Real email.** Approved invites are sent by SMTP with an `.ics` calendar invite attached. Every
+invite is redirected to one test inbox: open [yopmail.com](https://yopmail.com) and enter
+`talentforge-demo`. **The inbox is public**, so anyone can read it; it only ever receives invites
+about fictional candidates.
 
 ## The problem
 
@@ -22,39 +84,21 @@ tools that "score" candidates rarely show *why*. TalentForge addresses each of t
   instead of guessing.
 - **People decide.** The recruiter approves the shortlist and every invite. Agents do the reading
   and the drafting.
-- **Cost is visible.** One search costs about $0.001, and every job shows its total model spend.
+- **Cost is visible.** One candidate search costs about $0.001 and screening five candidates about
+  $0.0014. Every job shows its total model spend.
 
-## Features (the UI follows the same steps)
+## Features
+
+The UI follows the same six steps.
 
 | Step | What happens | Agent / component |
 |---|---|---|
-| 1. Job | Paste a JD. Sentences addressed to an AI are removed in code, and Jev checks for injection. | **JD Analyst** (Gemini 2.5 Flash Lite, structured output) |
+| 1. Job | Paste a JD. Sentences that look like instructions to an AI are removed in code, and Jev flags likely injection. | **JD Analyst** (Gemini 2.5 Flash Lite, structured output) |
 | 2. Scorecard | Edit the role, seniority, years and requirements (weight, must-have, search phrase). | Recruiter |
 | 3. Candidates | Dense search in Qdrant, then a Jev check per candidate: must-haves, skill fit, and years worked out in code. Results are ranked with the passages used. | RAG pipeline + **Jev** reranker |
 | 4. Screening | One worker per candidate runs in parallel, with per-requirement evidence and citations. A **Reviewer agent** checks their work and sends unclear results back to a worker with a better search (once). Then validation and ranking. **Pause 1: the recruiter approves the shortlist.** | **Screening graph** (LangGraph) + **Reviewer agent** |
 | 5. Interviews | A tool-calling agent reads the approved screening and searches the resume through **our MCP server**, then writes targeted questions with citations. | **Interview agent** (`create_react_agent` + MCP) |
 | 6. Outreach | Interview slots are picked in code. A cheap model drafts each invite, code checks it, and Jev reviews it. **Pause 2: the recruiter edits and approves.** A dry run writes an `.eml` with an `invite.ics` attachment; `EMAIL_MODE=smtp` emails for real. | **Outreach graph** (LangGraph) |
-
-## Demo accounts
-
-**Hosted app: https://talentforge-o1ca.onrender.com** (free plan: the first visit after a quiet spell
-takes about a minute while it wakes up).
-
-Sign in to the hosted app with one of these demo accounts. They exist for judging only and use a
-separate, low-credit model account; the passwords are changed after the hackathon.
-
-| Role | Username | Password | What it can do |
-|---|---|---|---|
-| Admin | `admin` | `dChYwzS85XCtSx3i` | Everything a recruiter can, plus the **Audit log** page |
-| Recruiter | `asha` | `ux7CcMXy4cj7jKr4` | Create jobs, search, screen, approve shortlists, plan interviews, approve outreach |
-| Viewer | `ravi` | `nHCsdZqBtPnxWipm` | Read jobs and results only; every change is refused by the API |
-
-Try signing in as `ravi` and clicking **Create job**: the API refuses it, and the refusal shows up
-in `admin`'s Audit log.
-
-**Real email.** Approved invites are sent by SMTP with the `.ics` calendar invite attached. The
-candidates' addresses are fictional, so every invite is redirected to one public test inbox:
-open [yopmail.com](https://yopmail.com) and enter `talentforge-demo` to read them.
 
 ## Architecture
 
@@ -72,10 +116,14 @@ flowchart TB
         G1 --> A4["<b>Interview agent</b><br/>tools via MCP"]
         A4 --> A5["<b>Outreach graph</b><br/>draft, check, review"]
         A5 --> G2{{"Human approval<br/>invites"}}
+        G2 --> SEND["<b>Send gateway</b><br/>idempotency key + ledger"]
     end
 
+    A4 <-->|"tool calls"| MCP["<b>Our MCP server</b><br/>get_screening, search_resume<br/>approval checked on the server"]
+    MCP --> DATA
     PIPE --> DATA
     PIPE --> EXT
+    SEND --> EM
 
     subgraph DATA["Data"]
         direction LR
@@ -85,7 +133,7 @@ flowchart TB
 
     subgraph EXT["External services"]
         direction LR
-        OR["<b>OpenRouter</b><br/>LLMs"] ~~~ JV["<b>Jev</b><br/>scoring API"] ~~~ MCP["<b>MCP server</b><br/>read-only tools"] ~~~ LF["<b>Langfuse</b><br/>tracing"] ~~~ EM["<b>Email</b><br/>SMTP or dry run"]
+        OR["<b>OpenRouter</b><br/>LLMs"] ~~~ JV["<b>Jev</b><br/>judging API"] ~~~ LF["<b>Langfuse</b><br/>tracing"] ~~~ EM["<b>Email</b><br/>SMTP or dry run"]
     end
 
     PG ~~~ QD
@@ -96,24 +144,35 @@ flowchart TB
     classDef gate fill:#fff4e0,stroke:#d97706,color:#7c2d12
     classDef data fill:#ecfdf5,stroke:#059669,color:#064e3b
     classDef ext fill:#ffffff,stroke:#94a3b8,color:#0f172a
+    classDef code fill:#ecfdf5,stroke:#059669,color:#064e3b
+    classDef tool fill:#f5f3ff,stroke:#7c3aed,color:#2e1065
     class R user
     class UI,API app
     class A1,A2,A3,A4,A5 agent
     class G1,G2 gate
     class PG,QD data
-    class OR,JV,MCP,LF,EM ext
+    class OR,JV,LF,EM ext
+    class SEND code
+    class MCP tool
     style PIPE fill:#f8f8ff,stroke:#c7d2fe
     style DATA fill:#f6fef9,stroke:#a7f3d0
     style EXT fill:#f8fafc,stroke:#cbd5e1
 ```
 
-A PNG copy is in [docs/architecture.png](docs/architecture.png).
-
 **How to read it:** the recruiter works in the UI. Every request is signed in and checked by the
 policy engine, then handed to the agents. The agents work left to right and **stop twice for a
-human decision** (orange). Everything they produce is saved in Postgres, so runs survive
-restarts. They read only PII-masked resumes from Qdrant, and they call the outside world (models,
-the Jev scorer, the MCP tools, tracing, email) only through the services at the bottom.
+human decision** (orange). Only after the second approval does the send gateway email anyone.
+State is checkpointed in Postgres after each step, so a paused or interrupted run resumes from
+its last saved step. The Interview agent reaches resume data only through **our own MCP server**
+(purple), which checks the approval on every call. The agents read only PII-masked resumes from
+Qdrant, and reach the outside world (models, Jev, tracing, email) only through the services at the
+bottom.
+
+| Part | What it is |
+|---|---|
+| AI agents | JD Analyst, screening workers, Reviewer, Interview agent, invite drafter: each makes a model call, and its output is checked in code |
+| Plain code | Search scoring, years of experience, validation, ranking, interview times, the send gateway |
+| Human gates | Approve the shortlist; approve the invites (`interrupt()`, paused until a person decides) |
 
 ### LangGraph workflows
 
@@ -187,6 +246,29 @@ Both graphs save state with `langgraph-checkpoint-postgres`. A run paused at `in
 a server restart and is resumed on the same thread with the recruiter's decision. A run that failed
 midway (for example, the model ran out of credits) can be resumed from its last saved step.
 Workers use a `RetryPolicy`, but never retry a credits error.
+
+### MCP server: the Interview agent's tools
+
+`src/talentforge/mcp_server.py` is our own MCP server (FastMCP, stdio). The Interview agent
+(`create_react_agent`) loads its tools through `langchain-mcp-adapters` and chooses which topics to
+look up.
+
+| Tool | What it returns |
+|---|---|
+| `get_screening(run_id, candidate_id)` | The approved screening result: each requirement's status, 0-4 score, reason and cited passage IDs, plus experience against the range |
+| `search_resume(run_id, candidate_id, topic, limit)` | The best PII-masked passages of that candidate's resume for a topic, with chunk IDs |
+
+- **Authorization on the server, not in the prompt.** Every call checks that the screening run is
+  approved and that the candidate was approved in it; anything else is refused (fail closed). The
+  tools are read-only, return only masked text, and withhold a passage that looks like an
+  instruction to an AI.
+- **Budgets in the agent.** At most 8 tool calls per plan (`get_screening` once, `search_resume`
+  up to 7), repeated calls refused, run and candidate IDs pinned, 3 passages per search, 20 graph
+  steps, 12 model calls, 40,000 input tokens and 90 seconds per run. A refused or failed call is
+  reported to the model, which then writes the plan.
+- **Checked output.** 4 to 8 questions; citations must be chunk IDs a tool returned; questions on
+  protected attributes are dropped; a missing must-have without a question gets one bounded fix-up
+  call with no tools.
 
 ### RAG pipeline
 
@@ -267,12 +349,12 @@ and 63 checks, all passing, $0.02 of Jev calls), and the notebook experiments in
 | AI Engineer job: strong fits with 3-5 years in the ranked top 3 | **3 / 3** (gate ≥ 0.66) | ranking v2 + Jev |
 | Screening agents: real skills credited | **15 / 15** (gate ≥ 0.80) | 5 labelled candidates, real screening graph and Jev |
 | Screening agents: another role's skills left uncredited | **10 / 10** (gate ≥ 0.90) | same |
-| Interview questions judged relevant | **0.935** (gate ≥ 0.70) | 20 questions from the latest 3 plans, Jev as judge |
-| Interview questions judged fair | **0.977** (gate ≥ 0.90) | same |
+| Interview questions judged relevant | **0.930** (gate ≥ 0.70) | 20 questions from the latest 3 plans, Jev as an LLM judge |
+| Interview questions judged fair | **0.979** (gate ≥ 0.90) | same; an LLM's judgement, not an independent fairness audit |
 | Ranking v2: right experience level in the top 3 | 0.667 → **0.883** | 10 job descriptions, notebook section 13 |
 | Ranking v2: nDCG@10 | 0.909 → **0.954** | same |
 | Screening: skills the person has, found | 0.880 → **0.976** | 20 candidates, 200 checks, notebook section 17 |
-| Release gate checks | **63 / 63 pass** | guardrails, agent paths, security, policy, SMTP rails, index scan |
+| Release gate checks | **63 / 63 pass** (full run) | guardrails, agent paths, security, policy, SMTP rails, index scan |
 | Resume index: chunks with contact details or AI instructions | **0 of 581** | full index scan |
 
 \* The golden set has only 2 people with 1-2 years in each role, so a junior query can get at most
@@ -290,8 +372,8 @@ told apart, and where reranking and passage choice made the differences above.
 
 ## Reliability and production engineering
 
-- **Durable state.** The Postgres checkpointer covers both graphs, with two human-in-the-loop
-  `interrupt()` gates, resume after failure, and idempotent sends.
+- **Durable state.** Checkpointed graphs, two `interrupt()` gates and resume after failure (see
+  [LangGraph workflows](#langgraph-workflows)), plus idempotent sends.
 - **Failure handling.** Every model call has a timeout and retries, and backup models are
   configured. A 402 "out of credits" is shown clearly, and the run stops with its state saved.
 - **Agent guardrails.** The Interview agent has step, time, tool-call and token budgets. Repeated
@@ -310,11 +392,12 @@ told apart, and where reranking and passage choice made the differences above.
   It checks:
   - **Retrieval:** recall@10, p@5, MRR and ranking level@3.
   - **Screening agents:** they run on labelled candidates. Their own skills must be credited
-    (≥ 0.80) and another role's skills must not be (≥ 0.90). Every citation must belong to the
-    candidate.
+    (≥ 0.80) and another role's skills must not be (≥ 0.90). Every cited passage must belong to
+    the candidate; this checks ownership, not whether the passage proves the requirement (Jev's
+    judgement and the recruiter's Proof view cover that).
   - **Agent paths:** coordinator → workers → pause → finish only after approval. Outreach never
     sends before the approval, and a rule-breaking edit is blocked.
-  - **Interview plans:** Jev scores each stored plan for relevance and fairness (LLM as judge).
+  - **Interview plans:** Jev, as an LLM judge, scores each stored plan for relevance and fairness.
   - **Guardrails, security, policy and SMTP safety rails.**
 - **CI.** GitHub Actions runs lint, the type check, the offline release gate, the UI build and the
   container build on every push. `.github/workflows/ci.yml` needs no secrets.
@@ -338,8 +421,12 @@ reference.
   spend cap.
 - **Audit log.** Every decision gets an `audit_events` row; if the row can't be written, the action
   is refused. `GET /api/audit/summary` shows the denial rate and the approval-rejection rate.
-- **Untrusted text.** JD and resume text that addresses an AI is removed before any model reads it.
-  Agents have no write tools, and the MCP server only serves runs the recruiter approved.
+- **Untrusted text: layered mitigation, not a guarantee.** A pattern check removes sentences that
+  look like instructions to an AI from job descriptions and withholds such passages from resume
+  evidence; Jev flags likely injection in JDs; every prompt tells the model that data is not
+  instructions. If something gets past those, the damage is limited: agents have no write tools,
+  the MCP server only serves approved runs, outputs are checked in code, and a person approves
+  every shortlist and email.
 - **Data scope and privacy.** Qdrant holds only masked text, and every search is filtered by tenant
   and status. Contact details stay in Postgres and are read only at send time.
 - **Real email, safely.** SMTP sends only after the second approval and only through the
@@ -357,7 +444,7 @@ reference.
 | Agents | LangChain `create_react_agent`, structured output | Tool calling with budgets; typed scorecards |
 | Tools | Own MCP server (FastMCP) + `langchain-mcp-adapters` | Access checks enforced on the server, not in the prompt |
 | Models | OpenRouter: Gemini 2.5 Flash Lite (JD), Solar Mini (interview, invites), DeepSeek and Nemotron as backups | Cheapest models that passed the notebook comparisons |
-| Judging | Jev (`typesafe/jev-1.14`) decisions API | Calibrated yes/no and 0-4 scores, so routing is done in code, not by parsing prose |
+| Judging | Jev (`typesafe/jev-1.14`) decisions API, through the same OpenRouter key | One model in three jobs: reranking search results, judging each screening requirement, reviewing invites and interview plans. Calibrated yes/no and 0-4 answers, so routing is done in code, not by parsing prose |
 | Vector DB | Qdrant Cloud + `langchain-qdrant` | Payload filters (candidate, tenant, status) |
 | Embeddings | BAAI/bge-small-en-v1.5 via FastEmbed | Local, free, good recall on resumes |
 | Database | Neon Postgres, SQLAlchemy, Alembic | App data, checkpoints, ledgers |
@@ -393,15 +480,15 @@ talentforge/
   Dockerfile, docker-compose.yml, render.yaml, .github/workflows/ci.yml
 ```
 
-## Run it yourself (optional)
+## Run locally
 
 The hosted app is already set up, with the 112 candidates in Postgres and their resumes indexed in
 Qdrant, so judges only need the demo accounts above. These steps are for running TalentForge
 on your own machine with your own database and keys.
 
 Prerequisites: Python 3.12+, [uv](https://docs.astral.sh/uv/), Node 20+, and accounts for a
-Postgres database (Neon or local), Qdrant (Cloud or local), OpenRouter (with a few dollars of
-credit) and, optionally, Langfuse.
+Postgres database (Neon or local), Qdrant (Cloud or local), OpenRouter (one key covers the chat
+models and Jev; add a few dollars of credit) and, optionally, Langfuse.
 
 ```powershell
 cd talentforge
@@ -417,7 +504,7 @@ uv run python -m talentforge.users set admin admin --generate   # prints the pas
 Add a recruiter and a viewer the same way (`users set asha recruiter --generate`). After the
 ingest, set `QDRANT_SCOPE_FILTER=true` in `.env` so every search is filtered by tenant and status.
 
-## Run
+### Start
 
 ```powershell
 # terminal 1: API
@@ -440,7 +527,7 @@ Other commands:
   Interview agent).
 - `uv run python -m ruff check src migrations` and `uv run python -m mypy`: lint and type check.
 
-## Run in Docker / deploy
+## Docker and deployment
 
 ```powershell
 docker compose up --build        # API + UI on http://localhost:8000, using your .env
@@ -454,14 +541,19 @@ dashboard or the CLI before deploying. Any Docker host works the same way: one c
 
 ## Limitations
 
-- **Synthetic data.** All 112 people are fictional. The 100 generated ones are in 10 roles, each with its own
-  vocabulary, so scores run high; the harder queries show the differences.
+- **Benchmark, not real-world evidence.** All 112 people are fictional, and the 100 generated
+  ones use distinct vocabulary per role, so scores run high; the harder notebook queries show the
+  differences. Using this for real hiring would need its own validation: bias testing on real
+  applicant data, a privacy review and legal compliance checks.
+- **LLM-judged quality.** Interview relevance and fairness are scored by Jev, an LLM. That is a
+  useful signal, not an independent fairness audit.
 - **Live progress is polled.** The UI asks every 0.7 s while a step runs, and events are kept in
   memory per process. That's fine for one API worker; use Redis pub/sub for several.
 - **In-memory limits.** Rate limits and throttling live in memory: they reset on restart and
   work per process. Use Redis before running several workers.
-- **Regex injection check.** Injection detection is a regex. The other layers limit the damage:
-  no write tools, approvals and output checks.
+- **Indirect prompt injection.** The instruction check is a pattern match, so injected text
+  phrased in a way it misses can still reach a model. The other layers limit the damage: no write
+  tools, server-side approval checks, output checks and two human approvals.
 
 ## Dependencies and contributions
 
