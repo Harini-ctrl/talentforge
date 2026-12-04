@@ -446,7 +446,13 @@ def run_coroutine[T](coro: Coroutine[Any, Any, T]) -> T:
     A fresh Proactor loop on Windows, because the MCP server is started as a subprocess and
     Selector loops (which uvicorn may install) cannot start subprocesses.
     """
-    loop = asyncio.ProactorEventLoop() if sys.platform == "win32" else asyncio.new_event_loop()
+    # An if statement (not a one-line expression), so the type checker skips the Windows-only
+    # class when it runs on Linux, as in CI.
+    loop: asyncio.AbstractEventLoop
+    if sys.platform == "win32":
+        loop = asyncio.ProactorEventLoop()
+    else:
+        loop = asyncio.new_event_loop()
     try:
         return loop.run_until_complete(coro)
     finally:
