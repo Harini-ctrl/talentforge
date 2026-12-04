@@ -8,6 +8,7 @@ from dataclasses import asdict
 from typing import Annotated, Any
 
 from fastapi import APIRouter, Depends, HTTPException, Request
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from talentforge import jobs, progress
@@ -24,7 +25,7 @@ from talentforge.api.schemas import (
     SearchResponse,
 )
 from talentforge.config import get_settings
-from talentforge.db import Job, get_sessionmaker
+from talentforge.db import Candidate, Job, get_sessionmaker
 from talentforge.errors import CREDITS_MESSAGE, is_credits_error
 from talentforge.retrieval.experience import range_note
 from talentforge.retrieval.ranking import RankingResult
@@ -129,11 +130,20 @@ def activity(job_id: str, since: int = 0) -> dict[str, Any]:
     return {"events": progress.events(job_id, since), "latest": progress.latest_seq()}
 
 
-def ranking_out(result: RankingResult) -> RankingOut:
+def ranking_out(result: RankingResult, session: Session | None = None) -> RankingOut:
+    """The ranking for the UI, with each person's name and city added from Postgres (the
+    ranking itself ran on PII-masked text, so it has no names)."""
     data = asdict(result)
+    ids = [c.candidate_id for c in result.candidates]
+    people: dict[str, tuple[str, str | None]] = {}
+    if session is not None and ids:
+        people = {cid: (name, city) for cid, name, city in session.execute(
+            select(Candidate.id, Candidate.full_name, Candidate.city)
+            .where(Candidate.id.in_(ids))).all()}
     for cand, scored in zip(data["candidates"], result.candidates, strict=True):
         for check, original in zip(cand["must_checks"], scored.must_checks, strict=True):
             check["met"] = original.met
+        cand["full_name"], cand["city"] = people.get(scored.candidate_id, ("", None))
     return RankingOut.model_validate(data)
 
 
@@ -158,7 +168,7 @@ def search(
             raise HTTPException(status_code=503, detail=CREDITS_MESSAGE) from exc
         raise HTTPException(status_code=503, detail="Search failed. Please try again.") from exc
     search_id = state.search_cache.put(job_id, body.scorecard, result)
-    return SearchResponse(search_id=search_id, search=ranking_out(result))
+    return SearchResponse(search_id=search_id, search=ranking_out(result, session))
 
 
 @router.post("/{job_id}/save", response_model=JobDetail,

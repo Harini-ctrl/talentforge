@@ -162,9 +162,9 @@ function cardsFor(ws: Workspace, job: JobDetail): CardData[] {
   if (ws.search) {
     return ws.search.ranking.candidates.map((c) => ({
       candidate_id: c.candidate_id,
-      name: people.get(c.candidate_id)?.full_name ?? c.title,
+      name: c.full_name || people.get(c.candidate_id)?.full_name || c.title,
       title: c.title,
-      city: people.get(c.candidate_id)?.city ?? null,
+      city: c.city ?? people.get(c.candidate_id)?.city ?? null,
       rank: c.rank,
       dense_rank: c.dense_rank,
       score: c.score,

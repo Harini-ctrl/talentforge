@@ -106,6 +106,8 @@ class ScoredCandidateOut(BaseModel):
     """One candidate from a scorecard search, with everything the score was built from."""
 
     candidate_id: str
+    full_name: str = ""  # from Postgres; the search itself only sees masked text
+    city: str | None = None
     title: str
     rank: int
     dense_rank: int

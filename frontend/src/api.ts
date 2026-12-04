@@ -44,6 +44,8 @@ export interface MustCheck {
 
 export interface ScoredCandidate {
   candidate_id: string;
+  full_name: string;
+  city: string | null;
   title: string;
   rank: number;
   dense_rank: number;
