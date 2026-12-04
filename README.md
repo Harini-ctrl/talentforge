@@ -57,8 +57,8 @@ and the passwords are rotated after judging.
 
 **Quick test (about 5 minutes):**
 
-1. Sign in as `asha`. Open an existing job (for example **DevOps Engineer**, already screened) or
-   create one with **+ New job**.
+1. Sign in as `asha`. Open the **AI Engineer** job (already screened) or create one with
+   **+ New job**.
 2. **Candidates:** click **Find candidates** and open a result's matching passages.
 3. **Screening:** open a requirement's **Proof** to see the cited resume passages.
 4. **Interviews:** click **Plan interview** (about 30 seconds); the agent calls the MCP tools.
