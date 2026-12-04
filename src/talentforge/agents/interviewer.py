@@ -24,7 +24,8 @@ import os
 import re
 import sys
 import time
-from collections.abc import Callable, Coroutine
+from collections.abc import AsyncIterator, Callable, Coroutine
+from contextlib import asynccontextmanager
 from dataclasses import dataclass, field
 from typing import Any, Literal
 
@@ -38,6 +39,7 @@ from langchain_mcp_adapters.tools import load_mcp_tools
 from langchain_openai import ChatOpenAI
 from langgraph.errors import GraphRecursionError
 from langgraph.prebuilt import create_react_agent
+from mcp import ClientSession
 from pydantic import BaseModel, Field
 
 from talentforge.config import REPO_ROOT, Settings, get_settings
@@ -55,7 +57,7 @@ MAX_TOOL_OUTPUT_CHARS = 4000
 RUN_TIMEOUT_S = 90.0
 LLM_TIMEOUT_S = 45.0
 LLM_RETRIES = 1
-MAX_OUTPUT_TOKENS = 3000
+MAX_OUTPUT_TOKENS = 6000
 MAX_LLM_CALLS = 12
 MAX_INPUT_TOKENS = 40000
 MIN_QUESTIONS, MAX_QUESTIONS = 4, 8
@@ -296,6 +298,30 @@ class Interviewer:
             "transport": "stdio", "cwd": str(REPO_ROOT), "env": dict(os.environ),
         }}
 
+    def transport(self) -> str:
+        """stdio (the MCP server as its own process) or memory (the same server in-process)."""
+        chosen = self._settings.mcp_transport
+        if chosen == "auto":  # Render sets RENDER=true; its free plan has only 512 MB
+            return "memory" if os.environ.get("RENDER") else "stdio"
+        return chosen
+
+    @asynccontextmanager
+    async def _mcp_session(self) -> AsyncIterator[ClientSession]:
+        """A session with our MCP server. stdio starts it as its own process; memory runs the same
+        server, tools and approval checks inside the app over MCP's in-memory transport, so no
+        second Python process (and no second copy of the embedding model) is needed."""
+        if self.transport() == "memory":
+            from mcp.shared.memory import create_connected_server_and_client_session
+
+            from talentforge.mcp_server import mcp as server
+
+            async with create_connected_server_and_client_session(server) as session:
+                yield session
+        else:
+            client = MultiServerMCPClient(self._servers())
+            async with client.session("talentforge") as session:
+                yield session
+
     async def _attempt(self, model: str, run_id: str, candidate_id: str, role: str,
                        row: dict[str, Any],
                        on_event: Callable[[str, str], None] | None = None) -> InterviewResult:
@@ -323,10 +349,10 @@ class Interviewer:
                                 on_event: Callable[[str, str], None] | None,
                                 trace_config: RunnableConfig) -> InterviewResult:
         guard, budget = ToolGuard(run_id, candidate_id, on_event=on_event), RunBudget()
-        guard._tell("agent", f"Interview agent started ({model}); connecting to the MCP server")
+        guard._tell("agent", f"Interview agent started ({model}); connecting to the MCP server "
+                    f"({self.transport()})")
         start = time.perf_counter()
-        client = MultiServerMCPClient(self._servers())
-        async with client.session("talentforge") as session:
+        async with self._mcp_session() as session:
             tools = [guard.wrap(t) for t in await load_mcp_tools(session)]
             agent = create_react_agent(self._chat(model), tools, prompt=SYSTEM_PROMPT,
                                        response_format=InterviewPlan)

@@ -111,6 +111,10 @@ class Settings(BaseSettings):
     # the cheapest and fastest with the most specific questions; DeepSeek 0731 is a pinned backup.
     interview_model: str = "upstage/solar-mini-4-5"
     interview_backup_models: list[str] = ["deepseek/deepseek-v4-flash-0731"]
+    # How the Interview agent reaches our MCP server: "stdio" starts it as its own process,
+    # "memory" runs the same server in-process (needed on 512 MB hosts), "auto" picks memory on
+    # Render and stdio elsewhere.
+    mcp_transport: Literal["auto", "stdio", "memory"] = "auto"
     # Outreach (notebook section 18): Solar wrote the warmest invites (Jev tone 3.8 / 4) at a
     # seventh of Gemini's cost; Gemini is the backup. Sending is a dry run: each message, with its
     # calendar invite, is written to the outbox folder and nothing is emailed.

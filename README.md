@@ -62,11 +62,14 @@ and the passwords are rotated after judging.
 2. **Candidates:** click **Find candidates** and open a result's matching passages.
 3. **Screening:** open a requirement's **Proof** to see the cited resume passages.
 4. **Interviews:** click **Plan interview** (about 30 seconds); the agent calls the MCP tools.
-5. **Outreach:** write an invite, edit it, approve it, then read it in the test inbox below.
+5. **Outreach:** write an invite, edit it and approve it. On the hosted app this is a dry run
+   (see below).
 6. Sign in as `ravi` and click **Create job**: the API refuses it. Sign in as `admin` to see the
    refusal in the **Audit log**.
 
-**Real email.** Approved invites are sent by SMTP with an `.ics` calendar invite attached. Every
+**Email.** On the hosted app, sending is a dry run: Render's free plan blocks outgoing email
+(SMTP), so each approved invite is saved with its `.ics` calendar invite instead of sent. Run
+locally with `EMAIL_MODE=smtp` and invites are sent for real; the demo video shows this. Every
 invite is redirected to one test inbox: open [yopmail.com](https://yopmail.com) and enter
 `talentforge-demo`. **The inbox is public**, so anyone can read it; it only ever receives invites
 about fictional candidates.
@@ -249,7 +252,10 @@ Workers use a `RetryPolicy`, but never retry a credits error.
 
 ### MCP server: the Interview agent's tools
 
-`src/talentforge/mcp_server.py` is our own MCP server (FastMCP, stdio). The Interview agent
+`src/talentforge/mcp_server.py` is our own MCP server (FastMCP). Locally the agent starts it
+as its own process over stdio. On the free hosted plan (512 MB) the same server runs inside
+the app over MCP's in-memory transport, because a second Python process would not fit
+(`MCP_TRANSPORT`). The Interview agent
 (`create_react_agent`) loads its tools through `langchain-mcp-adapters` and chooses which topics to
 look up.
 
