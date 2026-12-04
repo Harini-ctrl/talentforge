@@ -33,6 +33,7 @@ services:
       - key: TRUST_FORWARDED_FOR
         value: "true"        # Render's proxy sets X-Forwarded-For
       - key: EMAIL_MODE
-        value: dry_run       # the free plan blocks outgoing SMTP
+        sync: false          # set in the dashboard: smtp with Brevo on port 2525 (the free plan
+                             # blocks 25, 465 and 587), or dry_run
       - key: MCP_TRANSPORT
         value: memory        # 512 MB: run the MCP server in-process, not as a second Python

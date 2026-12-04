@@ -62,15 +62,13 @@ and the passwords are rotated after judging.
 2. **Candidates:** click **Find candidates** and open a result's matching passages.
 3. **Screening:** open a requirement's **Proof** to see the cited resume passages.
 4. **Interviews:** click **Plan interview** (about 30 seconds); the agent calls the MCP tools.
-5. **Outreach:** write an invite, edit it and approve it. On the hosted app this is a dry run
-   (see below).
+5. **Outreach:** write an invite, edit it, approve it, then read it in the test inbox below.
 6. Sign in as `ravi` and click **Create job**: the API refuses it. Sign in as `admin` to see the
    refusal in the **Audit log**.
 
-**Email.** On the hosted app, sending is a dry run: Render's free plan blocks outgoing email
-(SMTP), so each approved invite is saved with its `.ics` calendar invite instead of sent. Run
-locally with `EMAIL_MODE=smtp` and invites are sent for real; the demo video shows this. Every
-invite is redirected to one test inbox: open [yopmail.com](https://yopmail.com) and enter
+**Real email.** Approved invites are sent by SMTP with an `.ics` calendar invite attached: on the
+hosted app through Brevo's relay on port 2525 (Render's free plan blocks the usual email ports),
+locally through Gmail. Every invite is redirected to one test inbox: open [yopmail.com](https://yopmail.com) and enter
 `talentforge-demo`. **The inbox is public**, so anyone can read it; it only ever receives invites
 about fictional candidates.
 
@@ -456,7 +454,7 @@ reference.
 | Database | Neon Postgres, SQLAlchemy, Alembic | App data, checkpoints, ledgers |
 | Observability | Langfuse | LangChain callback handler, masking hook |
 | API / UI | FastAPI; React + Vite + TypeScript | Typed end to end |
-| Email | `smtplib` (STARTTLS / SSL) behind the sends ledger | Any provider (Gmail, Outlook, SES); dry run by default |
+| Email | `smtplib` (STARTTLS / SSL) behind the sends ledger | Any SMTP provider: Brevo on the hosted app, Gmail locally; dry run by default |
 | Delivery | Docker (multi-stage), GitHub Actions, Render blueprint | One container serves API + UI |
 
 ## Project structure
