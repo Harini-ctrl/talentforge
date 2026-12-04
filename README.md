@@ -20,7 +20,7 @@ these are benchmark results, not evidence of real-world hiring performance.
 
 | What improved | Before | After | What changed |
 |---|---|---|---|
-| Right experience level in the top 3 | 0.667 | **0.883** | Ranking v2: years worked out in code, one Jev check per must-have |
+| Right experience level in the top 3 | 0.667 | **0.883** | Ranking v2: years worked out in code, one Jev check per must-have (notebook experiment, 10 job descriptions) |
 | Ranked search nDCG@10 | 0.909 | **0.954** | same |
 | Skills a candidate has, found by screening | 0.880 | **0.976** | Passages that name the requirement are judged first |
 
@@ -101,7 +101,7 @@ The UI follows the same six steps.
 | 3. Candidates | Dense search in Qdrant, then a Jev check per candidate: must-haves, skill fit, and years worked out in code. Results are ranked with the passages used. | RAG pipeline + **Jev** reranker |
 | 4. Screening | One worker per candidate runs in parallel, with per-requirement evidence and citations. A **Reviewer agent** checks their work and sends unclear results back to a worker with a better search (once). Then validation and ranking. **Pause 1: the recruiter approves the shortlist.** | **Screening graph** (LangGraph) + **Reviewer agent** |
 | 5. Interviews | A tool-calling agent reads the approved screening and searches the resume through **our MCP server**, then writes targeted questions with citations. | **Interview agent** (`create_react_agent` + MCP) |
-| 6. Outreach | Interview slots are picked in code. A cheap model drafts each invite, code checks it, and Jev reviews it. **Pause 2: the recruiter edits and approves.** A dry run writes an `.eml` with an `invite.ics` attachment; `EMAIL_MODE=smtp` emails for real. | **Outreach graph** (LangGraph) |
+| 6. Outreach | Interview slots are picked in code. A cost-efficient language model drafts each invite, code checks it, and Jev reviews it. **Pause 2: the recruiter edits and approves.** A dry run writes an `.eml` with an `invite.ics` attachment; `EMAIL_MODE=smtp` emails for real. | **Outreach graph** (LangGraph) |
 
 ## Architecture
 
@@ -233,15 +233,15 @@ flowchart LR
 Legend: purple = AI agents, white = plain code, green = checks and safe actions,
 orange = paused for a person (`interrupt()`).
 
-**The reviewer loop** is the agents checking each other.
+**Multi-agent verification through a bounded reviewer feedback loop.**
 - **How it works.** After the workers finish, the Reviewer agent looks at the results. It picks the
   unclear or unproven requirements (must-haves first, at most 3 per candidate and 15 per run). For
   each one it writes a better search, such as "Kubernetes → deploying and managing applications on
   Kubernetes clusters", plus other names for the skill. A worker then searches and judges the
   requirement again, and the graph keeps the better of the two results.
 - **Bounded.** The loop runs at most once.
-- **Safe.** The reviewer never sees resume text, only the requirement and the worker's reason, so
-  injected text can't steer it. If its model fails, a rule in code writes the search.
+- **Safe.** The reviewer never sees resume text, only the requirement and the worker's reason;
+  restricting its input this way reduces its exposure to prompt injection. If its model fails, a rule in code writes the search.
 - **Checked.** The release gate runs the loop and confirms that only unclear requirements are sent
   back, at most once, that the better result is kept, and that the run still pauses for approval.
 
@@ -254,8 +254,9 @@ Workers use a `RetryPolicy`, but never retry a credits error.
 
 `src/talentforge/mcp_server.py` is our own MCP server (FastMCP). Locally the agent starts it
 as its own process over stdio. On the free hosted plan (512 MB) the same server runs inside
-the app over MCP's in-memory transport, because a second Python process would not fit
-(`MCP_TRANSPORT`). The Interview agent
+the app over MCP's in-memory transport (`MCP_TRANSPORT`). This keeps the app within the 512 MB
+limit: a separate MCP server process needs about 320 MB of its own (measured), and the app itself
+about 380 MB. The Interview agent
 (`create_react_agent`) loads its tools through `langchain-mcp-adapters` and chooses which topics to
 look up.
 
@@ -349,7 +350,7 @@ and 63 checks, all passing, $0.02 of Jev calls), and the notebook experiments in
 | Dense search, recall@10 | **1.000** (gate ≥ 0.80) | same |
 | Dense search, MRR | **1.000** (gate ≥ 0.90) | same |
 | Ranked search: right role in the top 3 | **1.000** (gate ≥ 0.90) | 20 scorecards (10 roles, junior and senior), 60 top-3 slots |
-| Ranked search: right experience level in the top 3 | **0.872** (gate ≥ 0.80) | 41 of the 47 slots the golden set allows* |
+| Release gate: right experience level in the top 3 | **0.872** (gate ≥ 0.80) | 20 role scorecards; 41 of the 47 slots the golden set allows* |
 | AI Engineer job: nDCG@10 | **0.969** (gate ≥ 0.80) | AI Engineer job, graded 2/1/0, all 112 candidates compete |
 | AI Engineer job: relevant people in the top 10 | **8 / 8** (gate ≥ 0.75) | same |
 | AI Engineer job: strong fits with 3-5 years in the ranked top 3 | **3 / 3** (gate ≥ 0.66) | ranking v2 + Jev |
@@ -357,7 +358,7 @@ and 63 checks, all passing, $0.02 of Jev calls), and the notebook experiments in
 | Screening agents: another role's skills left uncredited | **10 / 10** (gate ≥ 0.90) | same |
 | Interview questions judged relevant | **0.930** (gate ≥ 0.70) | 20 questions from the latest 3 plans, Jev as an LLM judge |
 | Interview questions judged fair | **0.979** (gate ≥ 0.90) | same; an LLM's judgement, not an independent fairness audit |
-| Ranking v2: right experience level in the top 3 | 0.667 → **0.883** | 10 job descriptions, notebook section 13 |
+| Notebook experiment: right experience level in the top 3, ranking v1 → v2 | 0.667 → **0.883** | 10 job descriptions, notebook section 13 |
 | Ranking v2: nDCG@10 | 0.909 → **0.954** | same |
 | Screening: skills the person has, found | 0.880 → **0.976** | 20 candidates, 200 checks, notebook section 17 |
 | Release gate checks | **63 / 63 pass** (full run) | guardrails, agent paths, security, policy, SMTP rails, index scan |
@@ -367,6 +368,10 @@ and 63 checks, all passing, $0.02 of Jev calls), and the notebook experiments in
 2 of its top 3 right; the best possible raw score is 47 / 60. Measured against all 60 slots, the
 raw score is 0.683. The weakest queries were junior data analyst (0 of 2) and senior backend
 engineer (1 of 3): both returned people from the right role with the wrong years.
+
+0.872 and 0.883 come from two different experiments. 0.883 is the notebook comparison of ranking
+v1 and v2 on 10 job descriptions. 0.872 is the release gate's own test on 20 role scorecards
+(junior and senior), scored against the slots the golden set allows.
 
 On the AI Engineer job, plain dense search put the staff engineer (a strong fit, but 9 years) 4th; ranking
 v2's experience penalty moved him to 5th, behind the three strong fits with 3-5 years, which then
@@ -449,7 +454,7 @@ reference.
 | Orchestration | LangGraph 1.x, `Send` fan-out, `interrupt()`, Postgres checkpointer | Parallel workers, durable pauses, resume |
 | Agents | LangChain `create_react_agent`, structured output | Tool calling with budgets; typed scorecards |
 | Tools | Own MCP server (FastMCP) + `langchain-mcp-adapters` | Access checks enforced on the server, not in the prompt |
-| Models | OpenRouter: Gemini 2.5 Flash Lite (JD), Solar Mini (interview, invites), DeepSeek and Nemotron as backups | Cheapest models that passed the notebook comparisons |
+| Models | OpenRouter: Gemini 2.5 Flash Lite (JD), Solar Mini (interview, invites), DeepSeek and Nemotron as backups | The lowest-cost models that passed comparative evaluation in the notebook |
 | Judging | Jev (`typesafe/jev-1.14`) decisions API, through the same OpenRouter key | One model in three jobs: reranking search results, judging each screening requirement, reviewing invites and interview plans. Calibrated yes/no and 0-4 answers, so routing is done in code, not by parsing prose |
 | Vector DB | Qdrant Cloud + `langchain-qdrant` | Payload filters (candidate, tenant, status) |
 | Embeddings | BAAI/bge-small-en-v1.5 via FastEmbed | Local, free, good recall on resumes |
@@ -554,7 +559,8 @@ dashboard or the CLI before deploying. Any Docker host works the same way: one c
 - **LLM-judged quality.** Interview relevance and fairness are scored by Jev, an LLM. That is a
   useful signal, not an independent fairness audit.
 - **Live progress is polled.** The UI asks every 0.7 s while a step runs, and events are kept in
-  memory per process. That's fine for one API worker; use Redis pub/sub for several.
+  memory per process. The current deployment runs a single API worker, so this works; several
+  workers would need Redis pub/sub.
 - **In-memory limits.** Rate limits and throttling live in memory: they reset on restart and
   work per process. Use Redis before running several workers.
 - **Indirect prompt injection.** The instruction check is a pattern match, so injected text
