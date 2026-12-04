@@ -1,7 +1,9 @@
 # TalentForge: an evidence-driven, multi-agent hiring co-pilot
 
-**Live app: https://talentforge-o1ca.onrender.com** · [demo accounts](#try-it-demo-accounts) ·
-built for AgentForge 2026, Theme 1 (AI-powered talent and workforce platforms)
+**Live app: https://talentforge-o1ca.onrender.com** ·
+**[Demo video](https://drive.google.com/file/d/1zUoNJRKZ2g2ESqCTZVy-EHZx1QHwzWE6/view?usp=sharing)** ·
+[demo accounts](#try-it-demo-accounts) · built for AgentForge 2026, Theme 1 (AI-powered talent and
+workforce platforms)
 
 A hiring co-pilot built on **LangGraph**. A recruiter pastes a job description and TalentForge takes it
 from there. Agents turn the description into a scorecard and find matching people in a resume index.
