@@ -43,7 +43,7 @@ to sent invites, cost **$0.0028** ([breakdown](#cost-of-one-complete-hiring-run)
 ## Contents
 
 - [The six requirements](#how-talentforge-meets-the-six-requirements) · [Try it: demo accounts](#try-it-demo-accounts)
-- [The problem](#the-problem) · [Features](#features)
+- [The problem](#the-problem) · [Features](#features) · [Screenshots](#application-screenshots)
 - [Architecture](#architecture): [LangGraph workflows](#langgraph-workflows),
   [MCP server](#mcp-server-the-interview-agents-tools), [RAG pipeline](#rag-pipeline)
 - [How we chose the pipeline](#how-we-chose-the-pipeline-dense-search--jev) · [Other key decisions](#other-key-decisions-and-why) · [Golden set](#golden-set) · [Measured results](#measured-results)
@@ -114,6 +114,41 @@ The UI follows the same six steps.
 | 4. Screening | One worker per candidate runs in parallel, with per-requirement evidence and citations. A **Reviewer agent** checks their work and sends unclear results back to a worker with a better search (once). Then validation and ranking. **Pause 1: the recruiter approves the shortlist.** | **Screening graph** (LangGraph) + **Reviewer agent** |
 | 5. Interviews | A tool-calling agent reads the approved screening and searches the resume through **our MCP server**, then writes targeted questions with citations. | **Interview agent** (`create_react_agent` + MCP) |
 | 6. Outreach | Interview slots are picked in code. A cost-efficient language model drafts each invite, code checks it, and Jev reviews it. **Pause 2: the recruiter edits and approves.** A dry run writes an `.eml` with an `invite.ics` attachment; `EMAIL_MODE=smtp` emails for real. | **Outreach graph** (LangGraph) |
+
+## Application Screenshots
+
+### 1. Job Description Analysis
+![Job Analysis](screenshots/01_job_analysis.png)
+
+### 2. Prompt-Injection Check
+![Prompt-injection check](screenshots/02_editable_scorecard.png)
+
+### 3. Candidate Search and Ranking
+![Candidate Ranking](screenshots/03_candidate_ranking.png)
+
+### 4. Multi-Agent Screening
+![Screening Results](screenshots/04_screening_results.png)
+
+### 5. Evidence-Based Evaluation
+![Evidence Citations](screenshots/05_evidence_citations.png)
+
+### 6. Human-in-the-Loop Approval
+![Shortlist Approval](screenshots/06_shortlist_approval.png)
+
+### 7. MCP-Powered Interview Agent
+![Agent Progress](screenshots/07_interview_agent_progress.png)
+
+### 8. Generated Interview Questions
+![Interview Questions](screenshots/08_interview_questions.png)
+
+### 9. Automated Outreach
+![Outreach Results](screenshots/09_outreach_results.png)
+
+### 10. Invites Sent
+![Invites sent](screenshots/10_login.png)
+
+### 11. Admin Audit Log
+![Audit Log](screenshots/11_audit_log.png)
 
 ## Architecture
 
