@@ -26,11 +26,23 @@ these are benchmark results, not evidence of real-world hiring performance.
 
 On the hand-labelled AI Engineer job, where 12 similar profiles compete with 100 others, search
 reaches **nDCG@10 0.969**, finds **8 of 8** relevant people in the top 10, and puts exactly the
-**3** right people in the top 3. The release gate passes **63 / 63** checks.
+**3** right people in the top 3. The release gate passes **63 / 63** checks, and one complete hiring run, from the job description
+to sent invites, cost **$0.0028** ([breakdown](#cost-of-one-complete-hiring-run)).
+
+## How TalentForge meets the six requirements
+
+| Requirement | How TalentForge meets it | Where |
+|---|---|---|
+| 1. LangGraph | Two LangGraph graphs (screening and outreach) built from `Send` fan-out, `interrupt()` and a Postgres checkpointer; the Interview agent is a LangGraph `create_react_agent` | [LangGraph workflows](#langgraph-workflows), `screening/graph.py`, `outreach/graph.py`, `agents/interviewer.py` |
+| 2. Multi-agent orchestration | JD Analyst, parallel screening workers, a Reviewer agent that sends unclear results back to a worker, the Interview agent with tools, and parallel invite drafters; a coordinator delegates the work and the agents hand results to each other through the graphs and Postgres | [Architecture](#architecture), `agents/`, `screening/`, `outreach/` |
+| 3. Durable workflows and human-in-the-loop | Every step checkpointed in Postgres; two `interrupt()` approvals (shortlist, invites); a failed run resumes from its last saved step; sends are idempotent | [LangGraph workflows](#langgraph-workflows), `db/checkpoints.py`, `outreach/gateway.py` |
+| 4. Production-grade RAG | PDF ingestion, PII masking, section-aware chunking, bge-small embeddings, Qdrant with tenant and status filters, Jev reranking, cited proof per requirement; each stage chosen by comparison against a golden set | [RAG pipeline](#rag-pipeline), [How we chose the pipeline](#how-we-chose-the-pipeline-dense-search--jev), `ingestion/`, `indexing/`, `retrieval/` |
+| 5. External tools and integrations | Our own MCP server (two tools, approval checked on the server, call budgets); OpenRouter models, the Jev decisions API, Qdrant Cloud, Neon, Langfuse and SMTP, each with timeouts, retries, backup models or fail-closed checks; sign-in, roles and a policy engine for authorization | [MCP server](#mcp-server-the-interview-agents-tools), [Security](#security), `mcp_server.py`, `api/` |
+| 6. Production engineering | Postgres with Alembic migrations; retries, backup models and resume; Langfuse tracing and logs; a release gate with 12 metrics and 63 checks on a golden set; a token and cost ledger for every model call | [Reliability](#reliability-and-production-engineering), [Measured results](#measured-results), `evaluation/`, `observability.py` |
 
 ## Contents
 
-- [Try it: demo accounts](#try-it-demo-accounts)
+- [The six requirements](#how-talentforge-meets-the-six-requirements) · [Try it: demo accounts](#try-it-demo-accounts)
 - [The problem](#the-problem) · [Features](#features)
 - [Architecture](#architecture): [LangGraph workflows](#langgraph-workflows),
   [MCP server](#mcp-server-the-interview-agents-tools), [RAG pipeline](#rag-pipeline)
@@ -454,6 +466,22 @@ fill the top 3.
 Each role in the benchmark uses its own vocabulary, so the role queries are easy and score 1.000.
 The 28 harder queries in the notebook (roles that sit close together) are where the methods were
 told apart, and where reranking and passage choice made the differences above.
+
+### Cost of one complete hiring run
+
+Measured from the token and cost ledger (`llm_usage`) for the AI Engineer job on the hosted app:
+one job description, a search, 3 candidates screened, one interview plan and the invites.
+
+| Step | Model calls | Tokens | Cost |
+|---|---|---|---|
+| JD Analyst + injection check | 2 | 1,546 | $0.00033 |
+| Search: Jev checks the top 20 candidates | 20 | 21,279 | $0.00089 |
+| Screening 3 candidates, including the Reviewer agent's rechecks | 34 | 20,420 | $0.00114 |
+| Interview plan for one candidate | 4 | 14,635 | $0.00030 |
+| Outreach: invites drafted and reviewed by Jev | 6 | 4,155 | $0.00013 |
+| **Total** | **66** | **62,035** | **$0.0028** |
+
+Each job's running total is shown in the UI's sidebar.
 
 ## Reliability and production engineering
 
