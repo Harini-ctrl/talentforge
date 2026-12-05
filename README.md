@@ -34,7 +34,7 @@ reaches **nDCG@10 0.969**, finds **8 of 8** relevant people in the top 10, and p
 - [The problem](#the-problem) · [Features](#features)
 - [Architecture](#architecture): [LangGraph workflows](#langgraph-workflows),
   [MCP server](#mcp-server-the-interview-agents-tools), [RAG pipeline](#rag-pipeline)
-- [Golden set](#golden-set) · [Measured results](#measured-results)
+- [How we chose the pipeline](#how-we-chose-the-pipeline-dense-search--jev) · [Golden set](#golden-set) · [Measured results](#measured-results)
 - [Reliability](#reliability-and-production-engineering) · [Security](#security) ·
   [Technology choices](#technology-choices)
 - [Project structure](#project-structure) · [Run locally](#run-locally) ·
@@ -315,6 +315,63 @@ flowchart LR
     style IN fill:#f8f8ff,stroke:#c7d2fe
     style OUT fill:#f8f8ff,stroke:#c7d2fe
 ```
+
+### How we chose the pipeline: dense search + Jev
+
+Every stage of the pipeline was chosen by comparing the alternatives in
+[notebooks/workbench.ipynb](notebooks/workbench.ipynb) (sections 8 to 10), each search running as a
+LangChain retriever over the same Qdrant index and scored against the golden set. We tried four
+first-stage designs and two second-stage rerankers before settling on **dense search, then a Jev
+blend on the top 20 candidates**.
+
+**30 role queries** (notebook section 8): every design is near-perfect, because each role uses its
+own vocabulary, so these queries cannot tell the designs apart.
+
+| Design | p@5 | recall@10 | nDCG@10 | ms per query |
+|---|---|---|---|---|
+| dense (bge-small) | 0.947 | 0.980 | 0.981 | 16 |
+| sparse (BM25) | 0.947 | 1.000 | 0.995 | 4 |
+| dense + sparse (hybrid, RRF) | 0.967 | 1.000 | 0.996 | 16 |
+| dense + cross-encoder rerank | 0.980 | 1.000 | 0.999 | 1,755 |
+| dense + sparse + cross-encoder rerank | 0.973 | 1.000 | 0.998 | 1,256 |
+
+**28 harder queries** (notebook sections 9 and 10), built to separate them: skills shared across
+roles (Python, Docker), a role at a seniority level, the job described in plain language with no
+skill keywords, and neighbouring roles ("not a machine learning role"):
+
+| Design | p@5 | recall@10 | nDCG@10 |
+|---|---|---|---|
+| dense | 0.893 | 0.968 | 0.950 |
+| sparse (BM25) | 0.771 | 0.904 | 0.874 |
+| dense + sparse (hybrid, RRF) | 0.900 | 0.979 | 0.948 |
+| dense + cross-encoder rerank | 0.871 | 0.989 | 0.963 |
+| dense, then Jev alone | 0.921 | 0.950 | 0.934 |
+| **dense, then Jev blend (chosen)** | **0.950** | **0.968** | **0.968** |
+
+Why each one was kept or dropped:
+
+- **Sparse (BM25) dropped.** It lost the most on the harder queries (nDCG@10 0.950 → 0.874):
+  plain-language job descriptions have few of the exact words a resume uses.
+- **Hybrid (dense + sparse) dropped.** No gain over dense alone (nDCG@10 0.948 vs 0.950), with an
+  extra index to keep.
+- **Cross-encoder rerankers dropped.** We compared ms-marco MiniLM (L6, L12) and jina (tiny, turbo).
+  The best gain (nDCG@10 +0.013) was within noise, cost about 1.2 to 1.7 seconds per search on CPU,
+  and only judges similarity: it cannot check a must-have or a level.
+- **Jev alone dropped.** Re-ordering purely by Jev's fit score was less reliable (MRR 1.00 → 0.95),
+  because it ignores how well the passage matched the search.
+- **Dense + Jev blend chosen.** 0.7 × Jev's fit + 0.3 × dense position raised p@5 from 0.893 to
+  0.950 and nDCG@10 from 0.950 to 0.968, and was never worse than dense on any query type. Jev
+  also answers typed questions (yes or no per must-have, 0 to 4 for fit), so the same model drives
+  ranking v2's per-must-have checks; that lifted the right experience level in the top 3 from
+  0.667 to 0.883 (notebook section 13).
+
+The rest of the pipeline was chosen the same way:
+
+| Choice | Alternatives tried | Why |
+|---|---|---|
+| Chunking by section and job entry, then LangChain's recursive splitter (900 / 100) | LangChain `SemanticChunker`, fixed-size chunks | Semantic chunking scored the same (p@5 0.777 vs 0.780 on 300 resumes) but took 669 s instead of 0.2 s |
+| bge-small embeddings, run locally | OpenRouter `qwen3-embedding-8b` | Free, no network call or rate limit, no resume text sent out, 384 instead of 4,096 dimensions |
+| Passages that name the requirement first (screening) | Top passages by similarity only | Skills a candidate has, found: 0.880 → 0.976 (notebook section 17) |
 
 ### Golden set
 
