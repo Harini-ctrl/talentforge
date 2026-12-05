@@ -34,7 +34,7 @@ reaches **nDCG@10 0.969**, finds **8 of 8** relevant people in the top 10, and p
 - [The problem](#the-problem) · [Features](#features)
 - [Architecture](#architecture): [LangGraph workflows](#langgraph-workflows),
   [MCP server](#mcp-server-the-interview-agents-tools), [RAG pipeline](#rag-pipeline)
-- [How we chose the pipeline](#how-we-chose-the-pipeline-dense-search--jev) · [Golden set](#golden-set) · [Measured results](#measured-results)
+- [How we chose the pipeline](#how-we-chose-the-pipeline-dense-search--jev) · [Other key decisions](#other-key-decisions-and-why) · [Golden set](#golden-set) · [Measured results](#measured-results)
 - [Reliability](#reliability-and-production-engineering) · [Security](#security) ·
   [Technology choices](#technology-choices)
 - [Project structure](#project-structure) · [Run locally](#run-locally) ·
@@ -372,6 +372,23 @@ The rest of the pipeline was chosen the same way:
 | Chunking by section and job entry, then LangChain's recursive splitter (900 / 100) | LangChain `SemanticChunker`, fixed-size chunks | Semantic chunking scored the same (p@5 0.777 vs 0.780 on 300 resumes) but took 669 s instead of 0.2 s |
 | bge-small embeddings, run locally | OpenRouter `qwen3-embedding-8b` | Free, no network call or rate limit, no resume text sent out, 384 instead of 4,096 dimensions |
 | Passages that name the requirement first (screening) | Top passages by similarity only | Skills a candidate has, found: 0.880 → 0.976 (notebook section 17) |
+
+### Other key decisions and why
+
+Each model was picked by running the candidates on the same task in the notebook and comparing
+output quality, failures and cost.
+
+| Decision | Chosen | Alternatives tried | Why (measured) |
+|---|---|---|---|
+| Benchmark data | 100 synthetic resumes written from specs in code | Kaggle resume dataset; Hugging Face resume/JD fit dataset | Kaggle had only a category label (no real fit), messy categories and real names leaking into the text. The Hugging Face set reuses every test resume in its training split. Specs give known answers for every person (the golden set), for about $0.02. |
+| JD Analyst model | Gemini 2.5 Flash Lite, free Nemotron as backup | Solar Mini 4.5 | On 11 JDs (notebook section 16) search quality was the same, but Solar marked almost every requirement a must-have (HR 9 of 9, UX 7 of 7), mislabelled seniority and returned "0-0 years" on one JD. About $0.0003-0.0009 per JD. |
+| Interview agent model | Solar Mini 4.5, DeepSeek V4 Flash (pinned version) as backup | Gemini 2.5 Flash Lite; an unpinned DeepSeek alias | Notebook section 15: Solar wrote the most specific questions and was the fastest and cheapest (about 26 s, 6 tool calls, $0.0003 per plan). Gemini wrote generic questions, went over the question limit, cost about 10 times more and once failed with a 502. The DeepSeek alias failed 1 of 2 runs, so the backup is a fixed version. |
+| Invite writer model | Solar Mini 4.5 (reasoning off), Gemini as backup | Gemini 2.5 Flash Lite | Notebook section 18, 16 drafts each: both passed every check, but Solar's emails scored higher on Jev's tone review (3.80 vs 3.60 out of 4) at a seventh of the cost. With reasoning on, Solar sometimes ran out of output space, so it is switched off for this task. |
+| Judge and reranker | Jev (`typesafe/jev-1.14`) | Asking a chat model to score in prose; cross-encoders | Jev returns typed answers (a probability for yes or no, a 0-4 score with confidence), so routing ("not enough evidence", "needs review") is done in code instead of by parsing text. About $0.00002 per call. |
+| Ranking | Ranking v2: score added up in code, years worked out in code | First version: 0.7 x Jev fit + 0.3 x search rank | The first version ranked a 6-year developer first for a 1-3 year job. v2 checks each must-have separately and adds a strict experience penalty (0.25 per year above the range, 0.34 per year below): the right level in the top 3 rose from 0.667 to 0.883. |
+| Years of experience | Worked out in code from the resume's own statement or its job dates | Asking a model | A model's count can't be checked; code is exact, free and the same every time. |
+| Tools | MCP tools for the Interview agent only | Tools for every agent | The JD Analyst, search and screening are fixed steps, so code calls them directly, which is cheaper and easier to test. The Interview agent decides what to look up, so it gets tools, behind budgets and server-side approval checks. |
+| Human approvals | Two `interrupt()` pauses: shortlist, then invites | Fully automatic | Hiring decisions and emails to people are high-stakes and hard to undo, so a person approves both, and edits are re-checked in code. |
 
 ### Golden set
 
